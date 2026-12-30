@@ -6,10 +6,6 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 
 ## Glosario
 
-- [ ] `Agent Bunnie` (glosario, E-40): «Agente Bunnie» ya está decidido; falta el género, con la versión japonesa.
-- [ ] `Almighty Calus` (glosario, E-1): provisional «Callo todopoderoso», si es el *callus* de la biología; si es un nombre, «Calus todopoderoso». Con la versión japonesa.
-- [ ] `March of Meros` (glosario, E-1): provisional «Marcha de Melos», si alude a *¡Corre, Melos!*; si no, «Marcha de Meros». Con la versión japonesa.
-- [ ] `Armed Bug Now` (glosario, E-1): provisional «Bagh nakh armado», si es una mala transcripción de esa arma; si no, «Garra armada». Con la versión japonesa.
 - [ ] `Room` (glosario, G-2): provisional «(sala)», junto a «Standby». Se decide al verlo en pantalla.
 - [ ] `XBK…`, `XSB…` (glosario, T-3): «Ruptura total de X» y «Baja total de X»: falta ver si entran en el menú; si no, se deja el código.
 - [ ] `Challah and Chutzpah` (glosario, E-23): provisional «Mucho pan y mucho descaro». Juego de palabras en el título de una misión.

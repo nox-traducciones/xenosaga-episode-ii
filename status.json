@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-30",
  "status": "preparation",
- "stage": "Prueba técnica",
+ "stage": "Glosario y fichas",
  "version": null,
  "lines": 12189,
  "done": 0,
@@ -65,7 +65,7 @@
   {
    "n": 1,
    "name": "Prueba técnica",
-   "state": "in_progress",
+   "state": "done",
    "note": null
   },
   {

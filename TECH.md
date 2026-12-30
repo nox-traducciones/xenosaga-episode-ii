@@ -23,6 +23,7 @@ Lo que mostró la prueba técnica (fase 1). Las herramientas están en `tools/`;
   - **Formato:** `XTX\0`, posición de cada bloque desde 0x10 (ancho, DBW, alto; registros de 0x14) y los píxeles, subidos como PSMCT32 y leídos como PSMT8 o PSMT4 (`tools/gs.py`); las `.txy` de los modelos, igual con otra cabecera. `titleobj` es color directo.
   - **Quedan en inglés:** los carteles de los escenarios, la mira del campo («LOCK ON») y los iconos del combate con letras (MENU, SKL, BST).
 - **Adaptador:** `export`, `import` (`--pseudo`; `--disc N` arma uno solo, y los dos pueden ir a la vez) y `roundtrip` (`--rewrite` rehace todas las cadenas con su mismo texto). Las dos pruebas dan archivos idénticos en los dos discos, salvo la codificación de los signos de `iwase/*.txt` en `--rewrite`.
+- **Versión de apoyo** (`tools/support.py`, E-1): la japonesa (SLPS-25368 y SLPS-25369), en `../local/xenosaga-episode-ii/ja/original-{1,2}.iso`. Tiene los mismos contenedores, pero el texto de los guiones va dentro de cada guion (`cf/*.sb`, `model/map/*.bin`). `support.py` escribe `support.jsonl` con el japonés de 11.534 líneas de 12.270 y `loc.py` lo pone en cada lote. Menús, objetos, misiones y ciudadanos van por su número; los guiones, alineados por orden y por quien habla. Los subtítulos van por el tiempo en pantalla y las dos versiones no los parten igual: el japonés de una línea puede ser el de la vecina. Sin apoyo: el ejecutable, las imágenes y lo que solo tiene la USA.
 
 ## Códigos y saltos
 
