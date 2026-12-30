@@ -5,11 +5,12 @@ lee dos bytes juntos en estos casos; cualquier otro byte alto es una letra
 Latin-1/CP1252 de la fuente proporcional:
   - primero A4, A6 o AD, con cualquier segundo;
   - primero A1 y segundo FB, BD, DA, DB, DF, F9 o FA;
+    (A1 FC, «●», no se dibuja: los mensajes del combate la usan para esperar el botón);
   - primero A2 y segundo A2, A3, A4 o F6.
 La fila A4 (kana) fue reemplazada en la versión USA por ä é ê Ä ®.
 Los .txt de iwase (misiones, ciudadanos, tesoros) guardan los signos en Shift-JIS.
 """
-A1 = {0xFB, 0xBD, 0xDA, 0xDB, 0xDF, 0xF9, 0xFA}
+A1 = {0xFC, 0xFB, 0xBD, 0xDA, 0xDB, 0xDF, 0xF9, 0xFA}
 A2 = {0xA2, 0xA3, 0xA4, 0xF6}
 A4 = {0xA1: 'ä', 0xA2: 'é', 0xA3: 'ê', 0xA4: 'Ä', 0xA5: '®'}
 
