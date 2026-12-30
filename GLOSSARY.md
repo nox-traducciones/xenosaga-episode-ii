@@ -4,7 +4,7 @@ Términos fijos de la traducción. La guía de estilo está en [STYLE.md](STYLE.
 
 ## Reglas
 
-- **G-1** Si la serie tiene una traducción oficial al español (otro juego, el anime, un manual), los términos que comparte con este juego llevan el nombre oficial. Se toma solo el término; el registro es siempre el de esta traducción. Completar en el PLAN cuál es la fuente oficial, o borrar esta regla si no hay. [IVA]
+- **G-1** Si la serie tiene una traducción oficial al español (otro juego, el anime, un manual), los términos que comparte con este juego llevan el nombre oficial. Se toma solo el término; el registro es siempre el de esta traducción. Fuente: los Xenoblade (1 DE, 2, 3 y X DE), en los términos que comparten con este juego [DECISIONS 2026-12-29]. [IVA]
 - **G-2** Lo propio de este juego se decide aquí. Hasta que esté decidido, el término va a [PENDING.md](PENDING.md) con una propuesta. [IVA]
 - **G-3** Un término de esta tabla se usa igual en todo el juego. `loc.py check` avisa cuando el original lo tiene y la traducción no (`glosario`). [Encargo §6]
 

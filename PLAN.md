@@ -6,8 +6,8 @@ Se cierran en la fase 0, porque son caras de cambiar después.
 
 - **Variante:** español neutro (*tú*/*ustedes*, sin regionalismos de ningún país).
 - **Original:** versión USA en inglés, dos discos: SLUS-20892 (disco 1) y SLUS-21133 (disco 2).
-- **Otra versión de apoyo:** la japonesa, solo para género, sujeto omitido y trato (E-1), si se consigue la imagen. *Por confirmar.*
-- **Terminología oficial:** no hay traducción oficial al español. Mandan el glosario, las fichas y los tratos de [Xenosaga Episode I](https://github.com/nox-traducciones/xenosaga-episode-i); los nombres propios y términos de la serie quedan como en el inglés oficial (G-1).
+- **Otra versión de apoyo:** la japonesa, solo para género, sujeto omitido y trato (E-1), como en Episode I. La consigue el usuario; se conecta en la fase 1 (`support` de `loc.json`).
+- **Terminología oficial:** no hay traducción oficial al español de Xenosaga. Fuente oficial parcial: los Xenoblade en español, en los términos que comparten (G-1). Mandan el glosario, las fichas y los tratos de [Xenosaga Episode I](https://github.com/nox-traducciones/xenosaga-episode-i); los nombres propios y términos de la serie quedan como en el inglés oficial.
 - **Pruebas:** en PCSX2. Entrega: un parche xdelta por disco, sobre las ISO USA.
 - **Sin spoilers:** los documentos, los commits y el chat nombran zonas o archivos, nunca hechos de la historia.
 - **Contenido del repo:** solo la traducción y las herramientas propias; nunca archivos del juego.
@@ -18,9 +18,9 @@ Cada fase cierra con su pull request (sin firma; lo fusiona el usuario). `loc.py
 
 ### Fase 0. Decisiones
 
-- [ ] Cerrar las decisiones de arriba con el usuario.
-- [ ] Revisar con el usuario la base de STYLE.md: lo que no aplique se borra.
-- [ ] Repo en GitHub con las reglas comunes (`loc.py repo --apply --github`, REPO.md del kit).
+- [x] Cerrar las decisiones de arriba con el usuario.
+- [x] Revisar con el usuario la base de STYLE.md: lo que no aplique se borra.
+- [x] Repo en GitHub con las reglas comunes (`loc.py repo --apply --github`, REPO.md del kit).
 
 ### Fase 1. Prueba técnica
 
@@ -33,6 +33,7 @@ Antes de esto no se decide nada más.
 - [x] Textos fijos del ejecutable y de la tarjeta de memoria (`tools/exe.py`).
 - [x] Imágenes con texto: inventario y transcripción (TECH.md).
 - [ ] Imágenes con texto: redibujarlas (22 resúmenes y los rótulos).
+- [ ] Versión japonesa de apoyo: extraerla y conectarla a cada línea.
 - [ ] Límites: bytes, ancho y renglones de cada tipo de texto (T-3, T-4), y sus chequeos en `hooks`.
 - [ ] Pseudolocalización: todo el texto más largo y con letras españolas, en el juego, para ver cortes y glifos que faltan.
 - [ ] Completar TECH.md y `loc.json` (`codes`, `fixed_break`, `excluded`, `sections`).
@@ -60,7 +61,7 @@ Sin contar el glosario, las fichas, las líneas delicadas ni el redibujo de las 
 
 ### Fase 3. Glosario y fichas
 
-- [x] Glosario: términos heredados de Xenosaga Episode I que salen en este juego.
+- [ ] Glosario: visto bueno del usuario a los términos heredados de Xenosaga Episode I (ya están en la tabla).
 - [ ] Glosario: el terminólogo propone las filas de lo nuevo.
 - [ ] Fichas de personajes: el perfilador, antes de cada sección.
 - [ ] DECISIONS.md y PENDING.md al día.
