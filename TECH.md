@@ -14,19 +14,26 @@ Lo que mostró la prueba técnica (fase 1). Las herramientas están en `tools/`;
 - **Quien habla:** en los guiones de campo va delante del texto, `[Nombre]`. Se exporta aparte (`nombres#NNNN`, una vez por nombre) y llega a cada línea como `speaker`; el adaptador lo vuelve a poner. Los eventos (`sc8xxx`) y los subtítulos no dicen quién habla.
 - **Fuente:** `font0.us` y `font1.us` ya traen Latin-1 completo en la parte proporcional: á é í ó ú ü ñ, sus mayúsculas, ¡ ¿ « ». El juego lee un byte alto suelto como letra Latin-1 (`xglFont`, 0x194dd0 y 0x1979e0): no hace falta tocar la fuente. `tools/text.py` codifica.
 - **Lector de `iwase/*.txt`** (0x22ec18): convierte los bytes altos de a dos desde Shift-JIS, lo que rompería las letras españolas. El import cambia una instrucción del ejecutable (0x22ed0c) para que copie los bytes tal cual, y escribe esos archivos en la codificación del juego.
-- **Falta exportar:** los textos fijos del ejecutable (cambio de disco, ayudas de las listas de misiones, ciudadanos y tesoros, algunos rótulos: unos 25) y los de la tarjeta de memoria (sección `ov02` y `OV02.OVL`: unos 15). Tampoco se revisaron las imágenes con texto (`.jpg`, `.xtx`).
-- **Adaptador:** `export`, `import` (`--pseudo`) y `roundtrip` (`--rewrite` rehace todas las cadenas con su mismo texto). Las dos pruebas dan archivos idénticos en los dos discos, salvo la codificación de los signos de `iwase/*.txt` en `--rewrite`.
+- **Textos fijos del ejecutable** (`tools/exe.py`): 116, entre rótulos de los menús y del combate, ayudas de misiones, ciudadanos y Segment File, cambio de disco y tarjeta de memoria al arrancar. Cada disco trae el ejecutable, que incluye una copia de `OV02.OVL`, y el archivo suelto: se escriben los dos. Un texto que no entra en su lugar se muda al espacio de los mensajes de error de las bibliotecas (CRI, libmpeg), donde el mismo `lui` sirve, y solo cambia el `addiu` de cada uso: el mapa de memoria no se toca. Los de cambio de disco y tarjeta de memoria no se pueden mudar y llevan `max`.
+- **Imágenes con texto:** el original se transcribió a mano en `../local/xenosaga-episode-ii/images.jsonl` y se exporta como `img/`. El import todavía **no** las redibuja.
+  - `yajima/synopsis/01.jpg` a `22.jpg` (512×448): el resumen de la historia va dibujado en la imagen, sobre un fondo oscuro. Hay que borrar el texto y componer el español.
+  - `yajima/end.jpg`, `gameov1.jpg` y `mnt_set.jpg`: rótulos sueltos.
+  - Texturas `.xtx`: `yosikawa/bg01`, `ctrl01`, `obj01`, `font`, `g2_01`, `g2_02`, `seg01` (menús, controles, U.M.N.), `yamamoto/stat/stat` (combate) y `yajima/titleobj` (menú del título). `XTX\0`, posición de cada bloque desde 0x10 (ancho, DBW, alto; registros de 0x14) y los píxeles, subidos como PSMCT32 y leídos como PSMT8 o PSMT4 (`tools/gs.py` de Xenosaga I); `titleobj` es color directo.
+  - `titleobj.xtx`, `title.bin` y `title2.bin` van comprimidos con ARX (`tools/arx.py`, en los dos sentidos; al volver a comprimir ocupan lo mismo).
+- **Adaptador:** `export`, `import` (`--pseudo`; `--disc N` arma uno solo, y los dos pueden ir a la vez) y `roundtrip` (`--rewrite` rehace todas las cadenas con su mismo texto). Las dos pruebas dan archivos idénticos en los dos discos, salvo la codificación de los signos de `iwase/*.txt` en `--rewrite`.
 
 ## Códigos y saltos
 
 - **T-1** Los códigos (variables, etiquetas, colores, nombres insertados) quedan intactos y en el mismo orden que en el original. Los reconoce la lista `codes` de `loc.json`. (`codigos`)
+  - `£°`, el número de la ranura de la tarjeta de memoria: el juego lo busca en el texto y lo cambia por 1 o 2, así que puede ir en cualquier parte.
+  - `{0C808080}`, `{1903}` y demás entre llaves (solo en `exe/`): órdenes de la fuente (color, posición).
   - `$colRRGGBB;` y `$colcRRGGBB;`, color; `$zoomN;`, tamaño; `$rxN;` y `$ryN;`, posición; `&NN`, icono de botón; `<○>`, `<□>`, `<△>`, `<×>`, botones; `%x` (tutorial), órdenes del visor, por confirmar cuáles.
 - **T-2** Saltos de línea: los fijos (`fixed_break` en `loc.json`) van exactamente donde están en el original, ni más ni menos. Los demás, si el adaptador parte los renglones, los pone el adaptador. (`saltos`)
 
 ## Espacio
 
 - **T-3** La caja: ningún renglón puede pasar del ancho que permite el juego. Si el límite medido es el del original y no el de la pantalla, el aviso no obliga a recortar: se permiten abreviaturas reconocibles, pero nunca se quitan palabras ni se acorta de forma que se pierda el sentido. Si la forma completa no cabe, va completa y con su aviso, y se revisa en el juego. [IVA] (chequeo del proyecto, en `hooks`)
-- **T-4** Los textos con largo máximo en bytes (`max` en el lote) no pueden pasarlo: es un límite duro. Aquí ningún texto exportado tiene máximo. Cada letra ocupa 1 byte, salvo é, ä, ê, Ä, ®, × y los signos japoneses, que ocupan 2. (`bytes`)
+- **T-4** Los textos con largo máximo en bytes (`max` en el lote) no pueden pasarlo: es un límite duro. Aquí solo lo tienen los de `exe/disco` y `exe/memoria`. Cada letra ocupa 1 byte, salvo é, ä, ê, Ä, ®, × y los signos japoneses, que ocupan 2. (`bytes`)
 
 ## Caracteres
 

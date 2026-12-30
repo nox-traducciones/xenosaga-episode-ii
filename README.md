@@ -15,11 +15,11 @@ Todavía no hay una versión para descargar.
 <!-- loc:progress -->
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Interfaz | 469 | 0 | 0,0 % |
+| Interfaz | 716 | 0 | 0,0 % |
 | Objetos y equipo | 790 | 0 | 0,0 % |
 | Criaturas | 123 | 0 | 0,0 % |
 | Lugares | 79 | 0 | 0,0 % |
-| Historia | 3.088 | 0 | 0,0 % |
+| Historia | 3.111 | 0 | 0,0 % |
 | Secundarias | 538 | 0 | 0,0 % |
 
 **Propio de este juego**

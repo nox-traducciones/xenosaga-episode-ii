@@ -3,10 +3,12 @@
   adapter.py export                 ISO originales -> source de loc.json
   adapter.py roundtrip [--rewrite]  importa sin cambios y compara cada archivo; con --rewrite
                                     obliga a rehacer todas las cadenas con su mismo texto
-  adapter.py import [--pseudo]      translation/ -> ../local/xenosaga-episode-ii/build/disc{1,2}.iso
+  adapter.py import [--pseudo] [--disc N]
+                                    translation/ -> ../local/xenosaga-episode-ii/build/disc{1,2}.iso
 
 El grupo 0 (XENOSAGA.00-.02) es idéntico en los dos discos: su texto se exporta una vez y se
-escribe en los dos. Claves: GRUPO/ruta#id; los nombres de quien habla van en nombres#NNNN.
+escribe en los dos. Claves: GRUPO/ruta#id; los nombres de quien habla van en nombres#NNNN; los
+textos del ejecutable, en exe/ (exe.py); los dibujados en imágenes, en img/ (images.jsonl).
 """
 import argparse
 import json
@@ -18,6 +20,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
+import exe          # noqa: E402
 import formats      # noqa: E402
 import iso as isomod    # noqa: E402
 import xsarc        # noqa: E402
@@ -26,6 +29,7 @@ LOCAL = (ROOT / '../local/xenosaga-episode-ii').resolve()
 DISCS = {1: 'SLUS_208.92', 2: 'SLUS_211.33'}      # los ejecutables son idénticos
 ELF_BASE = 0x120000 - 0x1000    # dirección - posición en el archivo (.text a .sdata)
 SECTOR = 2048
+IMAGES = LOCAL / 'images.jsonl'     # texto dibujado en las imágenes, transcrito a mano
 
 
 class Group:
@@ -100,6 +104,11 @@ def collect():
                     lines.append(row)
     head = [{'key': f'nombres#{i:04d}', 'en': s, 'note': f'rótulo de quien habla; aparece primero en {first[s]}'}
             for s, i in names.items()]
+    iso, _ = open_disc(1)
+    for key, s, top, note in exe.Exe(iso.read(DISCS[1]), iso.read('OV02.OVL')).lines():
+        lines.append({'key': key, 'en': s, 'note': note} | ({'max': top} if top else {}))
+    if IMAGES.exists():
+        lines += [json.loads(l) for l in IMAGES.read_text(encoding='utf-8').splitlines() if l.strip()]
     return head + lines
 
 
@@ -134,11 +143,31 @@ def build(d, new, source):
     return iso, groups, res
 
 
-def pseudo(s):
+def patch_exe(iso, d, new, iwase):
+    """{archivo: Change} del ejecutable y de OV02.OVL."""
+    old, ovl = iso.read(DISCS[d]), iso.read('OV02.OVL')
+    elf, ovl2 = exe.Exe(old, ovl).apply(new)
+    if iwase:
+        addr, was, code = formats.IW_PATCH
+        elf = bytearray(elf)
+        assert struct.unpack_from('<I', elf, addr - ELF_BASE)[0] == was, 'otro ejecutable'
+        struct.pack_into('<I', elf, addr - ELF_BASE, code)
+        elf = bytes(elf)
+    out = {}
+    for name, a, b in ((DISCS[d], old, elf), ('OV02.OVL', ovl, ovl2)):
+        if a != b:
+            out[name] = isomod.Change(len(a))
+            out[name].patches.append((0, b))
+    return out
+
+
+def pseudo(s, top=None):
     """Un 40 % más largo y con letras españolas; los códigos quedan."""
-    parts = re.split(r'(\$[a-z]+[\w,.\-]*;?|%[a-zA-Z][0-9+\-]*|&\d\d|<[^>]*>|\n)', s)
+    parts = re.split(r'(\$[a-z]+[\w,.\-]*;?|%[a-zA-Z][0-9+\-]*|&\d\d|<[^>]*>|\{[0-9A-F]+\}|£°|\n)', s)
     t = ''.join(p if i % 2 else p.translate(str.maketrans('aeiounAEIOUN', 'áéíóúñÁÉÍÓÚÑ')) for i, p in enumerate(parts))
     extra = max(1, len(s) * 2 // 5)
+    if top:         # largo fijo: solo las tildes que ocupan 1 byte
+        return t.replace('é', 'e').replace('É', 'E')
     return '¿' + t + ('ñandú ' * 99)[:extra] + '»'
 
 
@@ -147,6 +176,7 @@ def main():
     ap.add_argument('cmd', choices=['export', 'import', 'roundtrip'])
     ap.add_argument('--pseudo', action='store_true')
     ap.add_argument('--rewrite', action='store_true')
+    ap.add_argument('--disc', type=int, choices=DISCS, help='solo ese disco (los dos se pueden armar a la vez)')
     a = ap.parse_args()
     rows = collect()
     source = {r['key']: r['en'] for r in rows}
@@ -168,21 +198,20 @@ def main():
                     bad += 1
                     at = next((i for i, (x, y) in enumerate(zip(old, data)) if x != y), min(len(old), len(data)))
                     print(f'disco {d} {n}/{path}: distinto en {at:#x}: {old[at-8:at+16]!r} -> {data[at-8:at+16]!r}')
+            if patch_exe(iso, d, source if a.rewrite else {}, False):
+                bad += 1
+                print(f'disco {d}: ejecutable distinto')
             print(f'disco {d}: {sum(len(text_files(g)) for g in groups.values())} archivos con texto')
         print('distintos:', bad)
         sys.exit(bool(bad))
-    new = {k: pseudo(v) for k, v in source.items()} if a.pseudo else translations()
+    new = {r['key']: pseudo(r['en'], r.get('max')) for r in rows} if a.pseudo else translations()
     (LOCAL / 'build').mkdir(exist_ok=True)
-    for d in DISCS:
+    for d in [a.disc] if a.disc else DISCS:
         iso, groups, res = build(d, new, source)
         changes = {}
         for n, g in groups.items():
             changes.update(g.changes(res[n]))
-        if any(p.startswith('iwase/') for p in res['0']):
-            elf = changes.setdefault(DISCS[d], isomod.Change(iso.get(DISCS[d]).size))
-            addr, old, code = formats.IW_PATCH
-            assert iso.read(DISCS[d], addr - ELF_BASE, 4) == struct.pack('<I', old), 'otro ejecutable'
-            elf.patches.append((addr - ELF_BASE, struct.pack('<I', code)))
+        changes.update(patch_exe(iso, d, new, any(p.startswith('iwase/') for p in res['0'])))
         dest = LOCAL / 'build' / f'disc{d}.iso'
         iso.write(str(dest), changes)
         print(dest, sum(map(len, res.values())), 'archivos cambiados')

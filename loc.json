@@ -10,7 +10,9 @@
       "name": "Interfaz",
       "prefixes": [
         "0/yosikawa/MainMenu",
-        "0/yosikawa/Tutorial"
+        "0/yosikawa/Tutorial",
+        "exe/",
+        "img/rotulos"
       ]
     },
     {
@@ -45,7 +47,8 @@
       "prefixes": [
         "0/cf/en/sc8",
         "1/movie/",
-        "2/movie/"
+        "2/movie/",
+        "img/sinopsis"
       ]
     },
     {
@@ -79,7 +82,9 @@
     "\\$[a-z]+[0-9A-Fa-f.,\\-]*;",
     "&[0-9]{2}",
     "<[○□△×]>",
-    "%[a-z][0-9+\\-]*"
+    "%[a-z][0-9+\\-]*",
+    "\\{[0-9A-F]+\\}",
+    "£°"
   ],
   "fixed_break": null,
   "encoding": "utf-8",

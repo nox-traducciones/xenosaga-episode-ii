@@ -3,12 +3,12 @@
  "status": "preparation",
  "stage": "Decisiones",
  "version": null,
- "lines": 11944,
+ "lines": 12214,
  "done": 0,
  "sections": [
   {
    "name": "Interfaz",
-   "lines": 469,
+   "lines": 716,
    "done": 0,
    "common": true
   },
@@ -32,7 +32,7 @@
   },
   {
    "name": "Historia",
-   "lines": 3088,
+   "lines": 3111,
    "done": 0,
    "common": true
   },
@@ -72,12 +72,12 @@
    "n": 2,
    "name": "Inventario y costo",
    "state": "done",
-   "note": "11.944 líneas"
+   "note": "12.214 líneas"
   },
   {
    "n": 3,
    "name": "Glosario y fichas",
-   "state": "pending",
+   "state": "in_progress",
    "note": null
   },
   {

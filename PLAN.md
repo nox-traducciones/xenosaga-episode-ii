@@ -30,6 +30,9 @@ Antes de esto no se decide nada más.
 - [x] Adaptador: exportar el texto al formato común (`source` de `loc.json`) e importarlo de vuelta.
 - [x] Ida y vuelta idéntica: exportar e importar sin cambios da los mismos archivos.
 - [ ] Caracteres: si la fuente tiene las letras españolas, o cómo se agregan (T-5).
+- [x] Textos fijos del ejecutable y de la tarjeta de memoria (`tools/exe.py`).
+- [x] Imágenes con texto: inventario y transcripción (TECH.md).
+- [ ] Imágenes con texto: redibujarlas (22 resúmenes y los rótulos).
 - [ ] Límites: bytes, ancho y renglones de cada tipo de texto (T-3, T-4), y sus chequeos en `hooks`.
 - [ ] Pseudolocalización: todo el texto más largo y con letras españolas, en el juego, para ver cortes y glifos que faltan.
 - [ ] Completar TECH.md y `loc.json` (`codes`, `fixed_break`, `excluded`, `sections`).
@@ -44,20 +47,21 @@ Estimación (la de Xenosaga I: traductor, revisor y corrector, unos 130.000 toke
 | Sección | Líneas | Palabras | Lotes | Tokens (aprox.) |
 |---|---:|---:|---:|---:|
 | Campo | 5.027 | 74.004 | 21 | 2,61 M |
-| Historia | 3.088 | 19.480 | 13 | 1,61 M |
+| Historia | 3.111 | 21.176 | 14 | 1,65 M |
 | Combate | 1.830 | 8.519 | 8 | 0,95 M |
-| Secundarias | 538 | 7.150 | 3 | 0,28 M |
+| Secundarias | 538 | 6.100 | 3 | 0,28 M |
 | Objetos y equipo | 790 | 4.116 | 4 | 0,41 M |
-| Interfaz | 469 | 1.938 | 2 | 0,24 M |
+| Interfaz | 716 | 2.485 | 3 | 0,36 M |
 | Criaturas | 123 | 236 | 1 | 0,06 M |
 | Lugares | 79 | 120 | 1 | 0,04 M |
-| **Total** | **11.944** | **115.563** | **53** | **6,2 M** |
+| **Total** | **12.214** | **116.756** | **55** | **6,4 M** |
 
-Sin contar el glosario, las fichas, las líneas delicadas ni los textos del ejecutable.
+Sin contar el glosario, las fichas, las líneas delicadas ni el redibujo de las imágenes.
 
 ### Fase 3. Glosario y fichas
 
-- [ ] Glosario: el terminólogo propone las filas.
+- [x] Glosario: términos heredados de Xenosaga Episode I que salen en este juego.
+- [ ] Glosario: el terminólogo propone las filas de lo nuevo.
 - [ ] Fichas de personajes: el perfilador, antes de cada sección.
 - [ ] DECISIONS.md y PENDING.md al día.
 
