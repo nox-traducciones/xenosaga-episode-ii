@@ -142,7 +142,7 @@ Las filas *XS1 fecha* se heredan de Xenosaga Episode I [DECISIONS 2026-12-27]: s
 | Daddy | papi | XS1 2026-11-30 | Cómo nombra MOMO a su padre; también Shion, de niña, en su recuerdo. |
 | Roger | Recibido | XS1 2026-12-01 | respuesta por radio (escenas, combate). |
 | Affirmative | Afirmativo | XS1 2026-12-01 | respuesta militar (escenas); no se confunde con «Entendido». |
-| Agent Bunnie | Agente Bunnie | DECISIONS 2026-12-30 | Rótulo de quien habla; «agente» a media frase. Género pendiente. |
+| Agent Bunnie | Agente Bunnie | DECISIONS 2026-12-30 | Rótulo de quien habla; «agente» a media frase. Masculino, como Ukun en Episode I [DECISIONS 2026-12-30]. |
 
 ### Organizaciones
 
@@ -1029,7 +1029,7 @@ Las filas *XS1 fecha* se heredan de Xenosaga Episode I [DECISIONS 2026-12-27]: s
 | Regenerate Space-Time | Regenerar el espacio-tiempo | DECISIONS 2026-12-30 |  |
 | Drain Fluids | Absorción de fluidos | DECISIONS 2026-12-30 |  |
 | Drain Spirit | Absorción de espíritu | DECISIONS 2026-12-30 |  |
-| Almighty Calus | Callo todopoderoso | DECISIONS 2026-12-30 | Provisional: PENDING.md. |
+| Almighty Calus | Callo todopoderoso | DECISIONS 2026-12-30 | El *callus* de la biología (japonés, カルス). |
 | Unbreakable Block | Bloqueo inquebrantable | DECISIONS 2026-12-30 |  |
 
 ### Ataques: mitología, religión y literatura
@@ -1094,7 +1094,7 @@ Las filas *XS1 fecha* se heredan de Xenosaga Episode I [DECISIONS 2026-12-27]: s
 | Mahakala - Spirit Sword | Mahakala: Espada espiritual | DECISIONS 2026-12-30 |  |
 | Summon Chaaya | Invocar a Chaaya | DECISIONS 2026-12-30 | «Chaaya»: «sombra», en sánscrito. |
 | Suppress Chaaya | Suprimir a Chaaya | DECISIONS 2026-12-30 |  |
-| March of Meros | Marcha de Melos | DECISIONS 2026-12-30 | Provisional: PENDING.md. |
+| March of Meros | Marcha de Melos | DECISIONS 2026-12-30 | De *¡Corre, Melos!* (japonés, メロス). |
 | Invitation to a Dance | Invitación a la danza | DECISIONS 2026-12-30 | Título de una obra de Weber. |
 | Curse of Gartes | Maldición de Gartes | DECISIONS 2026-12-30 | «Gartes» queda: no se sabe qué es. |
 
@@ -1130,7 +1130,7 @@ Las filas *XS1 fecha* se heredan de Xenosaga Episode I [DECISIONS 2026-12-27]: s
 | Spiral Blade | Hoja espiral | DECISIONS 2026-12-30 |  |
 | Heca Strike | Golpe Heca | DECISIONS 2026-12-30 | «Heca» queda: no se sabe qué es. |
 | Hedge Smash | Aplastamiento Hedge | DECISIONS 2026-12-30 | Pareja de «Heca Strike», del mismo jefe: se toma como nombre propio, no como «seto». |
-| Armed Bug Now | Bagh nakh armado | DECISIONS 2026-12-30 | Provisional: PENDING.md. |
+| Armed Bug Now | Bagh nakh armado | DECISIONS 2026-12-30 | Arma india en forma de garras (japonés, バグ・ナウ). |
 | Raucous Dance | Danza estridente | DECISIONS 2026-12-30 |  |
 | Raucous Dance - Madness | Danza estridente: Locura | DECISIONS 2026-12-30 |  |
 

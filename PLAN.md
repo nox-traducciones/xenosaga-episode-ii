@@ -6,7 +6,7 @@ Se cierran en la fase 0, porque son caras de cambiar después.
 
 - **Variante:** español neutro (*tú*/*ustedes*, sin regionalismos de ningún país).
 - **Original:** versión USA en inglés, dos discos: SLUS-20892 (disco 1) y SLUS-21133 (disco 2).
-- **Otra versión de apoyo:** la japonesa, solo para género, sujeto omitido y trato (E-1), como en Episode I. La consigue el usuario; se conecta en la fase 1 (`support` de `loc.json`).
+- **Otra versión de apoyo:** la japonesa, solo para género, sujeto omitido y trato (E-1), como en Episode I. Discos SLPS-25368 y SLPS-25369; va en `support` de `loc.json`.
 - **Terminología oficial:** no hay traducción oficial al español de Xenosaga. Fuente oficial parcial: los Xenoblade en español, en los términos que comparten (G-1). Mandan el glosario, las fichas y los tratos de [Xenosaga Episode I](https://github.com/nox-traducciones/xenosaga-episode-i); los nombres propios y términos de la serie quedan como en el inglés oficial.
 - **Pruebas:** en PCSX2. Entrega: un parche xdelta por disco, sobre las ISO USA.
 - **Sin spoilers:** los documentos, los commits y el chat nombran zonas o archivos, nunca hechos de la historia.
@@ -33,7 +33,7 @@ Antes de esto no se decide nada más.
 - [x] Textos fijos del ejecutable y de la tarjeta de memoria (`tools/exe.py`).
 - [x] Imágenes con texto: inventario y transcripción (TECH.md).
 - [x] Imágenes con texto: redibujarlas (22 resúmenes y los rótulos).
-- [ ] Versión japonesa de apoyo: extraerla y conectarla a cada línea.
+- [x] Versión japonesa de apoyo: extraerla y conectarla a cada línea (`tools/support.py`).
 - [x] Límites: bytes, ancho y renglones de cada tipo de texto (T-3, T-4), y sus chequeos en `hooks`.
 - [x] Pseudolocalización: todo el texto más largo y con letras españolas, en el juego, para ver cortes y glifos que faltan (las pantallas que faltan ver, en PENDING.md).
 - [x] Completar TECH.md y `loc.json` (`codes`, `fixed_break`, `excluded`, `sections`).

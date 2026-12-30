@@ -13,6 +13,7 @@ Lo que se programó para este juego: el adaptador del kit y lo propio. Lo que se
 | `fonts/` | Fuentes libres (OFL) con las que se componen, con su licencia |
 | `gs.py` | Texturas `.xtx` y `.txy`: leerlas y escribirlas |
 | `arx.py` | Compresión ARX (pantalla de título) |
+| `support.py` | Versión japonesa de apoyo, emparejada línea a línea: `python3 tools/support.py` |
 | `text.py` | Codificación del texto del juego |
 | `hooks.py` | Ganchos de `loc.py check` |
 | `xsarc.py` | Índices de los contenedores `XENOSAGA.*` |

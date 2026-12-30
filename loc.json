@@ -93,5 +93,8 @@
   "encoding": "utf-8",
   "spanish_checks": true,
   "hooks": "tools/hooks.py",
-  "support": null
+  "support": {
+    "file": "../local/xenosaga-episode-ii/support.jsonl",
+    "field": "ja"
+  }
 }
