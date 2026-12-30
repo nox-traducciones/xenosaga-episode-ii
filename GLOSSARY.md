@@ -280,7 +280,6 @@ Las filas *XS1 fecha* se heredan de Xenosaga Episode I [DECISIONS 2026-12-27]: s
 | MEMORY CARD slot 1 | Ranura 1 de MEMORY CARD | XS1 (traducción) | Igual con la 2. |
 | MEMORY CARD slot 2 | Ranura 2 de MEMORY CARD | XS1 (traducción) |  |
 | Is this okay | ¿Está bien? | XS1 (traducción) |  |
-| No | No | XS1 (traducción) | Respuesta. En la U.M.N. y Segment File es «No.» de número: «N.º» (XS1, «n.º»). |
 | Select character | Elige un personaje | XS1 (traducción) |  |
 
 ### Menú principal
@@ -530,6 +529,11 @@ Las filas *XS1 fecha* se heredan de Xenosaga Episode I [DECISIONS 2026-12-27]: s
 | Yuriev Institute | Instituto Yuriev | XS1 (texto) | Variante: «the Institute» → «el Instituto». |
 | Fifth Jerusalem | Quinta Jerusalén | XS1 (texto) | Capital de la Federación. |
 | Space Port | puerto espacial | XS1 (texto) | Variante «space port». Rótulo de lugar: «Puerto espacial». |
+| Second Miltian government | gobierno de Segunda Miltia | XS1 (texto) |  |
+| Old Miltian government | gobierno de la Antigua Miltia | XS1 (texto) |  |
+| Old Miltian space | espacio de la Antigua Miltia | XS1 (texto) |  |
+| Old Miltian | de la Antigua Miltia | XS1 (texto) |  |
+| Second Miltian Parliament | Parlamento de Segunda Miltia | XS1 (texto) |  |
 | Miltian government | gobierno de Miltia | XS1 (texto) | «Second Miltian government» → «gobierno de Segunda Miltia»; «Old Miltian government» → «gobierno de la Antigua Miltia». |
 | Miltian space | espacio de Miltia | XS1 (texto) | «Old Miltian space» → «espacio de la Antigua Miltia». |
 | Miltian Star System | sistema estelar de Miltia | XS1 (texto) | Variante: «Miltian system» → «sistema de Miltia». |
@@ -1546,7 +1550,7 @@ Las filas *XS1 fecha* se heredan de Xenosaga Episode I [DECISIONS 2026-12-27]: s
 
 ### Rótulos y palabras sueltas
 
-Valen en los menús y el combate; en un diálogo se traducen según el sentido. `loc.py` no las comprueba (la cabecera no empieza por «Inglés»).
+Valen en los menús y el combate; en un diálogo se traducen según el sentido. `loc.py` no las comprueba (la cabecera no empieza por «Inglés»). Las filas de idiomas van al final: `loc.py` toma «Japanese» o «English» por una cabecera.
 
 | Rótulo | Español | Fuente | Nota |
 |---|---|---|---|
@@ -1661,7 +1665,6 @@ Valen en los menús y el combate; en un diálogo se traducen según el sentido. 
 | Stereo | Estéreo | XS1 (traducción) |  |
 | ON | Activado | XS1 (traducción) |  |
 | OFF | Desactivado | XS1 (traducción) |  |
-| English | Inglés | Oficial: XC1 DE, XC3 |  |
 | button | botón | XS1 |  |
 | ITEM | OBJETO | XS1 |  |
 | MOVE | MOVER | XS1 |  |
@@ -1925,6 +1928,8 @@ Valen en los menús y el combate; en un diálogo se traducen según el sentido. 
 | passcode | código de acceso | DECISIONS 2026-12-30 | Variante: «pass code». «password» → «contraseña». |
 | Rescue | ¡Rescate! | DECISIONS 2026-12-30 |  |
 | Acknowledged | Entendido | DECISIONS 2026-12-30 | KOS-MOS y Ziggy. No se confunde con «Recibido» ni «Afirmativo». |
+| No | No | XS1 (traducción) | Respuesta. En la U.M.N. y Segment File es «No.» de número: «N.º» (XS1, «n.º»). |
+| English | Inglés | Oficial: XC1 DE, XC3 |  |
 
 ### Nombres que no cambian
 

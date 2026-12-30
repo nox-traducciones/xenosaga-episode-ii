@@ -43,19 +43,19 @@ Antes de esto no se decide nada más.
 - [x] Volumen por sección (`loc.py progress`).
 - [x] Costo estimado por sección, antes de empezarla.
 
-Estimación (la de Xenosaga I: traductor, revisor y corrector, unos 130.000 tokens cada 250 líneas):
+Medido en `campo-001` (160 líneas, 13.800 caracteres): traductor, 109.000 tokens; revisor, 136.000; corrector, 86.000; editor, 57.000. En total, unos 390.000. La primera estimación, 130.000 por lote y 6,4 M en total, se quedaba corta: con las 18 líneas del set de oro cada agente ya gasta entre 73.000 y 97.000, casi todo en leer las reglas. Por eso conviene un lote más grande: uno del doble se calcula en unos 470.000, por comprobar.
 
-| Sección | Líneas | Palabras | Lotes | Tokens (aprox.) |
-|---|---:|---:|---:|---:|
-| Campo | 5.027 | 74.004 | 21 | 2,61 M |
-| Historia | 3.111 | 21.176 | 14 | 1,65 M |
-| Combate | 1.830 | 8.519 | 8 | 0,95 M |
-| Secundarias | 538 | 6.100 | 3 | 0,28 M |
-| Objetos y equipo | 790 | 4.116 | 4 | 0,41 M |
-| Interfaz | 716 | 2.485 | 3 | 0,36 M |
-| Criaturas | 123 | 236 | 1 | 0,06 M |
-| Lugares | 79 | 120 | 1 | 0,04 M |
-| **Total** | **12.214** | **116.756** | **55** | **6,4 M** |
+| Sección | Líneas | Palabras | Lotes de 13.000 caracteres | Tokens así | Tokens con lotes del doble |
+|---|---:|---:|---:|---:|---:|
+| Campo | 5.027 | 74.004 | 30,1 | 11,7 M | 7,1 M |
+| Historia | 3.111 | 21.176 | 8,9 | 3,5 M | 2,1 M |
+| Combate | 1.830 | 8.519 | 3,2 | 1,3 M | 0,8 M |
+| Secundarias | 538 | 6.100 | 2,4 | 0,9 M | 0,6 M |
+| Objetos y equipo | 790 | 4.116 | 1,7 | 0,7 M | 0,4 M |
+| Interfaz | 716 | 2.485 | 1,1 | 0,4 M | 0,3 M |
+| Criaturas | 123 | 236 | 0,1 | 0,0 M | 0,0 M |
+| Lugares | 79 | 120 | 0,0 | 0,0 M | 0,0 M |
+| **Total** | **12.214** | **116.756** | **47,5** | **18,5 M** | **11,2 M** |
 
 El glosario costó unos 0,9 M de tokens (tres terminólogos) y las fichas, 0,8 M (tres perfiladores). La tabla no cuenta el glosario, las fichas, las líneas delicadas ni el redibujo de las imágenes.
 
@@ -76,7 +76,7 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
 
 ### Fase 5. Piloto
 
-- [ ] Un primer lote de cada tipo de texto con el equipo completo.
+- [ ] Un primer lote de cada tipo de texto con el equipo completo: Campo (`campo-001`); faltan Historia, menús y lugares, objetos y criaturas, Combate y Secundarias.
 - [ ] Ajustar documentos y roles con lo que salga (y volver a pasar el set de oro si cambia un prompt).
 
 ### Fase 6. Traducción
