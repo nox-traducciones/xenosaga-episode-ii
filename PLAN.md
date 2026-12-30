@@ -34,9 +34,9 @@ Antes de esto no se decide nada más.
 - [x] Imágenes con texto: inventario y transcripción (TECH.md).
 - [x] Imágenes con texto: redibujarlas (22 resúmenes y los rótulos).
 - [ ] Versión japonesa de apoyo: extraerla y conectarla a cada línea.
-- [ ] Límites: bytes, ancho y renglones de cada tipo de texto (T-3, T-4), y sus chequeos en `hooks`.
-- [ ] Pseudolocalización: todo el texto más largo y con letras españolas, en el juego, para ver cortes y glifos que faltan.
-- [ ] Completar TECH.md y `loc.json` (`codes`, `fixed_break`, `excluded`, `sections`).
+- [x] Límites: bytes, ancho y renglones de cada tipo de texto (T-3, T-4), y sus chequeos en `hooks`.
+- [x] Pseudolocalización: todo el texto más largo y con letras españolas, en el juego, para ver cortes y glifos que faltan (las pantallas que faltan ver, en PENDING.md).
+- [x] Completar TECH.md y `loc.json` (`codes`, `fixed_break`, `excluded`, `sections`).
 
 ### Fase 2. Inventario y costo
 

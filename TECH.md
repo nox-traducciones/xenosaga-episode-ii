@@ -29,6 +29,7 @@ Lo que mostró la prueba técnica (fase 1). Las herramientas están en `tools/`;
 - **T-1** Los códigos (variables, etiquetas, colores, nombres insertados) quedan intactos y en el mismo orden que en el original. Los reconoce la lista `codes` de `loc.json`. (`codigos`)
   - `£°`, el número de la ranura de la tarjeta de memoria: el juego lo busca en el texto y lo cambia por 1 o 2, así que puede ir en cualquier parte.
   - `●` (bytes A1 FC), en los mensajes del combate: espera el botón. Va donde está en el original, casi siempre al final: con texto detrás, el combate se queda parado.
+  - `\(` y `\)`, marcas en misiones y ciudadanos: van en pareja, alrededor de lo mismo que en el original.
   - `%%`, el signo de porcentaje en algunos textos de campo.
   - `{0C808080}`, `{1903}` y demás entre llaves (solo en `exe/`): órdenes de la fuente (color, posición).
   - `$colRRGGBB;` y `$colcRRGGBB;`, color; `$zoomN;`, tamaño; `$rxN;` y `$ryN;`, posición; `&NN`, icono de botón; `<○>`, `<□>`, `<△>`, `<×>`, botones; `%x` (tutorial), órdenes del visor, por confirmar cuáles.
@@ -50,6 +51,6 @@ Lo que mostró la prueba técnica (fase 1). Las herramientas están en `tools/`;
 
 ## Qué se traduce
 
-- **T-6** Lo que no se traduce ni cuenta (restos sin localizar, textos de prueba) va en `excluded` de `loc.json`. Aquí: el relleno de misiones con «xxxxxxxxxx», que lo saca `hooks.excluded`.
+- **T-6** Lo que no se traduce ni cuenta (restos sin localizar, textos de prueba) va en `excluded` de `loc.json`. Aquí: el relleno de misiones con «xxxxxxxxxx», y los huecos sin uso de `MainMenu.txd` («Shion reserve», «-reserve-»), que los saca `hooks.excluded`.
 - **T-7** Solo se traducen los textos que ve el jugador. Los nombres internos (archivos, etiquetas) no se exportan y no se tocan.
 - **T-8** Toda línea del lote se traduce completa: ninguna queda vacía, igual al original ni con frases del original (o de la versión de apoyo) mezcladas. (`vacia`, `sin_traducir`, `ingles_mezclado`, `japones_mezclado`)

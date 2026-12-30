@@ -164,6 +164,9 @@ class Shaded:
             if v[0] > 3 * halo:
                 self.rows[y] = sum(v) / len(v)
         assert self.rows, 'no se encontró la letra'
+        top = max(self.rows, key=self.rows.get)
+        for y in range(top):            # de ahí para arriba van las tildes
+            self.rows[y] = self.rows[top]
 
     def paint(self, m):
         w, _ = m.size

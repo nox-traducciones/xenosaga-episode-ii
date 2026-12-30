@@ -2,7 +2,7 @@
 
 check: opciones de un menú: una por renglón, tantas como el original; ancho de los
 renglones que el juego no parte solo (T-3); textos dibujados que no entran (T-3); letras que un lector del juego junta (T-5).
-excluded: relleno de misiones que el juego nunca muestra (T-6).
+excluded: relleno de misiones y huecos de los menús, que el juego nunca muestra (T-6).
 """
 import re
 import sys
@@ -26,6 +26,7 @@ WIDTHS = dict(zip(
      9, 15,
      11, 11, 5, 12, 10, 10, 10, 14, 10, 5, 16, 13, 13, 13, 5, 9, 9, 9, 20, 11, 17, 9, 9, 5, 5, 8, 9, 4, 7, 15, 16,
      11, 11, 14)))
+RESERVE = re.compile(r'\breserve-?$')       # huecos sin uso de MainMenu.txd («Shion reserve»)
 CODE = re.compile(r'\$[a-z]+[\w,.\-]*;|\{[0-9A-F]+\}|●')
 BOXES = [       # (textos, ancho del renglón, separación entre letras)
     (re.compile(r'0/cf/en/sc8|\d/movie/'), 478, 0.5),       # escenas: más ancho, se descuadra y se corta
@@ -57,7 +58,10 @@ def missing_chars(key, es):
 
 
 def excluded(key, item):
-    return bool(item) and 'xxxxxxxxxx' in (item.get('en') or item.get('src') or '')
+    en = (item or {}).get('en') or (item or {}).get('src') or ''
+    if 'yosikawa/' in key and (RESERVE.search(en) or not re.search('[A-Za-z]', re.sub(r'\$[^;]*;|%P', '', en))):
+        return True
+    return 'xxxxxxxxxx' in en
 
 
 @lru_cache(None)
