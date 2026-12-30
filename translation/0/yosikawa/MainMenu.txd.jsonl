@@ -1,0 +1,386 @@
+{"key": "0/yosikawa/MainMenu.txd#0000", "es": "chaos"}
+{"key": "0/yosikawa/MainMenu.txd#0001", "es": "KOS-MOS"}
+{"key": "0/yosikawa/MainMenu.txd#0002", "es": "Shion"}
+{"key": "0/yosikawa/MainMenu.txd#0003", "es": "Jin"}
+{"key": "0/yosikawa/MainMenu.txd#0004", "es": "Ziggy"}
+{"key": "0/yosikawa/MainMenu.txd#0005", "es": "MOMO"}
+{"key": "0/yosikawa/MainMenu.txd#0006", "es": "Jr."}
+{"key": "0/yosikawa/MainMenu.txd#0007", "es": "E.S. Dinah"}
+{"key": "0/yosikawa/MainMenu.txd#0008", "es": "E.S. Zebulun"}
+{"key": "0/yosikawa/MainMenu.txd#0009", "es": "E.S. Asher"}
+{"key": "0/yosikawa/MainMenu.txd#0012", "es": "Canaan"}
+{"key": "0/yosikawa/MainMenu.txd#0013", "es": "Allen"}
+{"key": "0/yosikawa/MainMenu.txd#0017", "es": "chaos"}
+{"key": "0/yosikawa/MainMenu.txd#0018", "es": "KOS-MOS"}
+{"key": "0/yosikawa/MainMenu.txd#0019", "es": "Shion"}
+{"key": "0/yosikawa/MainMenu.txd#0020", "es": "Jin"}
+{"key": "0/yosikawa/MainMenu.txd#0021", "es": "Ziggy"}
+{"key": "0/yosikawa/MainMenu.txd#0022", "es": "MOMO"}
+{"key": "0/yosikawa/MainMenu.txd#0023", "es": "Jr."}
+{"key": "0/yosikawa/MainMenu.txd#0024", "es": "E.S. Dinah"}
+{"key": "0/yosikawa/MainMenu.txd#0025", "es": "E.S. Zebulun"}
+{"key": "0/yosikawa/MainMenu.txd#0026", "es": "E.S. Asher"}
+{"key": "0/yosikawa/MainMenu.txd#0029", "es": "Canaan"}
+{"key": "0/yosikawa/MainMenu.txd#0030", "es": "Allen"}
+{"key": "0/yosikawa/MainMenu.txd#0054", "es": "Nivel 1"}
+{"key": "0/yosikawa/MainMenu.txd#0055", "es": "Nivel 2"}
+{"key": "0/yosikawa/MainMenu.txd#0056", "es": "Nivel 3"}
+{"key": "0/yosikawa/MainMenu.txd#0057", "es": "Nivel 4"}
+{"key": "0/yosikawa/MainMenu.txd#0058", "es": "Clase A"}
+{"key": "0/yosikawa/MainMenu.txd#0059", "es": "Clase B"}
+{"key": "0/yosikawa/MainMenu.txd#0060", "es": "Clase C"}
+{"key": "0/yosikawa/MainMenu.txd#0061", "es": "Clase D"}
+{"key": "0/yosikawa/MainMenu.txd#0062", "es": "Clase E"}
+{"key": "0/yosikawa/MainMenu.txd#0063", "es": "Clase F"}
+{"key": "0/yosikawa/MainMenu.txd#0064", "es": "Clase G"}
+{"key": "0/yosikawa/MainMenu.txd#0065", "es": "Clase H"}
+{"key": "0/yosikawa/MainMenu.txd#0066", "es": "Pts.C necesarios:"}
+{"key": "0/yosikawa/MainMenu.txd#0067", "es": "Pts.H necesarios:"}
+{"key": "0/yosikawa/MainMenu.txd#0068", "es": "¿Aprender?"}
+{"key": "0/yosikawa/MainMenu.txd#0069", "es": "Sí"}
+{"key": "0/yosikawa/MainMenu.txd#0070", "es": "No"}
+{"key": "0/yosikawa/MainMenu.txd#0071", "es": "completada."}
+{"key": "0/yosikawa/MainMenu.txd#0072", "es": ": ya hay clases disponibles."}
+{"key": "0/yosikawa/MainMenu.txd#0073", "es": "Advertencia: no se puede desplegar."}
+{"key": "0/yosikawa/MainMenu.txd#0074", "es": "Elige un copiloto."}
+{"key": "0/yosikawa/MainMenu.txd#0075", "es": "Bonus de clase:"}
+{"key": "0/yosikawa/MainMenu.txd#0076", "es": "puntos obtenidos."}
+{"key": "0/yosikawa/MainMenu.txd#0080", "es": "Toque espiritual"}
+{"key": "0/yosikawa/MainMenu.txd#0081", "es": "Estallido angelical"}
+{"key": "0/yosikawa/MainMenu.txd#0082", "es": "Sello divino"}
+{"key": "0/yosikawa/MainMenu.txd#0083", "es": "Cruz espiritual"}
+{"key": "0/yosikawa/MainMenu.txd#0084", "es": "Golpe espiritual"}
+{"key": "0/yosikawa/MainMenu.txd#0085", "es": "Disparo angelical"}
+{"key": "0/yosikawa/MainMenu.txd#0086", "es": "Ira celestial"}
+{"key": "0/yosikawa/MainMenu.txd#0087", "es": "T-ARTS 1"}
+{"key": "0/yosikawa/MainMenu.txd#0088", "es": "T-ARTS 2"}
+{"key": "0/yosikawa/MainMenu.txd#0089", "es": "T-ARTS 3"}
+{"key": "0/yosikawa/MainMenu.txd#0090", "es": "T-ARTS 4"}
+{"key": "0/yosikawa/MainMenu.txd#0091", "es": "T-ARTS 5"}
+{"key": "0/yosikawa/MainMenu.txd#0092", "es": "T-ARTS 6"}
+{"key": "0/yosikawa/MainMenu.txd#0093", "es": "T-ARTS 7"}
+{"key": "0/yosikawa/MainMenu.txd#0094", "es": "Electrodisparo"}
+{"key": "0/yosikawa/MainMenu.txd#0095", "es": "Electrorrayo"}
+{"key": "0/yosikawa/MainMenu.txd#0096", "es": "Electroestallido"}
+{"key": "0/yosikawa/MainMenu.txd#0101", "es": "Hoja de tempestad"}
+{"key": "0/yosikawa/MainMenu.txd#0102", "es": "Hoja de viento"}
+{"key": "0/yosikawa/MainMenu.txd#0103", "es": "Hoja giratoria"}
+{"key": "0/yosikawa/MainMenu.txd#0104", "es": "Hoja ascendente"}
+{"key": "0/yosikawa/MainMenu.txd#0105", "es": "Golpe tornado"}
+{"key": "0/yosikawa/MainMenu.txd#0106", "es": "Hoja voladora"}
+{"key": "0/yosikawa/MainMenu.txd#0107", "es": "Rapaz"}
+{"key": "0/yosikawa/MainMenu.txd#0108", "es": "Combo uno"}
+{"key": "0/yosikawa/MainMenu.txd#0109", "es": "Combo dos"}
+{"key": "0/yosikawa/MainMenu.txd#0110", "es": "Combo tres"}
+{"key": "0/yosikawa/MainMenu.txd#0111", "es": "Combo cuatro"}
+{"key": "0/yosikawa/MainMenu.txd#0112", "es": "Golpe explosivo"}
+{"key": "0/yosikawa/MainMenu.txd#0113", "es": "Hoja explosiva"}
+{"key": "0/yosikawa/MainMenu.txd#0115", "es": "Petirrojo"}
+{"key": "0/yosikawa/MainMenu.txd#0116", "es": "Alondra"}
+{"key": "0/yosikawa/MainMenu.txd#0117", "es": "Gorrión"}
+{"key": "0/yosikawa/MainMenu.txd#0122", "es": "Desenfunde rápido"}
+{"key": "0/yosikawa/MainMenu.txd#0123", "es": "Giro rápido"}
+{"key": "0/yosikawa/MainMenu.txd#0124", "es": "Caída rápida"}
+{"key": "0/yosikawa/MainMenu.txd#0125", "es": "Disparo rápido"}
+{"key": "0/yosikawa/MainMenu.txd#0126", "es": "Manos cruzadas"}
+{"key": "0/yosikawa/MainMenu.txd#0127", "es": "Cruce"}
+{"key": "0/yosikawa/MainMenu.txd#0128", "es": "Cielo letal"}
+{"key": "0/yosikawa/MainMenu.txd#0129", "es": "Cuerpo a cuerpo"}
+{"key": "0/yosikawa/MainMenu.txd#0130", "es": "Bláster láser"}
+{"key": "0/yosikawa/MainMenu.txd#0131", "es": "Bláster láser"}
+{"key": "0/yosikawa/MainMenu.txd#0132", "es": "Puño espiral"}
+{"key": "0/yosikawa/MainMenu.txd#0133", "es": "Puño tornado"}
+{"key": "0/yosikawa/MainMenu.txd#0134", "es": "Dragones gemelos"}
+{"key": "0/yosikawa/MainMenu.txd#0135", "es": "Estallido encadenado"}
+{"key": "0/yosikawa/MainMenu.txd#0136", "es": "Tormenta de meteoros"}
+{"key": "0/yosikawa/MainMenu.txd#0137", "es": "X-BUSTER"}
+{"key": "0/yosikawa/MainMenu.txd#0138", "es": "Hoja de hierro"}
+{"key": "0/yosikawa/MainMenu.txd#0139", "es": "Patada"}
+{"key": "0/yosikawa/MainMenu.txd#0140", "es": "Tiro con arco"}
+{"key": "0/yosikawa/MainMenu.txd#0141", "es": "Tiro con arco"}
+{"key": "0/yosikawa/MainMenu.txd#0142", "es": "Lluvia de flechas"}
+{"key": "0/yosikawa/MainMenu.txd#0143", "es": "Flecha de luz estelar"}
+{"key": "0/yosikawa/MainMenu.txd#0144", "es": "Arco dorado"}
+{"key": "0/yosikawa/MainMenu.txd#0145", "es": "Rondó de hielo"}
+{"key": "0/yosikawa/MainMenu.txd#0146", "es": "Patada potente"}
+{"key": "0/yosikawa/MainMenu.txd#0147", "es": "Aird"}
+{"key": "0/yosikawa/MainMenu.txd#0148", "es": "Estallido de meteoro"}
+{"key": "0/yosikawa/MainMenu.txd#0149", "es": "Lanza de escudo"}
+{"key": "0/yosikawa/MainMenu.txd#0150", "es": "Ametralladora Gatling"}
+{"key": "0/yosikawa/MainMenu.txd#0151", "es": "Ametralladora Gatling"}
+{"key": "0/yosikawa/MainMenu.txd#0152", "es": "Disparo destructor"}
+{"key": "0/yosikawa/MainMenu.txd#0153", "es": "Estallido Gatling"}
+{"key": "0/yosikawa/MainMenu.txd#0154", "es": "Alas de luz"}
+{"key": "0/yosikawa/MainMenu.txd#0155", "es": "Tormenta de hielo"}
+{"key": "0/yosikawa/MainMenu.txd#0156", "es": "Destructor solar"}
+{"key": "0/yosikawa/MainMenu.txd#0157", "es": "Destructor de Odín"}
+{"key": "0/yosikawa/MainMenu.txd#0158", "es": "Hoja de luz de luna"}
+{"key": "0/yosikawa/MainMenu.txd#0159", "es": "Filo de hielo"}
+{"key": "0/yosikawa/MainMenu.txd#0160", "es": "Velo explosivo"}
+{"key": "0/yosikawa/MainMenu.txd#0161", "es": "Nocturno elemental"}
+{"key": "0/yosikawa/MainMenu.txd#0162", "es": "Réquiem del arcángel"}
+{"key": "0/yosikawa/MainMenu.txd#0163", "es": "Rayo Hechizo doble"}
+{"key": "0/yosikawa/MainMenu.txd#0164", "es": "Puño en cruz"}
+{"key": "0/yosikawa/MainMenu.txd#0165", "es": "Bomba gravitatoria"}
+{"key": "0/yosikawa/MainMenu.txd#0166", "es": "Dueto de plata"}
+{"key": "0/yosikawa/MainMenu.txd#0167", "es": "Golpe potente"}
+{"key": "0/yosikawa/MainMenu.txd#0168", "es": "Corazón de león"}
+{"key": "0/yosikawa/MainMenu.txd#0169", "es": "Hilbert en cruz"}
+{"key": "0/yosikawa/MainMenu.txd#0170", "es": "Milagro bendito"}
+{"key": "0/yosikawa/MainMenu.txd#0171", "es": "Destructor gemelo"}
+{"key": "0/yosikawa/MainMenu.txd#0172", "es": "Gran ronda"}
+{"key": "0/yosikawa/MainMenu.txd#0173", "es": "Ritornelo ardiente"}
+{"key": "0/yosikawa/MainMenu.txd#0174", "es": "Hoja de fénix"}
+{"key": "0/yosikawa/MainMenu.txd#0175", "es": "MINIGUN"}
+{"key": "0/yosikawa/MainMenu.txd#0176", "es": "MICROMISIL"}
+{"key": "0/yosikawa/MainMenu.txd#0177", "es": "HOJA DRAGÓN"}
+{"key": "0/yosikawa/MainMenu.txd#0178", "es": "X-BUSTER"}
+{"key": "0/yosikawa/MainMenu.txd#0180", "es": "Objetos"}
+{"key": "0/yosikawa/MainMenu.txd#0181", "es": "Objetos importantes"}
+{"key": "0/yosikawa/MainMenu.txd#0182", "es": "Habilidades equipadas"}
+{"key": "0/yosikawa/MainMenu.txd#0183", "es": "Habilidades etéricas"}
+{"key": "0/yosikawa/MainMenu.txd#0184", "es": "Habilidades dominadas"}
+{"key": "0/yosikawa/MainMenu.txd#0185", "es": "Clase"}
+{"key": "0/yosikawa/MainMenu.txd#0186", "es": "Grupo de combate"}
+{"key": "0/yosikawa/MainMenu.txd#0187", "es": "Elegir líder"}
+{"key": "0/yosikawa/MainMenu.txd#0188", "es": "Ataques individuales"}
+{"key": "0/yosikawa/MainMenu.txd#0189", "es": "Ataques dobles"}
+{"key": "0/yosikawa/MainMenu.txd#0190", "es": "Ataques normales"}
+{"key": "0/yosikawa/MainMenu.txd#0191", "es": "Ataques especiales"}
+{"key": "0/yosikawa/MainMenu.txd#0192", "es": "Equipar accesorios"}
+{"key": "0/yosikawa/MainMenu.txd#0193", "es": "Habilidades"}
+{"key": "0/yosikawa/MainMenu.txd#0194", "es": "Tutorial"}
+{"key": "0/yosikawa/MainMenu.txd#0195", "es": "Elegir personaje"}
+{"key": "0/yosikawa/MainMenu.txd#0196", "es": "Éter"}
+{"key": "0/yosikawa/MainMenu.txd#0200", "es": "Buscar partida completada"}
+{"key": "0/yosikawa/MainMenu.txd#0201", "es": "Xenosaga EPISODE I"}
+{"key": "0/yosikawa/MainMenu.txd#0202", "es": "Xenosaga EPISODE I Reloaded"}
+{"key": "0/yosikawa/MainMenu.txd#0203", "es": "Xenosaga Freaks"}
+{"key": "0/yosikawa/MainMenu.txd#0206", "es": "¡Desbloquea contenido especial de Xenosaga EPISODE II!"}
+{"key": "0/yosikawa/MainMenu.txd#0207", "es": "¿Buscar la partida completada de Xenosaga EPISODE I?"}
+{"key": "0/yosikawa/MainMenu.txd#0208", "es": "Sin Memory Card (8MB) (para PlayStation®2) insertada."}
+{"key": "0/yosikawa/MainMenu.txd#0209", "es": "$rx116;$ry30;No hay ninguna partida completada."}
+{"key": "0/yosikawa/MainMenu.txd#0210", "es": "Búsqueda de partida completada: finalizada."}
+{"key": "0/yosikawa/MainMenu.txd#0211", "es": "$rx126;¡Contenido desbloqueado!"}
+{"key": "0/yosikawa/MainMenu.txd#0212", "es": "$rx60;Obtienes: traje de baño para Ziggy y KOS-MOS."}
+{"key": "0/yosikawa/MainMenu.txd#0213", "es": "$rx100;Obtienes: traje de baño geriátrico."}
+{"key": "0/yosikawa/MainMenu.txd#0214", "es": "¿Terminar la configuración?"}
+{"key": "0/yosikawa/MainMenu.txd#0215", "es": "$rx152;EPISODE I"}
+{"key": "0/yosikawa/MainMenu.txd#0216", "es": "Xenocomi (no disponible en EE. UU.)"}
+{"key": "0/yosikawa/MainMenu.txd#0218", "es": "Verificando la Memory Card (8MB) (para PlayStation®2) en la\nranura £° de MEMORY CARD."}
+{"key": "0/yosikawa/MainMenu.txd#0219", "es": "No retires la Memory Card (8MB) (para PlayStation®2)\nni apagues la consola."}
+{"key": "0/yosikawa/MainMenu.txd#0220", "es": "No hay ninguna Memory Card (8MB) (para PlayStation®2) en la\nranura 1 de MEMORY CARD."}
+{"key": "0/yosikawa/MainMenu.txd#0221", "es": "La Memory Card (8MB) (para PlayStation®2) de la ranura 1\nde MEMORY CARD no está formateada."}
+{"key": "0/yosikawa/MainMenu.txd#0222", "es": "No hay ninguna Memory Card (8MB) (para PlayStation®2) en la\nranura 2 de MEMORY CARD."}
+{"key": "0/yosikawa/MainMenu.txd#0223", "es": "La Memory Card (8MB) (para PlayStation®2) de la ranura 2\nde MEMORY CARD no está formateada."}
+{"key": "0/yosikawa/MainMenu.txd#0224", "es": "Inserta una Memory Card (8MB) (para PlayStation®2)"}
+{"key": "0/yosikawa/MainMenu.txd#0225", "es": "con la partida completada de"}
+{"key": "0/yosikawa/MainMenu.txd#0226", "es": ":  Terminar configuración"}
+{"key": "0/yosikawa/MainMenu.txd#0227", "es": ":  Volver"}
+{"key": "0/yosikawa/MainMenu.txd#0229", "es": "Objeto obtenido."}
+{"key": "0/yosikawa/MainMenu.txd#0231", "es": "Ya tienes 99 de este objeto."}
+{"key": "0/yosikawa/MainMenu.txd#0232", "es": ":  Fin"}
+{"key": "0/yosikawa/MainMenu.txd#0233", "es": ":  Siguiente"}
+{"key": "0/yosikawa/MainMenu.txd#0239", "es": "Ninguno"}
+{"key": "0/yosikawa/MainMenu.txd#0240", "es": "Lá"}
+{"key": "0/yosikawa/MainMenu.txd#0241", "es": "Au"}
+{"key": "0/yosikawa/MainMenu.txd#0242", "es": "Tr"}
+{"key": "0/yosikawa/MainMenu.txd#0243", "es": "Fu"}
+{"key": "0/yosikawa/MainMenu.txd#0244", "es": "Hi"}
+{"key": "0/yosikawa/MainMenu.txd#0245", "es": "Pe"}
+{"key": "0/yosikawa/MainMenu.txd#0246", "es": "Co"}
+{"key": "0/yosikawa/MainMenu.txd#0247", "es": "Go"}
+{"key": "0/yosikawa/MainMenu.txd#0262", "es": "Equipar"}
+{"key": "0/yosikawa/MainMenu.txd#0263", "es": "Quitar"}
+{"key": "0/yosikawa/MainMenu.txd#0264", "es": "Quitar"}
+{"key": "0/yosikawa/MainMenu.txd#0265", "es": "Quitar todo"}
+{"key": "0/yosikawa/MainMenu.txd#0274", "es": "Un enemigo"}
+{"key": "0/yosikawa/MainMenu.txd#0275", "es": "Todos"}
+{"key": "0/yosikawa/MainMenu.txd#0276", "es": "Frente"}
+{"key": "0/yosikawa/MainMenu.txd#0277", "es": "En línea"}
+{"key": "0/yosikawa/MainMenu.txd#0279", "es": "B B"}
+{"key": "0/yosikawa/MainMenu.txd#0280", "es": "B C"}
+{"key": "0/yosikawa/MainMenu.txd#0281", "es": "C C"}
+{"key": "0/yosikawa/MainMenu.txd#0282", "es": "C B"}
+{"key": "0/yosikawa/MainMenu.txd#0283", "es": "B/C"}
+{"key": "0/yosikawa/MainMenu.txd#0284", "es": "A/B/C"}
+{"key": "0/yosikawa/MainMenu.txd#0285", "es": "A"}
+{"key": "0/yosikawa/MainMenu.txd#0286", "es": "A A"}
+{"key": "0/yosikawa/MainMenu.txd#0287", "es": "C"}
+{"key": "0/yosikawa/MainMenu.txd#0288", "es": "B/C"}
+{"key": "0/yosikawa/MainMenu.txd#0289", "es": "A/B/C"}
+{"key": "0/yosikawa/MainMenu.txd#0290", "es": "C C"}
+{"key": "0/yosikawa/MainMenu.txd#0294", "es": "Físico"}
+{"key": "0/yosikawa/MainMenu.txd#0295", "es": "Éter"}
+{"key": "0/yosikawa/MainMenu.txd#0296", "es": "Apoyo"}
+{"key": "0/yosikawa/MainMenu.txd#0297", "es": "Atq. de estado"}
+{"key": "0/yosikawa/MainMenu.txd#0300", "es": "Corto"}
+{"key": "0/yosikawa/MainMenu.txd#0301", "es": "Largo"}
+{"key": "0/yosikawa/MainMenu.txd#0304", "es": "Corte"}
+{"key": "0/yosikawa/MainMenu.txd#0305", "es": "Perforación"}
+{"key": "0/yosikawa/MainMenu.txd#0306", "es": "Golpe"}
+{"key": "0/yosikawa/MainMenu.txd#0307", "es": "Fuego"}
+{"key": "0/yosikawa/MainMenu.txd#0308", "es": "Hielo"}
+{"key": "0/yosikawa/MainMenu.txd#0309", "es": "Trueno"}
+{"key": "0/yosikawa/MainMenu.txd#0310", "es": "Aura"}
+{"key": "0/yosikawa/MainMenu.txd#0311", "es": "Láser"}
+{"key": "0/yosikawa/MainMenu.txd#0312", "es": "Especial"}
+{"key": "0/yosikawa/MainMenu.txd#0315", "es": "Normal"}
+{"key": "0/yosikawa/MainMenu.txd#0316", "es": "Solo en Suelo"}
+{"key": "0/yosikawa/MainMenu.txd#0319", "es": "Condiciones"}
+{"key": "0/yosikawa/MainMenu.txd#0320", "es": "Acopio ×"}
+{"key": "0/yosikawa/MainMenu.txd#0321", "es": "Aire"}
+{"key": "0/yosikawa/MainMenu.txd#0322", "es": "Suelo"}
+{"key": "0/yosikawa/MainMenu.txd#0323", "es": "Elimina\nestados"}
+{"key": "0/yosikawa/MainMenu.txd#0324", "es": "$zoom10,13;Velo explosivo$zoom13;"}
+{"key": "0/yosikawa/MainMenu.txd#0325", "es": "Lentitud L"}
+{"key": "0/yosikawa/MainMenu.txd#0326", "es": "Pérdida H"}
+{"key": "0/yosikawa/MainMenu.txd#0327", "es": "Mejor aliado"}
+{"key": "0/yosikawa/MainMenu.txd#0328", "es": "Reserva"}
+{"key": "0/yosikawa/MainMenu.txd#0329", "es": "Reserva"}
+{"key": "0/yosikawa/MainMenu.txd#0330", "es": "IA"}
+{"key": "0/yosikawa/MainMenu.txd#0331", "es": "$zoom12,12;Especial$zoom12;"}
+{"key": "0/yosikawa/MainMenu.txd#0338", "es": "Débil contra ataques físicos."}
+{"key": "0/yosikawa/MainMenu.txd#0339", "es": "Débil contra ataques etéricos."}
+{"key": "0/yosikawa/MainMenu.txd#0340", "es": "No se puede analizar."}
+{"key": "0/yosikawa/MainMenu.txd#0342", "es": "Memoria del cursor"}
+{"key": "0/yosikawa/MainMenu.txd#0343", "es": "Controles del menú"}
+{"key": "0/yosikawa/MainMenu.txd#0344", "es": "Salida de audio"}
+{"key": "0/yosikawa/MainMenu.txd#0345", "es": "Vibración"}
+{"key": "0/yosikawa/MainMenu.txd#0346", "es": "Subtítulos"}
+{"key": "0/yosikawa/MainMenu.txd#0347", "es": "Ajuste de pantalla"}
+{"key": "0/yosikawa/MainMenu.txd#0348", "es": "Predeterminado"}
+{"key": "0/yosikawa/MainMenu.txd#0349", "es": "Salida óptica digital"}
+{"key": "0/yosikawa/MainMenu.txd#0350", "es": "Controles del juego"}
+{"key": "0/yosikawa/MainMenu.txd#0351", "es": "Radar en pantalla"}
+{"key": "0/yosikawa/MainMenu.txd#0355", "es": "Desactivado"}
+{"key": "0/yosikawa/MainMenu.txd#0356", "es": "Activado"}
+{"key": "0/yosikawa/MainMenu.txd#0357", "es": "Mono"}
+{"key": "0/yosikawa/MainMenu.txd#0358", "es": "Estéreo"}
+{"key": "0/yosikawa/MainMenu.txd#0359", "es": "Dolby Pro Logic II"}
+{"key": "0/yosikawa/MainMenu.txd#0361", "es": "Básico"}
+{"key": "0/yosikawa/MainMenu.txd#0362", "es": "Experto"}
+{"key": "0/yosikawa/MainMenu.txd#0363", "es": "2ch"}
+{"key": "0/yosikawa/MainMenu.txd#0364", "es": "Dolby Digital 5.1"}
+{"key": "0/yosikawa/MainMenu.txd#0365", "es": "Desactivado"}
+{"key": "0/yosikawa/MainMenu.txd#0366", "es": "Activado"}
+{"key": "0/yosikawa/MainMenu.txd#0367", "es": "Inglés"}
+{"key": "0/yosikawa/MainMenu.txd#0368", "es": "Alemán"}
+{"key": "0/yosikawa/MainMenu.txd#0369", "es": "Francés"}
+{"key": "0/yosikawa/MainMenu.txd#0370", "es": "Italiano"}
+{"key": "0/yosikawa/MainMenu.txd#0371", "es": "Español"}
+{"key": "0/yosikawa/MainMenu.txd#0378", "es": "Configura la memoria de la posición del cursor."}
+{"key": "0/yosikawa/MainMenu.txd#0379", "es": "Elige controles de menú básicos o expertos (el modo\nexperto acorta los controles del menú)."}
+{"key": "0/yosikawa/MainMenu.txd#0380", "es": "Configura el audio en mono, estéreo o Dolby Pro Logic II."}
+{"key": "0/yosikawa/MainMenu.txd#0381", "es": "Ajusta la vibración del control analógico (DUALSHOCK®2)."}
+{"key": "0/yosikawa/MainMenu.txd#0382", "es": "Configura los subtítulos de las escenas de video."}
+{"key": "0/yosikawa/MainMenu.txd#0383", "es": "Ajusta la posición de la pantalla."}
+{"key": "0/yosikawa/MainMenu.txd#0384", "es": "Restablece la configuración predeterminada."}
+{"key": "0/yosikawa/MainMenu.txd#0385", "es": "Configura la salida óptica digital en 5.1 o 2ch."}
+{"key": "0/yosikawa/MainMenu.txd#0386", "es": "Muestra los controles del juego."}
+{"key": "0/yosikawa/MainMenu.txd#0390", "es": "Configura la salida de audio en mono o estéreo."}
+{"key": "0/yosikawa/MainMenu.txd#0391", "es": "Configura la salida óptica digital en 5.1 o 2ch.\nAsegúrate de conectar el cable óptico digital."}
+{"key": "0/yosikawa/MainMenu.txd#0402", "es": "Usa objetos.\nCambia de página con las direcciones izquierda y derecha."}
+{"key": "0/yosikawa/MainMenu.txd#0403", "es": "Elige un personaje."}
+{"key": "0/yosikawa/MainMenu.txd#0410", "es": "Usa objetos."}
+{"key": "0/yosikawa/MainMenu.txd#0411", "es": "Usa Éter."}
+{"key": "0/yosikawa/MainMenu.txd#0412", "es": "Aprende habilidades."}
+{"key": "0/yosikawa/MainMenu.txd#0413", "es": "Consulta las técnicas."}
+{"key": "0/yosikawa/MainMenu.txd#0414", "es": "Consulta las estadísticas del personaje y equipa habilidades."}
+{"key": "0/yosikawa/MainMenu.txd#0415", "es": "Cambia el grupo de combate y el líder."}
+{"key": "0/yosikawa/MainMenu.txd#0416", "es": "Accede al simulador de la U.M.N."}
+{"key": "0/yosikawa/MainMenu.txd#0417", "es": "Consulta la información de GS."}
+{"key": "0/yosikawa/MainMenu.txd#0418", "es": "Consulta la información de Segment File."}
+{"key": "0/yosikawa/MainMenu.txd#0419", "es": "Cambia la configuración."}
+{"key": "0/yosikawa/MainMenu.txd#0420", "es": "Consulta los objetos importantes.\nCambia de página con las direcciones izquierda y derecha."}
+{"key": "0/yosikawa/MainMenu.txd#0421", "es": "Cambia el orden en que se muestran."}
+{"key": "0/yosikawa/MainMenu.txd#0422", "es": "Consulta las técnicas."}
+{"key": "0/yosikawa/MainMenu.txd#0423", "es": "Consulta las técnicas dobles."}
+{"key": "0/yosikawa/MainMenu.txd#0424", "es": "Equipa habilidades con &03 y quítalas con &01.\nCambia de página con las direcciones izquierda y derecha."}
+{"key": "0/yosikawa/MainMenu.txd#0425", "es": "Consulta las habilidades etéricas.\nCambia de página con las direcciones izquierda y derecha."}
+{"key": "0/yosikawa/MainMenu.txd#0426", "es": "Consulta las habilidades dominadas.\nCambia de página con las direcciones izquierda y derecha."}
+{"key": "0/yosikawa/MainMenu.txd#0427", "es": "Consulta todas las habilidades.\nCambia de página con las direcciones izquierda y derecha."}
+{"key": "0/yosikawa/MainMenu.txd#0428", "es": "Cambia combatientes y reservas.\nPresiona el botón START para cambiar de líder."}
+{"key": "0/yosikawa/MainMenu.txd#0429", "es": "Cambia al personaje en pantalla. También puedes cambiar\nde líder presionando el botón START."}
+{"key": "0/yosikawa/MainMenu.txd#0431", "es": "Cambia combatientes, reservas y copilotos.\nPresiona &01 para dejar a todos los copilotos en espera."}
+{"key": "0/yosikawa/MainMenu.txd#0432", "es": "Cambia al personaje en pantalla. También puedes cambiar\nde líder presionando el botón START."}
+{"key": "0/yosikawa/MainMenu.txd#0433", "es": "Consulta las estadísticas y equipa accesorios."}
+{"key": "0/yosikawa/MainMenu.txd#0434", "es": "Presiona &03 para equipar accesorios.\nPresiona &01 para quitar los accesorios equipados."}
+{"key": "0/yosikawa/MainMenu.txd#0435", "es": "Aprende habilidades.\nCambia de página con las direcciones izquierda y derecha."}
+{"key": "0/yosikawa/MainMenu.txd#0436", "es": "No tienes el nivel de clase necesario.\nNo puedes desbloquear la clase ni aprender habilidades."}
+{"key": "0/yosikawa/MainMenu.txd#0437", "es": "Consulta cómo aprender habilidades."}
+{"key": "0/yosikawa/MainMenu.txd#0440", "es": "Aprendiste el ataque doble de Jr. y MOMO,\n«Dueto de plata»."}
+{"key": "0/yosikawa/MainMenu.txd#0441", "es": "Aprendiste el ataque doble de Shion y KOS-MOS,\n«Bomba gravitatoria»."}
+{"key": "0/yosikawa/MainMenu.txd#0442", "es": "Aprendiste el ataque doble de Jin y Shion,\n«Hoja de fénix»."}
+{"key": "0/yosikawa/MainMenu.txd#0443", "es": "Aprendiste el ataque doble de chaos y MOMO,\n«Milagro bendito»."}
+{"key": "0/yosikawa/MainMenu.txd#0446", "es": "$rx75;$ry30;¿Salir de la U.M.N.?"}
+{"key": "0/yosikawa/MainMenu.txd#0450", "es": "Siguiente"}
+{"key": "0/yosikawa/MainMenu.txd#0451", "es": "Anterior"}
+{"key": "0/yosikawa/MainMenu.txd#0452", "es": "Fin"}
+{"key": "0/yosikawa/MainMenu.txd#0469", "es": "$rx47;hacia Centerlink"}
+{"key": "0/yosikawa/MainMenu.txd#0470", "es": "$rx43;Antigua Miltia (hace 14 años)"}
+{"key": "0/yosikawa/MainMenu.txd#0471", "es": "$rx20;Dominio subconsciente (verano)"}
+{"key": "0/yosikawa/MainMenu.txd#0472", "es": "$rx20;Dominio subconsciente (invierno)"}
+{"key": "0/yosikawa/MainMenu.txd#0473", "es": "$rx20;Dämmerung: Zona Restringida"}
+{"key": "0/yosikawa/MainMenu.txd#0474", "es": "$rx55;Fortaleza de Ormus"}
+{"key": "0/yosikawa/MainMenu.txd#0475", "es": "$rx60;Ciudad Sumergida"}
+{"key": "0/yosikawa/MainMenu.txd#0476", "es": "$rx80;Labyrinthos"}
+{"key": "0/yosikawa/MainMenu.txd#0477", "es": "$rx80;Sistema Ω"}
+{"key": "0/yosikawa/MainMenu.txd#0480", "es": "$zoom15;Antigua Miltia (hace 14 años)$zoom13;"}
+{"key": "0/yosikawa/MainMenu.txd#0481", "es": "$zoom15;Dominio subconsciente (verano)$zoom13;"}
+{"key": "0/yosikawa/MainMenu.txd#0482", "es": "$zoom15;Dominio subconsciente (invierno)$zoom13;"}
+{"key": "0/yosikawa/MainMenu.txd#0483", "es": "$zoom15;Dämmerung: Zona Restringida$zoom13;"}
+{"key": "0/yosikawa/MainMenu.txd#0484", "es": "$zoom15;Fortaleza de Ormus$zoom13;"}
+{"key": "0/yosikawa/MainMenu.txd#0485", "es": "$zoom15;Ciudad Sumergida$zoom13;"}
+{"key": "0/yosikawa/MainMenu.txd#0486", "es": "$zoom15;Labyrinthos$zoom13;"}
+{"key": "0/yosikawa/MainMenu.txd#0487", "es": "$zoom15;Sistema Ω$zoom13;"}
+{"key": "0/yosikawa/MainMenu.txd#0490", "es": "$rx52;Elige el tipo de inicio."}
+{"key": "0/yosikawa/MainMenu.txd#0491", "es": "Personaje"}
+{"key": "0/yosikawa/MainMenu.txd#0492", "es": "E.S."}
+{"key": "0/yosikawa/MainMenu.txd#0493", "es": "Desplegar"}
+{"key": "0/yosikawa/MainMenu.txd#0494", "es": "Desplegar"}
+{"key": "0/yosikawa/MainMenu.txd#0495", "es": "$rx83;Personaje"}
+{"key": "0/yosikawa/MainMenu.txd#0496", "es": "$rx100;E.S."}
+{"key": "0/yosikawa/MainMenu.txd#0512", "es": "Guardar"}
+{"key": "0/yosikawa/MainMenu.txd#0513", "es": "Cargar"}
+{"key": "0/yosikawa/MainMenu.txd#0514", "es": "Ranura 1 de MEMORY CARD"}
+{"key": "0/yosikawa/MainMenu.txd#0515", "es": "Ranura 2 de MEMORY CARD"}
+{"key": "0/yosikawa/MainMenu.txd#0516", "es": "Cancelar"}
+{"key": "0/yosikawa/MainMenu.txd#0517", "es": "Disco duro"}
+{"key": "0/yosikawa/MainMenu.txd#0520", "es": "Sí"}
+{"key": "0/yosikawa/MainMenu.txd#0521", "es": "No"}
+{"key": "0/yosikawa/MainMenu.txd#0522", "es": "¿Está bien?"}
+{"key": "0/yosikawa/MainMenu.txd#0523", "es": "$zoom11,13;¿Formatear?$zoom12,13;"}
+{"key": "0/yosikawa/MainMenu.txd#0524", "es": "¿Sobrescribir?"}
+{"key": "0/yosikawa/MainMenu.txd#0525", "es": "¿Salir?"}
+{"key": "0/yosikawa/MainMenu.txd#0527", "es": "Verificando..."}
+{"key": "0/yosikawa/MainMenu.txd#0528", "es": "Guardado nuevo"}
+{"key": "0/yosikawa/MainMenu.txd#0529", "es": "No hay datos."}
+{"key": "0/yosikawa/MainMenu.txd#0531", "es": "Elige la ranura de MEMORY CARD para guardar."}
+{"key": "0/yosikawa/MainMenu.txd#0532", "es": "Elige la ranura de MEMORY CARD para cargar."}
+{"key": "0/yosikawa/MainMenu.txd#0533", "es": "Elige dónde guardar los datos."}
+{"key": "0/yosikawa/MainMenu.txd#0534", "es": "Elige los datos que quieres cargar."}
+{"key": "0/yosikawa/MainMenu.txd#0535", "es": "Se sobrescribirán los datos elegidos."}
+{"key": "0/yosikawa/MainMenu.txd#0536", "es": "Cargando los datos elegidos."}
+{"key": "0/yosikawa/MainMenu.txd#0539", "es": "Formateando la Memory Card (8MB) (para PlayStation®2) en la\nranura £° de MEMORY CARD. No retires la\nMemory Card (8MB) (para PlayStation®2) ni apagues la consola."}
+{"key": "0/yosikawa/MainMenu.txd#0540", "es": "Formateo completado."}
+{"key": "0/yosikawa/MainMenu.txd#0541", "es": "¡Error al formatear! Revisa la Memory Card (8MB) (para PlayStation®2)\nde la ranura £° de MEMORY CARD e inténtalo de nuevo."}
+{"key": "0/yosikawa/MainMenu.txd#0543", "es": "No hay ninguna Memory Card (8MB) (para PlayStation®2)\nen la ranura £° de MEMORY CARD."}
+{"key": "0/yosikawa/MainMenu.txd#0544", "es": "Verificando la Memory Card (8MB) (para PlayStation®2) en la\nranura £° de MEMORY CARD. No retires la\nMemory Card (8MB) (para PlayStation®2) ni apagues la consola."}
+{"key": "0/yosikawa/MainMenu.txd#0545", "es": "No se puede acceder a la Memory Card (8MB) (para PlayStation®2)\nde la ranura £° de MEMORY CARD."}
+{"key": "0/yosikawa/MainMenu.txd#0546", "es": "La Memory Card (8MB) (para PlayStation®2) de la ranura £° de\nMEMORY CARD no está formateada.\n¿Quieres formatearla?"}
+{"key": "0/yosikawa/MainMenu.txd#0547", "es": "No hay espacio suficiente en la Memory Card (8MB)\n(para PlayStation®2) de la ranura £° de MEMORY CARD.\nXenosaga Episode II necesita 34 KB libres para guardar datos."}
+{"key": "0/yosikawa/MainMenu.txd#0548", "es": "Creando los datos de juego de Xenosaga Episode II en la\nMemory Card (8MB) (para PlayStation®2) de la ranura £°\nde MEMORY CARD."}
+{"key": "0/yosikawa/MainMenu.txd#0549", "es": "Guardando. No retires la Memory Card (8MB) (para PlayStation®2)\nni apagues la consola."}
+{"key": "0/yosikawa/MainMenu.txd#0550", "es": "Guardado completado."}
+{"key": "0/yosikawa/MainMenu.txd#0551", "es": "Error al guardar. Revisa la Memory Card (8MB) (para PlayStation®2)\nde la ranura £° de MEMORY CARD e inténtalo de nuevo."}
+{"key": "0/yosikawa/MainMenu.txd#0552", "es": "Ya hay datos de juego de Xenosaga Ep. II.\nSi los sobrescribes, se perderán los datos anteriores."}
+{"key": "0/yosikawa/MainMenu.txd#0553", "es": "La Memory Card (8MB) (para PlayStation®2) de la ranura £° de\nMEMORY CARD no está formateada."}
+{"key": "0/yosikawa/MainMenu.txd#0556", "es": "No hay datos de juego de Xenosaga Ep. II."}
+{"key": "0/yosikawa/MainMenu.txd#0557", "es": "Cargando. No retires la Memory Card (8MB) (para PlayStation®2)\nni apagues la consola."}
+{"key": "0/yosikawa/MainMenu.txd#0558", "es": "Carga completada."}
+{"key": "0/yosikawa/MainMenu.txd#0559", "es": "Error al cargar. Revisa la Memory Card (8MB) (para PlayStation®2)\nde la ranura £° de MEMORY CARD e inténtalo de nuevo."}
+{"key": "0/yosikawa/MainMenu.txd#0565", "es": "No se puede acceder al disco duro."}
+{"key": "0/yosikawa/MainMenu.txd#0566", "es": "Partida completada"}
+{"key": "0/yosikawa/MainMenu.txd#0567", "es": "Datos antiguos."}
+{"key": "0/yosikawa/MainMenu.txd#0568", "es": "Los datos están dañados."}

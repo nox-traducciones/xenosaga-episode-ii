@@ -1,0 +1,52 @@
+{"key": "0/yosikawa/Tutorial.txd#0000", "es": "Tutorial de habilidades"}
+{"key": "0/yosikawa/Tutorial.txd#0003", "es": "Puedes personalizar las capacidades de tus\npersonajes aprendiendo habilidades."}
+{"key": "0/yosikawa/Tutorial.txd#0005", "es": "Las habilidades se organizan en cuatro niveles, que\na su vez se dividen en clases."}
+{"key": "0/yosikawa/Tutorial.txd#0007", "es": "Los niveles de clase 1-3 tienen ocho clases\ny el nivel de clase 4, cuatro. Cada clase\ntiene cuatro habilidades."}
+{"key": "0/yosikawa/Tutorial.txd#0009", "es": "Con los puntos de clase y los puntos de habilidad\nganados en combate, los personajes pueden aprender\nnuevas capacidades y hacerse más fuertes."}
+{"key": "0/yosikawa/Tutorial.txd#0012", "es": "Este tutorial tratará lo siguiente:$colFAB2AA;\nInformación en pantalla\nAprender habilidades\nTipos de habilidades  $colc0c0c0;"}
+{"key": "0/yosikawa/Tutorial.txd#0015", "es": "$colFAB2AA;Información en pantalla$colc0c0c0;"}
+{"key": "0/yosikawa/Tutorial.txd#0018", "es": "Navegador de Habilidades: muestra las habilidades\nque aprendió el personaje."}
+{"key": "0/yosikawa/Tutorial.txd#0020", "es": "Los anillos representan los niveles de clase 1-4;\nel nivel 1 es el anillo más externo y el nivel 4, el anillo\nmás interno."}
+{"key": "0/yosikawa/Tutorial.txd#0022", "es": "Aparecen planetas y cambian de color al desbloquear\nclases y aprender habilidades."}
+{"key": "0/yosikawa/Tutorial.txd#0026", "es": "Ventana de Puntos: muestra los puntos y otros datos."}
+{"key": "0/yosikawa/Tutorial.txd#0029", "es": "[Nv. de clase] Nivel de clase: muestra el nivel\nmás alto disponible."}
+{"key": "0/yosikawa/Tutorial.txd#0032", "es": "[Hab. aprend.] Habilidades aprendidas: cantidad de\nhabilidades aprendidas."}
+{"key": "0/yosikawa/Tutorial.txd#0035", "es": "[Pts.C] Puntos de clase: puntos de clase que tienes.\nÚsalos para desbloquear clases."}
+{"key": "0/yosikawa/Tutorial.txd#0038", "es": "[Pts.H] Puntos de habilidad: puntos de habilidad que\ntienes. Úsalos para aprender habilidades."}
+{"key": "0/yosikawa/Tutorial.txd#0043", "es": "Ventana de Habilidades: consulta y aprende\nhabilidades aquí."}
+{"key": "0/yosikawa/Tutorial.txd#0045", "es": "Usa los botones de dirección arriba y abajo para\nresaltar un nivel, una clase o una habilidad."}
+{"key": "0/yosikawa/Tutorial.txd#0056", "es": "Cambia de página con los botones de dirección\nizquierda y derecha."}
+{"key": "0/yosikawa/Tutorial.txd#0063", "es": "Presiona &03 para elegir."}
+{"key": "0/yosikawa/Tutorial.txd#0065", "es": "Puedes ver las clases y habilidades en todo momento.\nEstúdialas y planea qué habilidades aprender.\n$col7AF9FB;Lo que está en gris no se puede desbloquear\nni aprender sin puntos suficientes.$colc0c0c0;"}
+{"key": "0/yosikawa/Tutorial.txd#0070", "es": "$colFAB2AA;Aprender habilidades$colc0c0c0;"}
+{"key": "0/yosikawa/Tutorial.txd#0071", "es": "Usaremos Nivel de clase 1>Clase A>Medica$colc0c0c0; como\nejemplo."}
+{"key": "0/yosikawa/Tutorial.txd#0077", "es": "El nivel de clase de la Ventana de Habilidades está\nconectado con los cuatro anillos del\nNavegador de Habilidades."}
+{"key": "0/yosikawa/Tutorial.txd#0080", "es": "Anillo del nivel de clase 1"}
+{"key": "0/yosikawa/Tutorial.txd#0083", "es": "Anillo del nivel de clase 2"}
+{"key": "0/yosikawa/Tutorial.txd#0086", "es": "Anillo del nivel de clase 3"}
+{"key": "0/yosikawa/Tutorial.txd#0089", "es": "Anillo del nivel de clase 4"}
+{"key": "0/yosikawa/Tutorial.txd#0092", "es": "Medica es una habilidad de nivel de clase 1.\nTras resaltar el nivel adecuado, presiona el botón\nde dirección derecho para pasar de la página Nivel\na la página Clase."}
+{"key": "0/yosikawa/Tutorial.txd#0104", "es": "Hay ocho clases distintas: $col7AF9FB;A B C D E F G H$colc0c0c0;."}
+{"key": "0/yosikawa/Tutorial.txd#0106", "es": "Medica está en la clase A, pero primero debes\ndesbloquear la clase A para aprender la habilidad."}
+{"key": "0/yosikawa/Tutorial.txd#0108", "es": "Desbloquearemos la clase A con puntos de clase."}
+{"key": "0/yosikawa/Tutorial.txd#0119", "es": "La clase A ya está abierta. Puedes ver las habilidades\npresionando el botón de dirección derecho."}
+{"key": "0/yosikawa/Tutorial.txd#0125", "es": "Aprenderemos Medica con puntos de habilidad."}
+{"key": "0/yosikawa/Tutorial.txd#0137", "es": "Como ves, se agregó un planeta al\nNavegador de Habilidades..."}
+{"key": "0/yosikawa/Tutorial.txd#0141", "es": "y [Hab. aprend.] en la Ventana de Puntos cambió\na 1. Esto muestra que se aprendió\nMedica."}
+{"key": "0/yosikawa/Tutorial.txd#0150", "es": "Ahora aprenderemos todas las habilidades\nde la clase A."}
+{"key": "0/yosikawa/Tutorial.txd#0174", "es": "Al aprender todas las habilidades de una clase,\nganarás puntos de clase adicionales. Esto se\nconoce como bonus de clase."}
+{"key": "0/yosikawa/Tutorial.txd#0176", "es": "Aprovéchalo bien, ya que no puedes ganar\nmuchos puntos de clase en los combates."}
+{"key": "0/yosikawa/Tutorial.txd#0178", "es": "$col7AF9FB;Hay objetos que aumentan tus puntos de habilidad\ny puntos de clase. $colc0c0c0;Explora bien las mazmorras\nen busca de estos tesoros raros."}
+{"key": "0/yosikawa/Tutorial.txd#0182", "es": "Además, tu nivel de clase subirá automáticamente\ncuando aprendas todas las habilidades de una clase."}
+{"key": "0/yosikawa/Tutorial.txd#0196", "es": "Esto te permite aprender las habilidades superiores."}
+{"key": "0/yosikawa/Tutorial.txd#0205", "es": "$colFAB2AA;Tipos de habilidades$colc0c0c0;"}
+{"key": "0/yosikawa/Tutorial.txd#0208", "es": "Hay tres tipos de habilidades:\nHabilidades equipadas\nHabilidades etéricas\nHabilidades dominadas"}
+{"key": "0/yosikawa/Tutorial.txd#0220", "es": "Habilidades equipadas     &10\nEstas habilidades deben equiparse en el menú\nEstado para tener efecto."}
+{"key": "0/yosikawa/Tutorial.txd#0232", "es": "Habilidades etéricas     &11\nEstos Éteres deben elegirse durante el combate\no en el menú Éter para tener efecto."}
+{"key": "0/yosikawa/Tutorial.txd#0238", "es": "Habilidades dominadas     &12\nEstas habilidades tienen efecto en cuanto\nse aprenden."}
+{"key": "0/yosikawa/Tutorial.txd#0240", "es": "Ten presentes estos tipos\nal aprender una habilidad."}
+{"key": "0/yosikawa/Tutorial.txd#0242", "es": "Este es el final del tutorial de habilidades."}
+{"key": "0/yosikawa/Tutorial.txd#0245", "es": "Salir del tutorial"}
+{"key": "0/yosikawa/Tutorial.txd#0246", "es": "Empezar de nuevo desde el principio"}
+{"key": "0/yosikawa/Tutorial.txd#0249", "es": "Algunas habilidades están ocultas, así que asegúrate\nde explorar por todas partes."}
+{"key": "0/yosikawa/Tutorial.txd#0252", "es": "Empezando el tutorial de nuevo desde el principio."}

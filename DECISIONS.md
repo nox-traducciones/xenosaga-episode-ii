@@ -19,3 +19,5 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-30** Set de oro: 18 casos (género, localización, trato, códigos, líneas correctas y errores), aprobados. La prueba oro-001 sacó 17 de 18 y se acepta así: el único fallo (O-3) es del caso, que prohibía «a la vista», y «un regalo para la vista» es un modismo natural.
 - **2026-12-30** Se aprueba el método de los lotes del kit (`kit.lock.json`).
 - **2026-12-30** «memory card» → «Memory Card», como en Xenosaga Episode I.
+- **2026-12-30** «HQ» y «headquarters», la central de Vector → «sede central». «Steel Goddess of War» → «Diosa de Acero».
+- **2026-12-30** El lote historia-001 lleva el doble de tamaño (600 líneas, unos 26.000 caracteres): se comparan sus hallazgos y su costo con los de campo-001. Si la calidad baja, se vuelve a 13.000.

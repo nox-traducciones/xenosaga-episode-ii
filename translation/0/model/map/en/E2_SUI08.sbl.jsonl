@@ -1,0 +1,29 @@
+{"key": "0/model/map/en/E2_SUI08.sbl#0000", "es": "$zoom13;Láser autoguiado (Láser)"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0001", "es": "$zoom13;Ruptura de blindaje (Debilidad L)"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0003", "es": "$zoom15;$col7AF9FB;El escudo de defensa bajó un 50%.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0005", "es": "$zoom15;$col7AF9FB;¡Escudo de defensa caído!$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0007", "es": "$zoom13;Escudo de defensa"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0008", "es": "$zoom15;$col7AF9FB;Escudo de defensa desplegado.\nTodo el daño se reduce.●$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0009", "es": "$zoom15;$colc0c0c0;¡La energía del escudo de defensa se desvía\na otras zonas $col7AF9FB;durante esta casilla de evento$colc0c0c0;!●"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0011", "es": "$zoom15;$col7AF9FB;Comprobando daños...$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0013", "es": "$zoom15;$colc0c0c0;Sala de máquinas de Éter dañada.\n$col7AF9FB;No se pueden usar habilidades etéricas.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0015", "es": "$zoom15;$colc0c0c0;La sala de transporte está dañada.\n$col7AF9FB;No se pueden transportar Auto-Techs.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0017", "es": "$zoom15;$colc0c0c0;Brecha en la parte baja del casco.\n$col7AF9FB;¡Inundación masiva en las cubiertas inferiores!$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0019", "es": "$zoom15;$col7AF9FB;Transportando Auto-Techs.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0020", "es": "$zoom15;$colc0c0c0;El capitán Vanderkam está frustrado."}
+{"key": "0/model/map/en/E2_SUI08.sbl#0022", "es": "$zoom15;$col7AF9FB;Sala de máquinas de Éter reparada.\nEP del Naglfar recuperados.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0024", "es": "$zoom15;$col7AF9FB;Preparando el cañón principal.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0026", "es": "$zoom15;$col7AF9FB;Preparando el siguiente disparo.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0028", "es": "$zoom15;$col7AF9FB;Carga de energía al 50%.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0030", "es": "$zoom15;$col7AF9FB;El generador de Éter llegó a su límite.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0033", "es": "$zoom15;$col7AF9FB;Carga de energía al 100%.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0035", "es": "$zoom15;$col7AF9FB;Sala de transporte reparada.\nYa se pueden transportar Auto-Techs.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0037", "es": "$zoom15;$col7AF9FB;Casco de la nave reparado.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0038", "es": "$zoom15;$colc0c0c0;Daños en la sala de máquinas de Éter.\n$col7AF9FB;Sin reservas, no se pueden usar habilidades etéricas.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0039", "es": "$zoom15;$col7AF9FB;¡Escudo de defensa caído!$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0040", "es": "$zoom15;$col7AF9FB;Accediendo al combustible auxiliar.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0042", "es": "$zoom15;$col7AF9FB;¡La tripulación del Naglfar abandona la nave!\nCarga del cañón principal al 50%.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0044", "es": "$zoom13;Disparar cañón 1 (Láser)"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0045", "es": "$zoom13;Disparar cañón 2 (Láser)"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0046", "es": "$zoom13;Disparar cañón 3 (Láser)"}
+{"key": "0/model/map/en/E2_SUI08.sbl#0047", "es": "$zoom13;Andanada de todos los cañones (Láser)"}
