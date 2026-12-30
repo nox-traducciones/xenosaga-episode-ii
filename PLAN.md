@@ -70,9 +70,9 @@ El glosario costó unos 0,9 M de tokens (tres terminólogos) y las fichas, 0,8 M
 
 Obligatorio: sin él, `loc.py prepare` no arma lotes.
 
-- [ ] Elegir con el usuario los casos reales (al menos uno de cada tipo; mejor dos o tres).
-- [ ] Aprobarlo (`loc.py golden approve`).
-- [ ] Probar a los agentes (`loc.py golden prepare`, traductor, revisor y corrector, `loc.py golden score`) hasta que pase.
+- [x] Elegir con el usuario los casos reales (al menos uno de cada tipo; mejor dos o tres): 18.
+- [x] Aprobarlo (`loc.py golden approve`).
+- [x] Probar a los agentes (`loc.py golden prepare`, traductor, revisor y corrector, `loc.py golden score`) hasta que pase: `oro-001`, 17 de 18, aceptada por el usuario. Costó unos 255.000 tokens.
 
 ### Fase 5. Piloto
 
