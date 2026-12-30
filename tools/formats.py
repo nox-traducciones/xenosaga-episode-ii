@@ -204,8 +204,8 @@ def iw_read(path, data):
 
 
 def iw_write(path, data, new, names):
-    """Todo el archivo pasa de Shift-JIS a la codificación del juego: con el parche
-    IW_PATCH el lector copia los bytes tal cual (sin él, convierte los bytes altos
+    """Todo el archivo pasa de Shift-JIS a la codificación del juego: con los parches
+    exe.PATCHES el lector copia los bytes tal cual (sin él, convierte los bytes altos
     de a dos desde Shift-JIS y las letras españolas se rompen)."""
     res, last = bytearray(), 0
     crlf = b'\r\n'
@@ -214,15 +214,28 @@ def iw_write(path, data, new, names):
         return data
     new = {k: new.get(k, iw_out(m[2])) for m, k in fields}
     for m, key in fields:
+        top = limit(path, key)
+        assert not top or len(text.encode(new[key])) <= top, f'{path}#{key}: más de {top} bytes'
         body = b'\\n\r\n'.join(text.encode(x).replace(b'"', b'\\"') for x in new[key].split('\n'))
         res += data[last:m.start(2)] + (crlf if m[2].startswith((b'\r', b'\n')) else b'') + body
         last = m.end(2)
     return bytes(res) + data[last:]
 
 
-# (dirección, instrucción original, nueva) del ejecutable: en el lector de iwase (0x22ec18),
-# «si el byte es < 0x80, cópialo solo» pasa a «cópialo solo siempre»
-IW_PATCH = (0x22ED0C, 0x0441000C, 0x1000000C)
+# topes que impone la memoria del juego (TECH.md, «Topes de memoria»), en bytes
+FIELDS = {      # iwase: lugar de cada campo en su registro, sin contar el 00 (con exe.PATCHES)
+    'iwase/QuestMes.txt': {'Subject': 64, 'Locate': 63, 'Client': 63, 'MesIPG': 256, 'MesSCD': 256, 'MesFLD': 256,
+                           'UkunSCD': 1024, 'UkunFLD': 896},
+    'iwase/Citizen.txt': {'Name': 39, 'Sex': 15, 'Age': 23, 'Hobby': 47, 'Profile': 191},
+    'iwase/Treasure.txt': {'Item': 20, 'Locate': 26, 'Expl': 120},
+}
+FILES = {'yamamoto/batdat.us': 0x14100, 'yosikawa/MainMenu.txd': 0x4000, 'yosikawa/Tutorial.txd': 0x2000}
+SCRIPT = 0x20000        # un guion de campo (.sb) y sus textos (.sbl), juntos
+
+
+def limit(path, ident):
+    return FIELDS.get(path, {}).get(ident.rsplit('-', 1)[-1])
+
 
 HANDLERS = [
     (re.compile(r'(cf|model/map)/en/[^/]+\.sbl\Z'), sbl_read, sbl_write),

@@ -1,7 +1,7 @@
 """Ganchos del kit para Xenosaga II (ver loc.json). La codificación está en text.py (T-5).
 
-check: opciones de un menú: una por renglón, tantas como el original (T-3); los anchos
-se agregan cuando la prueba en PCSX2 los mida.
+check: opciones de un menú: una por renglón, tantas como el original; ancho de los
+renglones que el juego no parte solo (T-3); letras que un lector del juego junta (T-5).
 excluded: relleno de misiones que el juego nunca muestra (T-6).
 """
 import re
@@ -11,6 +11,28 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import exe      # noqa: E402
 import text     # noqa: E402
+
+# ancho de cada letra de la fuente proporcional, medido con las funciones del juego
+WIDTHS = dict(zip(
+    ' !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~'
+    'áéíóúüñÁÉÍÓÚÜÑ¡¿«»—–…“”‘’ªº·°×®äêÄ',
+    (5, 4, 7, 13, 12, 15, 14, 6, 6, 6, 10, 12, 5, 6, 4, 8, 11, 6, 12, 10, 12, 11, 11, 11, 11, 12, 5, 4, 13, 12, 12, 9,
+     19, 14, 10, 13, 14, 10, 9, 14, 13, 5, 7, 12, 10, 16, 13, 15, 11, 15, 12, 10, 12, 12, 13, 18, 14, 14, 12, 6, 8, 6,
+     10, 5, 8, 11, 11, 10, 11, 10, 9, 11, 10, 5, 6, 10, 4, 15, 11, 11, 11, 11, 7, 8, 8, 10, 10, 14, 10, 10, 10, 9, 5,
+     9, 15,
+     11, 11, 5, 12, 10, 10, 10, 14, 10, 5, 16, 13, 13, 13, 5, 9, 9, 9, 20, 11, 17, 9, 9, 5, 5, 8, 9, 4, 7, 15, 16,
+     11, 11, 14)))
+CODE = re.compile(r'\$[a-z]+[\w,.\-]*;|\{[0-9A-F]+\}|●')
+BOXES = [       # (textos, ancho del renglón, separación entre letras)
+    (re.compile(r'0/cf/en/sc8|\d/movie/'), 478, 0.5),       # escenas: más ancho, se descuadra y se corta
+    (re.compile(r'0/model/map/'), 445, 0),                  # combate: se corta en el borde de la caja
+]
+
+
+def width(s, gap=0):
+    zoom = re.search(r'\$zoom(\d+);', s)
+    s = CODE.sub('', re.sub(r'&\d\d|<[○□△×]>', '@', s))
+    return sum(WIDTHS.get(c, 19) + gap for c in s) * (int(zoom[1]) / 16 if zoom else 1)
 
 
 def encode(key, es):
@@ -28,7 +50,16 @@ def excluded(key, item):
 
 
 def check(key, item, es):
-    en = item['src']
+    en, res = item['src'], []
     if '\n' in en and '/cf/en/' in key and not item.get('speaker') and en.startswith('Yes\nNo') and es.count('\n') != en.count('\n'):
-        return [('opciones', 'T-3', f'{es.count(chr(10)) + 1} opciones; el original tiene {en.count(chr(10)) + 1}')]
-    return []
+        res.append(('opciones', 'T-3', f'{es.count(chr(10)) + 1} opciones; el original tiene {en.count(chr(10)) + 1}'))
+    for pattern, top, gap in BOXES:
+        if pattern.match(key):
+            zoom = re.search(r'\$zoom\d+;', es)
+            for line in es.split('\n'):
+                w = width((zoom[0] if zoom and zoom[0] not in line else '') + line, gap)
+                if w > top:
+                    res.append(('ancho', 'T-3', f'{w:.0f} de {top}: «{line}»'))
+    if re.search('[¡«ª®][éäêÄ×]', es):
+        res.append(('pares', 'T-5', 'la barra de ayuda no lee bien ¡ « ª ® seguidos de é ä ê Ä ×'))
+    return res

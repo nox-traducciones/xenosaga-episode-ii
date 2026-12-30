@@ -101,6 +101,8 @@ def collect():
                         row['speaker'] = it.speaker
                     if it.note:
                         row['note'] = it.note
+                    if top := formats.limit(path, it.id):
+                        row['max'] = top
                     lines.append(row)
     head = [{'key': f'nombres#{i:04d}', 'en': s, 'note': f'rótulo de quien habla; aparece primero en {first[s]}'}
             for s, i in names.items()]
@@ -138,20 +140,24 @@ def build(d, new, source):
             if mine or names:
                 old = g.read(path)
                 data = formats.handler(path)[1](path, old, mine, names)
+                top = formats.FILES.get(path)
+                if path.startswith('cf/en/'):
+                    top = formats.SCRIPT - len(g.read(path.replace('/en/', '/')[:-1]))
+                assert not top or len(data) <= top, f'{path}: {len(data)} bytes; en la memoria del juego caben {top}'
                 if data != old:
                     res[n][path] = data
     return iso, groups, res
 
 
-def patch_exe(iso, d, new, iwase):
+def patch_exe(iso, d, new, patches):
     """{archivo: Change} del ejecutable y de OV02.OVL."""
     old, ovl = iso.read(DISCS[d]), iso.read('OV02.OVL')
     elf, ovl2 = exe.Exe(old, ovl).apply(new)
-    if iwase:
-        addr, was, code = formats.IW_PATCH
+    if patches:
         elf = bytearray(elf)
-        assert struct.unpack_from('<I', elf, addr - ELF_BASE)[0] == was, 'otro ejecutable'
-        struct.pack_into('<I', elf, addr - ELF_BASE, code)
+        for addr, was, code in exe.PATCHES:
+            assert struct.unpack_from('<I', elf, addr - ELF_BASE)[0] == was, f'otro ejecutable: {addr:#x}'
+            struct.pack_into('<I', elf, addr - ELF_BASE, code)
         elf = bytes(elf)
     out = {}
     for name, a, b in ((DISCS[d], old, elf), ('OV02.OVL', ovl, ovl2)):
@@ -161,14 +167,20 @@ def patch_exe(iso, d, new, iwase):
     return out
 
 
-def pseudo(s, top=None):
-    """Un 40 % más largo y con letras españolas; los códigos quedan."""
-    parts = re.split(r'(\$[a-z]+[\w,.\-]*;?|%[a-zA-Z][0-9+\-]*|&\d\d|<[^>]*>|\{[0-9A-F]+\}|£°|\n)', s)
+def pseudo(s, top=None, grow=0.4):
+    """Un 40 % más largo (o lo que quepa en top) y con letras españolas; los códigos quedan."""
+    parts = re.split(r'(\$[a-z]+[\w,.\-]*;?|%[a-zA-Z][0-9+\-]*|&\d\d|<[^>]*>|\{[0-9A-F]+\}|£°|●|%%|\n)', s)
+    end = len(parts)            # lo que se agrega va delante de los códigos del final
+    while end > 1 and not parts[end - 1]:
+        end -= 2
+    tail = ''.join(parts[end:])
+    parts = parts[:end]
     t = ''.join(p if i % 2 else p.translate(str.maketrans('aeiounAEIOUN', 'áéíóúñÁÉÍÓÚÑ')) for i, p in enumerate(parts))
-    extra = max(1, len(s) * 2 // 5)
-    if top:         # largo fijo: solo las tildes que ocupan 1 byte
-        return t.replace('é', 'e').replace('É', 'E')
-    return '¿' + t + ('ñandú ' * 99)[:extra] + '»'
+    for extra in range(max(1, int(len(s) * grow)), 0, -1):
+        res = '¿' + t + ('ñandú ' * 99)[:extra] + '»' + tail
+        if not top or len(exe.encode(res)) <= top:
+            return res
+    return (t + tail).replace('é', 'e').replace('É', 'E')        # é ocupa 2 bytes
 
 
 def main():
@@ -204,14 +216,14 @@ def main():
             print(f'disco {d}: {sum(len(text_files(g)) for g in groups.values())} archivos con texto')
         print('distintos:', bad)
         sys.exit(bool(bad))
-    new = {r['key']: pseudo(r['en'], r.get('max')) for r in rows} if a.pseudo else translations()
+    new = {r['key']: pseudo(r['en'], r.get('max'), 0.02 if 'batdat' in r['key'] else 0.4) for r in rows} if a.pseudo else translations()
     (LOCAL / 'build').mkdir(exist_ok=True)
     for d in [a.disc] if a.disc else DISCS:
         iso, groups, res = build(d, new, source)
         changes = {}
         for n, g in groups.items():
             changes.update(g.changes(res[n]))
-        changes.update(patch_exe(iso, d, new, any(p.startswith('iwase/') for p in res['0'])))
+        changes.update(patch_exe(iso, d, new, True))
         dest = LOCAL / 'build' / f'disc{d}.iso'
         iso.write(str(dest), changes)
         print(dest, sum(map(len, res.values())), 'archivos cambiados')

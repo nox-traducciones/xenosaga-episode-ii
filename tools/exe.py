@@ -37,15 +37,59 @@ GROUPS = {
     'combate': ('ayuda y resultados del combate', [
         0x69D938, 0x68B4E0, 0x69D970, 0x69D968, 0x69D960, 0x69D958, 0x69D950, 0x69D940, 0x68B500, 0x69D9A8, 0x69D9B0,
         0x69D9B8, 0x69D9C0, 0x69D9C8, 0x69D9D0, 0x69D9D8, 0x69D9E0]),
-    'disco': ('cambio de disco y pausa de las escenas', [0x2BD0F0, 0x2BD030, 0x2BD060, 0x2BD0A0, 0x2B7950, 0x2B7980]),
+    'disco': ('cambio de disco y pausa de las escenas', [0x2BD0F0, 0x2BD030, 0x2BD060, 0x2BD0A0, 0x2B78C0, 0x2B7950, 0x2B7980]),
     'memoria': ('aviso de la tarjeta de memoria al arrancar', [
         0xA83180, 0xA831C8, 0xA83228, 0xA83280, 0xA832D8, 0xA83348, 0xA83390]),
 }
-SLOTS = {0x2B7950: 0x30, 0x2B7980: 0x30, 0xA83348: 0x48}       # llevan un 00 como parámetro: el largo va a mano
+SLOTS = {0x2B78C0: 0x10, 0x2B7950: 0x30, 0x2B7980: 0x30, 0xA83348: 0x48}       # llevan un 00 como parámetro: el largo va a mano
 SIZES = {0x0B: 0, 0x0C: 3, 0x0D: 1, 0x19: 1}                   # órdenes de xglFont: cuántos parámetros llevan
 FIXED = {'disco', 'memoria'}                                   # otro lui, o en ov02: no se mudan
 POOL = [(0x691438, 0x691C60), (0x6940C8, 0x6949B0), (0x6983E8, 0x6986B8), (0x699128, 0x6992C8)]
 POOL_MARK = re.compile(rb'E\d{5,}|W\d{5,}|HTCI: |_\w+Ext|Unsup|Unknown|Invalid|Too |vertical|_chroma|slice_|odd|= Skip|\([abc]\) |sk|the sec')
+
+# (dirección, instrucción original, nueva). El juego lee el texto por bytes en varios sitios y
+# da por hecho que un byte alto siempre es el primero de dos (TECH.md, «Lectores que van de a
+# dos»): con letras españolas sueltas parte los signos o se salta el 00 del final.
+PATCHES = [
+    (0x22ED0C, 0x0441000C, 0x1000000C),     # iwase: copia los bytes tal cual, sin pasar de Shift-JIS
+    (0x227844, 0x04410004, 0x10000004),     # barra de ayuda: cuenta por bytes (de más con é; el dibujo para en el 00)
+    (0x227BEC, 0x04410004, 0x10000004),     # barra de ayuda: busca el «;» por bytes
+    (0x227F54, 0x04410003, 0x10000003),     # barra de ayuda: agrega texto al búfer por bytes
+    (0x227F9C, 0x04410008, 0x10000008),
+    # barra de ayuda, dibujo: solo A1–AF son el primero de dos; con 00 termina
+    (0x227B28, 0x0000982D, 0xA3A00002),     # sb zero, 2(sp)
+    (0x227B48, 0xA3A40000, 0x2493FF5F),     # addiu s3, a0, -0xa1
+    (0x227B4C, 0x26100001, 0x2E73000F),     # sltiu s3, s3, 0xf
+    (0x227B50, 0x24130010, 0x12600050),     # beqz s3, letra suelta (0x227c94)
+    (0x227B54, 0x92020000, 0xA3A40000),     # sb a0, 0(sp)
+    (0x227B58, 0x26100001, 0x92020001),     # lbu v0, 1(s0)
+    (0x227B5C, 0xA3A00002, 0x26100002),     # addiu s0, s0, 2
+    (0x227B68, 0x92020000, 0x1040009F),     # beqz v0, fin (0x227de8)
+    # iwase, ancho del texto: igual, solo A1–AF
+    (0x235400, 0x00031600, 0x2462FF5F),     # addiu v0, v1, -0xa1
+    (0x235404, 0x00000000, 0x2C42000F),     # sltiu v0, v0, 0xf
+    (0x235408, 0x0441000B, 0x1040000B),     # beqz v0, letra suelta
+    (0x235560, 0x1460FFA9, 0x1460FFA8),
+    (0x235564, 0x00031600, 0x2462FF5F),
+    (0x236938, 0x04410005, 0x10000005),     # iwase: alto del renglón
+    (0x2369C4, 0x0440003D, 0x00000000),     # iwase: saltos de línea e iconos
+    (0x237C4C, 0x04610006, 0x10000006),     # une nombres en un búfer de 0x40 bytes (tres copias)
+    (0x237CC0, 0x04810007, 0x10000007),
+    (0x237D34, 0x04610006, 0x10000006),
+    (0x237DA8, 0x28420000, 0x0000102D),     # strcat y strlen propios
+    (0x237DDC, 0x04430006, 0x10000006),
+    (0x237E2C, 0x04410003, 0x10000003),
+    # misiones: lugar y cliente pasan al final del registro, que sobra (formats.FIELDS)
+    (0x22EF14, 0x24C6001F, 0x24C60AC6), (0x2304CC, 0x24C6001F, 0x24C60AC6),
+    (0x22EF30, 0x24C60030, 0x24C60B06), (0x2304F0, 0x24C60030, 0x24C60B06),
+    # ciudadanos: registro de 0xd7 a 0x140 bytes (50 registros)
+    (0x22F014, 0x240429FE, 0x24043E80), (0x22F060, 0x240629FE, 0x24063E80),
+    (0x22F12C, 0x261000D7, 0x26100140), (0x230BE8, 0x241000D7, 0x24100140),
+    (0x22F0E0, 0x24C60011, 0x24C60028), (0x230C28, 0x24C60011, 0x24C60028),
+    (0x22F0FC, 0x24C60018, 0x24C60038), (0x230C4C, 0x24C60018, 0x24C60038),
+    (0x22F118, 0x24C60029, 0x24C60050), (0x230C70, 0x24C60029, 0x24C60050),
+    (0x22F130, 0x24C60040, 0x24C60080), (0x230C94, 0x24C60040, 0x24C60080),
+]
 
 
 def token(raw):

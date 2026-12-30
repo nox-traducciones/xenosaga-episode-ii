@@ -10,10 +10,12 @@ Lo que mostró la prueba técnica (fase 1). Las herramientas están en `tools/`;
 
 - **Discos:** dos DVD de una capa. El ejecutable (`SLUS_208.92` y `SLUS_211.33`), los overlays y el grupo 0 de contenedores (`XENOSAGA.00`–`.02`) son idénticos en los dos; el disco 1 suma el grupo 1 y el disco 2, el grupo 2 (escenas en video). El texto del grupo 0 se exporta una vez y se escribe en los dos.
 - **Contenedores:** como en Xenosaga I, pero el índice guarda los nombres abreviados respecto al anterior (`tools/xsarc.py`). Un archivo que ya no entra en sus sectores va al final del último contenedor del grupo y se corrige su entrada (`tools/adapter.py`). Al original le quedan 25 MB (disco 1) y 14 MB (disco 2) para llegar al límite de un DVD de una capa (4.707.319.808 bytes); con la pseudolocalización, los dos entran.
-- **Texto** (`tools/formats.py` explica cada formato): guiones `cf/en/*.sbl` (campo y eventos) y `model/map/en/*.sbl` (mensajes del combate); `yosikawa/*.txd` (menús, tutorial y lugares); `yamamoto/batdat.us` (personajes, enemigos, éteres, habilidades, objetos y ataques); `movie/en/*.txt` (subtítulos, con su tiempo); `iwase/*.txt` (misiones, ciudadanos y tesoros; los `*2.txt` son la versión japonesa, sin uso). Ninguno tiene largo máximo: todos usan posiciones que se recalculan.
+- **Texto** (`tools/formats.py` explica cada formato): guiones `cf/en/*.sbl` (campo y eventos) y `model/map/en/*.sbl` (mensajes del combate); `yosikawa/*.txd` (menús, tutorial y lugares); `yamamoto/batdat.us` (personajes, enemigos, éteres, habilidades, objetos y ataques); `movie/en/*.txt` (subtítulos, con su tiempo); `iwase/*.txt` (misiones, ciudadanos y tesoros; los `*2.txt` son la versión japonesa, sin uso). Todos usan posiciones que se recalculan, pero la memoria del juego pone topes (abajo).
 - **Quien habla:** en los guiones de campo va delante del texto, `[Nombre]`. Se exporta aparte (`nombres#NNNN`, una vez por nombre) y llega a cada línea como `speaker`; el adaptador lo vuelve a poner. Los eventos (`sc8xxx`) y los subtítulos no dicen quién habla.
 - **Fuente:** `font0.us` y `font1.us` ya traen Latin-1 completo en la parte proporcional: á é í ó ú ü ñ, sus mayúsculas, ¡ ¿ « ». El juego lee un byte alto suelto como letra Latin-1 (`xglFont`, 0x194dd0 y 0x1979e0): no hace falta tocar la fuente. `tools/text.py` codifica.
-- **Lector de `iwase/*.txt`** (0x22ec18): convierte los bytes altos de a dos desde Shift-JIS, lo que rompería las letras españolas. El import cambia una instrucción del ejecutable (0x22ed0c) para que copie los bytes tal cual, y escribe esos archivos en la codificación del juego.
+- **Lectores que van de a dos:** varias rutinas del menú (barra de ayuda, misiones, ciudadanos) dan por hecho que un byte alto es siempre el primero de dos. Con letras españolas sueltas parten la «é» o se saltan el 00 del final y siguen con el texto siguiente. El import cambia esas instrucciones del ejecutable (`exe.PATCHES`, cada una con su motivo). Los `iwase/*.txt`, que el original guarda en Shift-JIS, se escriben en la codificación del juego.
+- **Topes de memoria** (`formats.FIELDS`, `FILES` y `SCRIPT`; el import se detiene si algo los pasa): `batdat.us`, 82.176 bytes (el original ocupa 75.556: queda un 27 % sobre su texto; al pasarse, el juego se cuelga antes del título); `MainMenu.txd`, 16.384; `Tutorial.txd`, 8.192; cada guion de campo con sus textos, 131.072. Misiones, ciudadanos y tesoros se copian a registros de campos fijos: el import agranda los que apretaban (lugar, cliente, título, nombre, afición) y cada línea lleva su `max`.
+- **Fuente pequeña del menú** (`yosikawa/font.xtx`; rutinas 0x21a7d8, 0x21abe8 y 0x21afe8): solo tiene letras y cifras ASCII y se salta las demás. La usan los nombres y el lugar en el menú principal y los títulos de las ventanas. Falta agregarle las letras españolas, junto con el redibujo de las texturas.
 - **Textos fijos del ejecutable** (`tools/exe.py`): 116, entre rótulos de los menús y del combate, ayudas de misiones, ciudadanos y Segment File, cambio de disco y tarjeta de memoria al arrancar. Cada disco trae el ejecutable, que incluye una copia de `OV02.OVL`, y el archivo suelto: se escriben los dos. Un texto que no entra en su lugar se muda al espacio de los mensajes de error de las bibliotecas (CRI, libmpeg), donde el mismo `lui` sirve, y solo cambia el `addiu` de cada uso: el mapa de memoria no se toca. Los de cambio de disco y tarjeta de memoria no se pueden mudar y llevan `max`.
 - **Imágenes con texto:** el original se transcribió a mano en `../local/xenosaga-episode-ii/images.jsonl` y se exporta como `img/`. El import todavía **no** las redibuja.
   - `yajima/synopsis/01.jpg` a `22.jpg` (512×448): el resumen de la historia va dibujado en la imagen, sobre un fondo oscuro. Hay que borrar el texto y componer el español.
@@ -26,6 +28,8 @@ Lo que mostró la prueba técnica (fase 1). Las herramientas están en `tools/`;
 
 - **T-1** Los códigos (variables, etiquetas, colores, nombres insertados) quedan intactos y en el mismo orden que en el original. Los reconoce la lista `codes` de `loc.json`. (`codigos`)
   - `£°`, el número de la ranura de la tarjeta de memoria: el juego lo busca en el texto y lo cambia por 1 o 2, así que puede ir en cualquier parte.
+  - `●` (bytes A1 FC), en los mensajes del combate: espera el botón. Va donde está en el original, casi siempre al final: con texto detrás, el combate se queda parado.
+  - `%%`, el signo de porcentaje en algunos textos de campo.
   - `{0C808080}`, `{1903}` y demás entre llaves (solo en `exe/`): órdenes de la fuente (color, posición).
   - `$colRRGGBB;` y `$colcRRGGBB;`, color; `$zoomN;`, tamaño; `$rxN;` y `$ryN;`, posición; `&NN`, icono de botón; `<○>`, `<□>`, `<△>`, `<×>`, botones; `%x` (tutorial), órdenes del visor, por confirmar cuáles.
 - **T-2** Saltos de línea: los fijos (`fixed_break` en `loc.json`) van exactamente donde están en el original, ni más ni menos. Los demás, si el adaptador parte los renglones, los pone el adaptador. (`saltos`)
@@ -33,11 +37,15 @@ Lo que mostró la prueba técnica (fase 1). Las herramientas están en `tools/`;
 ## Espacio
 
 - **T-3** La caja: ningún renglón puede pasar del ancho que permite el juego. Si el límite medido es el del original y no el de la pantalla, el aviso no obliga a recortar: se permiten abreviaturas reconocibles, pero nunca se quitan palabras ni se acorta de forma que se pierda el sentido. Si la forma completa no cabe, va completa y con su aviso, y se revisa en el juego. [IVA] (chequeo del proyecto, en `hooks`)
-- **T-4** Los textos con largo máximo en bytes (`max` en el lote) no pueden pasarlo: es un límite duro. Aquí solo lo tienen los de `exe/disco` y `exe/memoria`. Cada letra ocupa 1 byte, salvo é, ä, ê, Ä, ®, × y los signos japoneses, que ocupan 2. (`bytes`)
+  - Escenas y videos: 478 por renglón, en unidades de la fuente (`hooks.width`); si se pasa, el renglón se descuadra y se corta. El juego los centra y no los parte.
+  - Mensajes del combate: 445 por renglón y 5 renglones; no se parten solos y se cortan en el borde.
+  - Diálogos de campo: el juego parte los renglones; la caja muestra 3 y se desplaza si hay más.
+  - Menús: sin medir del todo; «Optical digital output» ya roza la columna de al lado.
+- **T-4** Los textos con largo máximo en bytes (`max` en el lote) no pueden pasarlo: es un límite duro. Aquí lo tienen los de `exe/disco`, `exe/memoria` e `iwase/`. Cada letra ocupa 1 byte, salvo é, ä, ê, Ä, ®, × y los signos japoneses, que ocupan 2. (`bytes`)
 
 ## Caracteres
 
-- **T-5** Solo se usan caracteres que tiene la fuente del juego. La fuente tiene todas las letras españolas, ¿ ¡ y « » (por confirmar en PCSX2). Una «¡» seguida de «ú» o «Ú» no se puede escribir: el juego lee los dos bytes como un solo signo, y `loc.py check` lo avisa. (`caracteres`)
+- **T-5** Solo se usan caracteres que tiene la fuente del juego. La fuente tiene todas las letras españolas, ¿ ¡ y « » (vistas en PCSX2); la fuente pequeña del menú, no. Una «¡» seguida de «ú» o «Ú» no se puede escribir: el juego lee los dos bytes como un solo signo, y `loc.py check` lo avisa. (`caracteres`)
 
 ## Qué se traduce
 

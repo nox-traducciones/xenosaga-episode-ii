@@ -3,12 +3,12 @@
  "status": "preparation",
  "stage": "Prueba técnica",
  "version": null,
- "lines": 12214,
+ "lines": 12215,
  "done": 0,
  "sections": [
   {
    "name": "Interfaz",
-   "lines": 716,
+   "lines": 717,
    "done": 0,
    "common": true
   },
@@ -72,7 +72,7 @@
    "n": 2,
    "name": "Inventario y costo",
    "state": "done",
-   "note": "12.214 líneas"
+   "note": "12.215 líneas"
   },
   {
    "n": 3,
