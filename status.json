@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "status": "preparation",
  "stage": "Prueba técnica",
  "version": null,
- "lines": 12215,
+ "lines": 12189,
  "done": 0,
  "sections": [
   {
    "name": "Interfaz",
-   "lines": 717,
+   "lines": 691,
    "done": 0,
    "common": true
   },
@@ -72,7 +72,7 @@
    "n": 2,
    "name": "Inventario y costo",
    "state": "done",
-   "note": "12.215 líneas"
+   "note": "12.189 líneas"
   },
   {
    "n": 3,

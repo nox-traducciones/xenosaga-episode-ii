@@ -35,10 +35,7 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 Se deciden al ver la pantalla.
 
 - [ ] `exe/combate` (T-5): si los rótulos de la ayuda del combate (ETHER, ITEM, W.ATK...) usan la fuente normal, con tildes, o una propia sin ellas.
-- [ ] `yosikawa/font.xtx` (T-5): agregar las letras españolas a la fuente pequeña del menú (nombres, lugar y títulos de ventana).
-- [ ] `0/model/map` (T-1): en una página con iconos del tutorial de combate, la marca «●» se dibuja como «¡ü»; ver si el original también lo hace.
-- [ ] Sin probar aún: disco 2, misiones y ciudadanos, tarjeta de memoria, tiendas, videos con subtítulos.
+- [ ] Sin ver aún en el juego: misiones y ciudadanos, Segment File, tarjeta de memoria (salvo el aviso del arranque), tiendas, videos con subtítulos y el disco 2 más allá del título. Un resumen se probó puesto en otra pantalla, no al cargar una partida.
 - [ ] `exe/menu`, `exe/combate` (T-3): cuánto ancho tiene cada rótulo; en la ISO de prueba van un 40 % más largos.
-- [ ] `img/rotulos` (T-7): qué hacer con los rótulos dibujados del menú y del combate: redibujarlos en español (propuesta, como en Episode I) o dejarlos en inglés.
 
 ## De los lotes
