@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-30",
  "status": "preparation",
- "stage": "Set de oro",
+ "stage": "Piloto",
  "version": null,
  "lines": 12189,
  "done": 0,
@@ -83,8 +83,8 @@
   {
    "n": 4,
    "name": "Set de oro",
-   "state": "pending",
-   "note": null
+   "state": "done",
+   "note": "17 de 18 (oro-001)"
   },
   {
    "n": 5,

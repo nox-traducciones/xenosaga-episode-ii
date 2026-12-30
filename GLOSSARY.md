@@ -276,6 +276,7 @@ Las filas *XS1 fecha* se heredan de Xenosaga Episode I [DECISIONS 2026-12-27]: s
 | Format completed | Formateo completado | XS1 (traducción) |  |
 | Select data to load | Elige los datos que quieres cargar | XS1 (traducción) |  |
 | Select save location | Elige dónde guardar los datos | XS1 (traducción) |  |
+| memory card | Memory Card | XS1 (traducción) | La tarjeta. La ranura sigue como en la consola, «MEMORY CARD». |
 | MEMORY CARD slot 1 | Ranura 1 de MEMORY CARD | XS1 (traducción) | Igual con la 2. |
 | MEMORY CARD slot 2 | Ranura 2 de MEMORY CARD | XS1 (traducción) |  |
 | Is this okay | ¿Está bien? | XS1 (traducción) |  |

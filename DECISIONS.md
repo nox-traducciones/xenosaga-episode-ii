@@ -16,3 +16,6 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-30** Fichas de personajes y tabla de secundarios: aprobadas. Tratos que estaban en duda: Juli a Ziggy, tú; MOMO a Juli, usted; Miyuki a Shion, tú; Gaignun a Helmer, tú; Shion a Matthews, usted; la unidad de la serie 100 que imita a Mary, tú; Jun a Jin, usted; Ermanno a Shion, tú. Géneros: King, masculino; Jost, Moritz, Reina y Vilmos, femenino.
 - **2026-12-30** «Your Eminence» y «Your Holiness» → «Su Santidad»; «ma pêche» queda en francés.
 - **2026-12-30** Los secundarios con género «pendiente» se traducen sin marcarlo (E-40).
+- **2026-12-30** Set de oro: 18 casos (género, localización, trato, códigos, líneas correctas y errores), aprobados. La prueba oro-001 sacó 17 de 18 y se acepta así: el único fallo (O-3) es del caso, que prohibía «a la vista», y «un regalo para la vista» es un modismo natural.
+- **2026-12-30** Se aprueba el método de los lotes del kit (`kit.lock.json`).
+- **2026-12-30** «memory card» → «Memory Card», como en Xenosaga Episode I.
