@@ -7,6 +7,8 @@ Lo que se programó para este juego: el adaptador del kit y lo propio. Lo que se
 | `adapter.py` | Adaptador del kit: `python3 tools/adapter.py export`, `import [--pseudo] [--disc N]`, `roundtrip [--rewrite]` |
 | `formats.py` | Formatos de los archivos con texto (`.sbl`, `.txd`, `batdat.us`, subtítulos, `iwase`) |
 | `exe.py` | Textos fijos del ejecutable y de `OV02.OVL` |
+| `menufont.py` | Letras españolas en las fuentes pequeñas de los menús |
+| `gs.py` | Texturas `.xtx`: leerlas y escribirlas |
 | `arx.py` | Compresión ARX (pantalla de título) |
 | `text.py` | Codificación del texto del juego |
 | `hooks.py` | Ganchos de `loc.py check` |

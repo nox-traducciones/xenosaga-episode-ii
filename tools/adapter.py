@@ -23,6 +23,7 @@ sys.path.insert(0, str(HERE))
 import exe          # noqa: E402
 import formats      # noqa: E402
 import iso as isomod    # noqa: E402
+import menufont     # noqa: E402
 import xsarc        # noqa: E402
 
 LOCAL = (ROOT / '../local/xenosaga-episode-ii').resolve()
@@ -158,6 +159,8 @@ def patch_exe(iso, d, new, patches):
         for addr, was, code in exe.PATCHES:
             assert struct.unpack_from('<I', elf, addr - ELF_BASE)[0] == was, f'otro ejecutable: {addr:#x}'
             struct.pack_into('<I', elf, addr - ELF_BASE, code)
+        for addr, data in menufont.routine(old).items():
+            elf[addr - ELF_BASE:addr - ELF_BASE + len(data)] = data
         elf = bytes(elf)
     out = {}
     for name, a, b in ((DISCS[d], old, elf), ('OV02.OVL', ovl, ovl2)):
@@ -220,6 +223,7 @@ def main():
     (LOCAL / 'build').mkdir(exist_ok=True)
     for d in [a.disc] if a.disc else DISCS:
         iso, groups, res = build(d, new, source)
+        res['0'].update(menufont.textures(groups['0'].read, iso.read(DISCS[d])))
         changes = {}
         for n, g in groups.items():
             changes.update(g.changes(res[n]))

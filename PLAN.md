@@ -29,7 +29,7 @@ Antes de esto no se decide nada más.
 - [x] Extraer los archivos del juego, a una carpeta fuera del repo.
 - [x] Adaptador: exportar el texto al formato común (`source` de `loc.json`) e importarlo de vuelta.
 - [x] Ida y vuelta idéntica: exportar e importar sin cambios da los mismos archivos.
-- [ ] Caracteres: si la fuente tiene las letras españolas, o cómo se agregan (T-5).
+- [x] Caracteres: si la fuente tiene las letras españolas, o cómo se agregan (T-5).
 - [x] Textos fijos del ejecutable y de la tarjeta de memoria (`tools/exe.py`).
 - [x] Imágenes con texto: inventario y transcripción (TECH.md).
 - [ ] Imágenes con texto: redibujarlas (22 resúmenes y los rótulos).
