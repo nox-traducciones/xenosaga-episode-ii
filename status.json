@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-29",
  "status": "preparation",
- "stage": "Decisiones",
+ "stage": "Prueba técnica",
  "version": null,
  "lines": 12214,
  "done": 0,
@@ -59,7 +59,7 @@
   {
    "n": 0,
    "name": "Decisiones",
-   "state": "pending",
+   "state": "done",
    "note": null
   },
   {
@@ -77,7 +77,7 @@
   {
    "n": 3,
    "name": "Glosario y fichas",
-   "state": "in_progress",
+   "state": "pending",
    "note": null
   },
   {
