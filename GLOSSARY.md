@@ -163,7 +163,7 @@ Las filas *XS1 fecha* se heredan de Xenosaga Episode I [DECISIONS 2026-12-27]: s
 | Marine | infante de marina | XS1 2026-11-30 | lenguaje común; «marine» es anglicismo. |
 | Marines | infantes de marina | XS1 2026-11-30 |  |
 | Headquarters | sede central | XS1 2026-11-30 | lenguaje común; el sentido depende de quién habla. |
-| HQ | cuartel general | XS1 2026-11-30 |  |
+| HQ | sede central | DECISIONS 2026-12-30 | La central de Vector (本社), igual que «headquarters». |
 | U.M.N. Control Center | Centro de Control de la U.M.N. | XS1 2026-11-30 |  |
 | Seraphim Sisters | Seraphim Sisters | XS1 2026-11-30 | nombre artístico de un grupo musical; se deja como marca. |
 
@@ -1258,6 +1258,7 @@ Las filas *XS1 fecha* se heredan de Xenosaga Episode I [DECISIONS 2026-12-27]: s
 | Toy's Universe Product Management Division | División de Gestión de Productos de Toy's Universe | DECISIONS 2026-12-30 |  |
 | Special Operations | Operaciones Especiales | DECISIONS 2026-12-30 | «Federation Special Operations force» → «Operaciones Especiales de la Federación». XS1: «Comando de Operaciones Especiales». |
 | General Staff | Estado Mayor | DECISIONS 2026-12-30 |  |
+| Steel Goddess of War | Diosa de Acero | DECISIONS 2026-12-30 | Apodo de KOS-MOS. |
 | Miltian Fleet | Flota de Miltia | DECISIONS 2026-12-30 |  |
 | Pilgrimage Fleet | Flota de Peregrinación | DECISIONS 2026-12-30 | «Gnosis Pilgrimage Fleet» → «Flota de Peregrinación de los Gnosis». En el texto de XS1, «Flota de peregrinación». |
 | the Inquisition | la Inquisición | DECISIONS 2026-12-30 |  |

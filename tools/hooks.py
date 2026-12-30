@@ -93,6 +93,11 @@ def check(key, item, es):
 # Avisos revisados que no son errores: (chequeo, clave)
 ACCEPTED = [
     ("glosario", "0/cf/en/sc1410.sbl#0074"),  # «mass-produced» es aquí un verbo, no el modelo de la serie 100
+    ("vosotros", "0/yosikawa/MainMenu.txd#0202"),  # «Reloaded», parte de un título
+    ("vosotros", "0/iwase/Citizen.txt#014-Name"),  # «Hirad», nombre propio
+    ("vosotros", "nombres#0065"),  # lo mismo
+    ("glosario", "0/yosikawa/MainMenu.txd#0210"),  # el resultado de la opción: «Búsqueda de partida completada»
+    ("glosario", "0/yosikawa/MainMenu.txd#0424"),  # «Equipa habilidades»: la frase usa el verbo
 ]
 
 
