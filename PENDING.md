@@ -38,6 +38,5 @@ Se deciden al ver la pantalla.
 - [ ] `0/model/map` (T-1): en una página con iconos del tutorial de combate, la marca «●» se dibuja como «¡ü»; ver si el original también lo hace.
 - [ ] Sin probar aún: disco 2, misiones y ciudadanos, tarjeta de memoria, tiendas, videos con subtítulos.
 - [ ] `exe/menu`, `exe/combate` (T-3): cuánto ancho tiene cada rótulo; en la ISO de prueba van un 40 % más largos.
-- [ ] `img/rotulos` (T-7): qué hacer con los rótulos dibujados del menú y del combate: redibujarlos en español (propuesta, como en Episode I) o dejarlos en inglés.
 
 ## De los lotes

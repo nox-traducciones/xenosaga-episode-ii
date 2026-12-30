@@ -32,7 +32,7 @@ Antes de esto no se decide nada más.
 - [x] Caracteres: si la fuente tiene las letras españolas, o cómo se agregan (T-5).
 - [x] Textos fijos del ejecutable y de la tarjeta de memoria (`tools/exe.py`).
 - [x] Imágenes con texto: inventario y transcripción (TECH.md).
-- [ ] Imágenes con texto: redibujarlas (22 resúmenes y los rótulos).
+- [x] Imágenes con texto: redibujarlas (22 resúmenes y los rótulos).
 - [ ] Versión japonesa de apoyo: extraerla y conectarla a cada línea.
 - [ ] Límites: bytes, ancho y renglones de cada tipo de texto (T-3, T-4), y sus chequeos en `hooks`.
 - [ ] Pseudolocalización: todo el texto más largo y con letras españolas, en el juego, para ver cortes y glifos que faltan.

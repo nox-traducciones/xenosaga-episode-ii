@@ -8,7 +8,10 @@ Lo que se programó para este juego: el adaptador del kit y lo propio. Lo que se
 | `formats.py` | Formatos de los archivos con texto (`.sbl`, `.txd`, `batdat.us`, subtítulos, `iwase`) |
 | `exe.py` | Textos fijos del ejecutable y de `OV02.OVL` |
 | `menufont.py` | Letras españolas en las fuentes pequeñas de los menús |
-| `gs.py` | Texturas `.xtx`: leerlas y escribirlas |
+| `pictures.py` | Resúmenes, final, derrota, ajuste de pantalla y menú del título, en español |
+| `labels.py` | Rótulos dibujados en las texturas de los menús y del combate |
+| `fonts/` | Fuentes libres (OFL) con las que se componen, con su licencia |
+| `gs.py` | Texturas `.xtx` y `.txy`: leerlas y escribirlas |
 | `arx.py` | Compresión ARX (pantalla de título) |
 | `text.py` | Codificación del texto del juego |
 | `hooks.py` | Ganchos de `loc.py check` |

@@ -1,8 +1,7 @@
 """Texturas .xtx: se suben a la memoria de la GS como PSMCT32 y se leen como PSMT8 o PSMT4.
 
-XTX\\0, tamaño del encabezado, cantidad de bloques y, desde 0x10, un registro de 0x14 por bloque
-(ancho, DBW, alto en 32 bits; posición en +0x10). Aquí solo se tratan los de un bloque, que son
-los que se cambian: los píxeles son los últimos ancho·alto·4 bytes.
+XTX\\0, tamaño, cantidad de bloques y, desde 0x10, un registro de 0x14 por bloque: ancho, DBW,
+alto, dirección en la memoria (en palabras) y posición en el archivo.
 """
 import struct
 
@@ -44,13 +43,16 @@ class Xtx:
     """bw: ancho del búfer con el que se lee (TBW), en unidades de 64."""
     def __init__(self, data, bw):
         self.data, self.bw = data, bw
-        assert data[:4] == b'XTX\0' and struct.unpack_from('<I', data, 8)[0] == 1, 'no es un XTX de un bloque'
-        self.w, self.dbw, self.h = struct.unpack_from('<HHI', data, 0x10)
-        self.at = len(data) - self.w * self.h * 4
-        self.map = [_a32(i % self.w, i // self.w, self.dbw) for i in range(self.w * self.h)]
-        self.mem = bytearray((self.h + 31) // 32 * self.dbw * 8192)
-        for i, a in enumerate(self.map):
-            self.mem[a:a + 4] = data[self.at + 4 * i:self.at + 4 * i + 4]
+        assert data[:4] == b'XTX\0', 'no es un XTX'
+        self.map = []                       # (posición en el archivo, posición en la memoria)
+        n = struct.unpack_from('<I', data, 8)[0]
+        for k in range(n):
+            w, dbw, h, base, at = struct.unpack_from('<HHII4xI', data, 0x10 + 0x14 * k)
+            at = at + 0x20 if n > 1 else len(data) - w * h * 4
+            self.map += [(at + 4 * i, base * 4 + _a32(i % w, i // w, dbw)) for i in range(w * h)]
+        self.mem = bytearray(max(a for _, a in self.map) + 8192)
+        for p, a in self.map:
+            self.mem[a:a + 4] = data[p:p + 4]
 
     def get8(self, x, y):
         return self.mem[_a8(x, y, self.bw)]
@@ -67,5 +69,30 @@ class Xtx:
         s = 4 * (a & 1)
         self.mem[a >> 1] = self.mem[a >> 1] & ~(15 << s) & 255 | v << s
 
+    def clut(self, block, n=256):
+        """Paleta (RGBA, alfa 0-128) que empieza en ese bloque de 256 bytes (CSM1, 32 bits)."""
+        out = []
+        for i in range(n):
+            x, y = (i & 7) + (i >> 4 & 1) * 8, (i >> 5) * 2 + (i >> 3 & 1)
+            a = (block + _B32[y >> 3][x >> 3]) * 256 + _a32(x & 7, y & 7, 1)
+            out.append(tuple(self.mem[a:a + 4]))
+        return out
+
     def bytes(self):
-        return self.data[:self.at] + b''.join(bytes(self.mem[a:a + 4]) for a in self.map)
+        out = bytearray(self.data)
+        for p, a in self.map:
+            out[p:p + 4] = self.mem[a:a + 4]
+        return bytes(out)
+
+
+class Txy(Xtx):
+    """Textura .txy de un modelo: lo mismo con otra cabecera (los bloques, desde 0xB0). Solo se
+    abre el primer bloque; la paleta va dentro de la misma imagen."""
+    def __init__(self, data, bw):
+        self.data, self.bw = data, bw
+        assert data[:4] == b'txy\0', 'no es un TXY'
+        at, base, w, h = struct.unpack_from('<4I', data, 0xB0)
+        self.map = [(at + 0x20 + 4 * i, _a32(i % w, i // w, w // 64)) for i in range(w * h)]
+        self.mem = bytearray(max(a for _, a in self.map) + 8192)
+        for p, a in self.map:
+            self.mem[a:a + 4] = data[p:p + 4]

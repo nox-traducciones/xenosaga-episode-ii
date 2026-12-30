@@ -23,7 +23,9 @@ sys.path.insert(0, str(HERE))
 import exe          # noqa: E402
 import formats      # noqa: E402
 import iso as isomod    # noqa: E402
+import labels       # noqa: E402
 import menufont     # noqa: E402
+import pictures     # noqa: E402
 import xsarc        # noqa: E402
 
 LOCAL = (ROOT / '../local/xenosaga-episode-ii').resolve()
@@ -47,8 +49,8 @@ class Group:
         self.end = pos
 
     def read(self, path):
-        _, sector, size, full, _ = self.entries[path]
-        assert not full, f'{path}: comprimido'
+        """Los bytes guardados; de los comprimidos (titleobj.xtx), sin descomprimir: arx.py."""
+        _, sector, size, _, _ = self.entries[path]
         base, f = next(p for p in reversed(self.parts) if p[0] <= sector)
         return self.iso.read(f.name, (sector - base) * SECTOR, size)
 
@@ -150,7 +152,7 @@ def build(d, new, source):
     return iso, groups, res
 
 
-def patch_exe(iso, d, new, patches):
+def patch_exe(iso, d, new, patches, more=None):
     """{archivo: Change} del ejecutable y de OV02.OVL."""
     old, ovl = iso.read(DISCS[d]), iso.read('OV02.OVL')
     elf, ovl2 = exe.Exe(old, ovl).apply(new)
@@ -159,7 +161,7 @@ def patch_exe(iso, d, new, patches):
         for addr, was, code in exe.PATCHES:
             assert struct.unpack_from('<I', elf, addr - ELF_BASE)[0] == was, f'otro ejecutable: {addr:#x}'
             struct.pack_into('<I', elf, addr - ELF_BASE, code)
-        for addr, data in menufont.routine(old).items():
+        for addr, data in (menufont.routine(old) | (more or {})).items():
             elf[addr - ELF_BASE:addr - ELF_BASE + len(data)] = data
         elf = bytes(elf)
     out = {}
@@ -168,6 +170,32 @@ def patch_exe(iso, d, new, patches):
             out[name] = isomod.Change(len(a))
             out[name].patches.append((0, b))
     return out
+
+
+def redraw(iso, d, group, files, new, source):
+    """Fuentes chicas con tildes y textos dibujados: agrega a files lo que cambia del grupo 0 y
+    devuelve ({dirección: bytes} del ejecutable, {archivo: Change} de OV01.OVL)."""
+    elf, ovl = iso.read(DISCS[d]), iso.read('OV01.OVL')
+    drawn = {k: v for k, v in new.items() if k.startswith('img/') and v != source[k]}
+    read = lambda p: files.get(p) or group.read(p)
+    files.update(menufont.textures(read, elf))
+    textures, code, hits = labels.build(read, elf, ovl, drawn)
+    files.update(textures)
+    files.update(pictures.build(read, drawn))
+    out = {}
+    if hits:
+        out['OV01.OVL'] = isomod.Change(len(ovl))
+        out['OV01.OVL'].patches += [(a - labels.OV_BASE, b) for a, b in sorted(hits.items())]
+    return code, out
+
+
+def pseudo_drawn(key, s):
+    """Para los textos dibujados: letras españolas y un 15 % más largo (los resúmenes, hasta un 20 %)."""
+    t = s.translate(str.maketrans('aeiounAEIOUN', 'áéíóúñÁÉÍÓÚÑ'))
+    if key in labels.LABELS and labels.LABELS[key][0].cells:
+        return t
+    extra = len(s) * 15 // 100
+    return t + (' ' + 'ñandú y pingüino, ' * 9)[:extra] if extra > 9 else t + 'Ñ' * extra
 
 
 def pseudo(s, top=None, grow=0.4):
@@ -219,15 +247,17 @@ def main():
             print(f'disco {d}: {sum(len(text_files(g)) for g in groups.values())} archivos con texto')
         print('distintos:', bad)
         sys.exit(bool(bad))
-    new = {r['key']: pseudo(r['en'], r.get('max'), 0.02 if 'batdat' in r['key'] else 0.4) for r in rows} if a.pseudo else translations()
+    new = {r['key']: pseudo_drawn(r['key'], r['en']) if r['key'].startswith('img/') else
+           pseudo(r['en'], r.get('max'), 0.02 if 'batdat' in r['key'] else 0.4) for r in rows} if a.pseudo else translations()
     (LOCAL / 'build').mkdir(exist_ok=True)
     for d in [a.disc] if a.disc else DISCS:
         iso, groups, res = build(d, new, source)
-        res['0'].update(menufont.textures(groups['0'].read, iso.read(DISCS[d])))
+        code, overlay = redraw(iso, d, groups['0'], res['0'], new, source)
         changes = {}
         for n, g in groups.items():
             changes.update(g.changes(res[n]))
-        changes.update(patch_exe(iso, d, new, True))
+        changes.update(patch_exe(iso, d, new, True, code))
+        changes.update(overlay)
         dest = LOCAL / 'build' / f'disc{d}.iso'
         iso.write(str(dest), changes)
         print(dest, sum(map(len, res.values())), 'archivos cambiados')
