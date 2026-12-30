@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-30",
- "status": "preparation",
+ "status": "translation",
  "stage": "Piloto",
  "version": null,
  "lines": 12189,
- "done": 0,
+ "done": 218,
  "sections": [
   {
    "name": "Interfaz",
@@ -33,7 +33,7 @@
   {
    "name": "Historia",
    "lines": 3111,
-   "done": 0,
+   "done": 3,
    "common": true
   },
   {
@@ -45,7 +45,7 @@
   {
    "name": "Campo",
    "lines": 5027,
-   "done": 0,
+   "done": 215,
    "common": false
   },
   {
@@ -95,8 +95,8 @@
   {
    "n": 6,
    "name": "Traducción",
-   "state": "pending",
-   "note": null
+   "state": "in_progress",
+   "note": "1,8 %"
   },
   {
    "n": 7,

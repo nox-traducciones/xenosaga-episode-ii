@@ -26,3 +26,8 @@ Se deciden al ver la pantalla.
 - [ ] `exe/menu`, `exe/combate` (T-3): cuánto ancho tiene cada rótulo; en la ISO de prueba van un 40 % más largos.
 
 ## De los lotes
+
+- [ ] `0/cf/en/sc1410.sbl#0026`, `0/cf/en/sc1420.sbl#0007` (revisor, G-3): «HQ» → «cuartel general» y «headquarters» → «sede central» nombran lo mismo, la central de Vector (en japonés, 本社). Propuesta: «sede central» en las dos.
+- [ ] `0/cf/en/sc1410.sbl#0035` (traductor, G-2): el apodo «Steel Goddess of War» → «Diosa de Acero de la Guerra». El japonés dice «la valquiria de acero» (鋼鉄の戦乙女). Propuesta: «la Diosa de Acero», más natural.
+- [ ] `0/cf/en/sc1410.sbl#0081` (traductor, E-30): Allen tutea a quien llega; el inglés no dice quién es. En el juego, ver quién lleva el grupo.
+- [ ] `0/cf/en/sc1420.sbl#0002` (traductor, E-1): «Go down?» → «¿Bajar?»; el japonés pregunta si se quiere salir. Se ve en el juego.

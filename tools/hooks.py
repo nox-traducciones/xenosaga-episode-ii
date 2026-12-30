@@ -88,3 +88,13 @@ def check(key, item, es):
     if re.search('[¡«ª®][éäêÄ×]', es):
         res.append(('pares', 'T-5', 'la barra de ayuda no lee bien ¡ « ª ® seguidos de é ä ê Ä ×'))
     return res
+
+
+# Avisos revisados que no son errores: (chequeo, clave)
+ACCEPTED = [
+    ("glosario", "0/cf/en/sc1410.sbl#0074"),  # «mass-produced» es aquí un verbo, no el modelo de la serie 100
+]
+
+
+def accepted():
+    return ACCEPTED
