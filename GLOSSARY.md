@@ -61,7 +61,7 @@ Las filas *XS1 fecha* se heredan de Xenosaga Episode I [DECISIONS 2026-12-27]: s
 | Woglinde | Woglinde | XS1 2026-11-27 | Nave de la Federación. Artículo: «la Woglinde». |
 | Elsa | Elsa | XS1 2026-11-27 | Nave de Matthews. Artículo: «el Elsa». |
 | Durandal | Durandal | XS1 2026-11-27 | Nave de la Kukai Foundation. Artículo: «el Durandal». |
-| Dämmerung | Dämmerung | XS1 2026-11-27 |  |
+| Dämmerung | Dämmerung | XS1 2026-11-27 | Artículo: «la Dämmerung», como en el texto de Xenosaga I. |
 | Proto Merkabah | Proto Merkabah | XS1 2026-11-27 | Nombre propio de un lugar. |
 | Encephalon | Encéfalo | XS1 2026-11-30 | Espacio virtual de Vector al que se entra por inmersión («Encephalon dive» → «inmersión en el Encéfalo»); también rótulo de lugar en los mapas. Oficial en Xenoblade 2 («Encéfalo»). |
 | Miltia | Miltia | XS1 2026-11-27 | Planeta. |
@@ -1274,7 +1274,8 @@ Las filas *XS1 fecha* se heredan de Xenosaga Episode I [DECISIONS 2026-12-27]: s
 | Sergeant Swaine | sargento Swaine | DECISIONS 2026-12-30 | XS1 trae «Sgt. Swaine» → «Sargento Swaine» (rótulo). |
 | First Lieutenant Virgil | teniente Virgil | DECISIONS 2026-12-30 | Es la misma persona que «Lieutenant Virgil». |
 | Your Holiness | Su Santidad | DECISIONS 2026-12-30 | Variante: «Holiness» → «Santidad». |
-| Your Eminence | Su Eminencia | DECISIONS 2026-12-30 |  |
+| Your Eminence | Su Santidad | DECISIONS 2026-12-30 | La misma persona que «Your Holiness». |
+| ma pêche | ma pêche | DECISIONS 2026-12-30 | En francés, como el original. |
 | representative trustee | fideicomisario representante | DECISIONS 2026-12-30 |  |
 | Chief Winnicot | jefe Winnicot | DECISIONS 2026-12-30 | «Chief Kevin» → «jefe Kevin». |
 | Flower of First Division | la Flor de la Primera División | DECISIONS 2026-12-30 | Apodo. |

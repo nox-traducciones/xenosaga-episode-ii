@@ -10,6 +10,13 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 - [ ] `XBK…`, `XSB…` (glosario, T-3): «Ruptura total de X» y «Baja total de X»: falta ver si entran en el menú; si no, se deja el código.
 - [ ] `Challah and Chutzpah` (glosario, E-23): provisional «Mucho pan y mucho descaro». Juego de palabras en el título de una misión.
 
+## Fichas
+
+- [ ] `0/cf/en/sc8054.sbl`, `0/cf/en/sc8060.sbl`, `0/cf/en/sc8062.sbl`, `2/movie/en/s090410.txt` (perfilador, E-30): tratos que dependen de la historia. Se deciden al traducir cada escena, con el japonés; aquí no se explican.
+- [ ] `0/cf/en/sc8048.sbl#0042` (perfilador, E-23): el apodo que se pone Tony, «Numero Uno».
+- [ ] `0/cf/en/sc8055.sbl#0010`, `1/movie/en/s021200.txt#0015` (perfilador, E-23): citas de chaos y de Albedo; falta ver si son de una obra conocida.
+- [ ] `0/cf/en/sc2560.sbl#0098` (perfilador, E-23): «It's tee time!» y su réplica (#0117): juego de palabras, se resuelven juntas.
+
 ## Para la prueba en el juego
 
 Se deciden al ver la pantalla.

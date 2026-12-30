@@ -57,14 +57,14 @@ Estimación (la de Xenosaga I: traductor, revisor y corrector, unos 130.000 toke
 | Lugares | 79 | 120 | 1 | 0,04 M |
 | **Total** | **12.214** | **116.756** | **55** | **6,4 M** |
 
-El glosario costó unos 0,9 M de tokens (tres terminólogos). La tabla no cuenta el glosario, las fichas, las líneas delicadas ni el redibujo de las imágenes.
+El glosario costó unos 0,9 M de tokens (tres terminólogos) y las fichas, 0,8 M (tres perfiladores). La tabla no cuenta el glosario, las fichas, las líneas delicadas ni el redibujo de las imágenes.
 
 ### Fase 3. Glosario y fichas
 
 - [x] Glosario: visto bueno del usuario a los términos heredados de Xenosaga Episode I (ya están en la tabla).
 - [x] Glosario: el terminólogo propone las filas de lo nuevo.
-- [ ] Fichas de personajes: el perfilador, antes de cada sección.
-- [ ] DECISIONS.md y PENDING.md al día.
+- [x] Fichas de personajes: 23, y una tabla con los secundarios.
+- [x] DECISIONS.md y PENDING.md al día.
 
 ### Fase 4. Set de oro
 
