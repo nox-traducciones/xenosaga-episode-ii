@@ -63,7 +63,7 @@ El glosario costó unos 0,9 M de tokens (tres terminólogos) y las fichas, 0,8 M
 
 - [x] Glosario: visto bueno del usuario a los términos heredados de Xenosaga Episode I (ya están en la tabla).
 - [x] Glosario: el terminólogo propone las filas de lo nuevo.
-- [x] Fichas de personajes: 23, y una tabla con los secundarios.
+- [x] Fichas de personajes: 25, y una tabla con los secundarios.
 - [x] DECISIONS.md y PENDING.md al día.
 
 ### Fase 4. Set de oro
