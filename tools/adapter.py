@@ -32,6 +32,7 @@ LOCAL = (ROOT / '../local/xenosaga-episode-ii').resolve()
 DISCS = {1: 'SLUS_208.92', 2: 'SLUS_211.33'}      # los ejecutables son idénticos
 ELF_BASE = 0x120000 - 0x1000    # dirección - posición en el archivo (.text a .sdata)
 SECTOR = 2048
+VOICES = LOCAL / 'voices.jsonl'     # quién habla en las escenas, deducido con las fichas (el juego no lo dice)
 IMAGES = LOCAL / 'images.jsonl'     # texto dibujado en las imágenes, transcrito a mano
 
 
@@ -114,6 +115,11 @@ def collect():
         lines.append({'key': key, 'en': s, 'note': note} | ({'max': top} if top else {}))
     if IMAGES.exists():
         lines += [json.loads(l) for l in IMAGES.read_text(encoding='utf-8').splitlines() if l.strip()]
+    if VOICES.exists():
+        voices = {r['key']: r['voice'] for r in map(json.loads, VOICES.read_text(encoding='utf-8').splitlines())}
+        for row in lines:
+            if v := voices.get(row['key']):
+                row['note'] = '; '.join(filter(None, (row.get('note'), f'habla (deducido): {v}')))
     return head + lines
 
 
