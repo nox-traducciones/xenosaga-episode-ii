@@ -34,11 +34,11 @@
 {"key": "0/cf/en/sc1560.sbl#0037", "es": "¿Eh? Sí, soy yo, pero ¿quién es usted?"}
 {"key": "0/cf/en/sc1560.sbl#0038", "es": "¡Lo sabía! Ay, perdón, ¡soy Angelina Swaine! "}
 {"key": "0/cf/en/sc1560.sbl#0039", "es": "Swaine... Un momento, ¿usted es...?"}
-{"key": "0/cf/en/sc1560.sbl#0040", "es": "Sí, soy la hermana menor del sargento Swaine, que iba en el Woglinde."}
+{"key": "0/cf/en/sc1560.sbl#0040", "es": "Sí, soy la hermana menor del sargento Swaine, que iba en la Woglinde."}
 {"key": "0/cf/en/sc1560.sbl#0041", "es": "Oh... Ah... Su hermano..."}
 {"key": "0/cf/en/sc1560.sbl#0042", "es": "Sí, supe por la Federación lo que le pasó a mi hermano. ¿Fue un soldado valiente? "}
 {"key": "0/cf/en/sc1560.sbl#0043", "es": "Sí, claro que sí. Era una persona maravillosa. Siempre les levantaba el ánimo a todos."}
-{"key": "0/cf/en/sc1560.sbl#0044", "es": "Seguro que a él le alegra muchísimo que alguien como usted lo considere maravilloso. En fin, antes de que el Woglinde se hundiera, mi hermano me transfirió algunas cosas. Una traía un mensaje en el que pedía que se la entregara a usted si alguna vez la conocía. El mensaje dice que es un Segment File. Aquí tiene."}
+{"key": "0/cf/en/sc1560.sbl#0044", "es": "Seguro que a él le alegra muchísimo que alguien como usted lo considere maravilloso. En fin, antes de que la Woglinde se hundiera, mi hermano me transfirió algunas cosas. Una traía un mensaje en el que pedía que se la entregara a usted si alguna vez la conocía. El mensaje dice que es un Segment File. Aquí tiene."}
 {"key": "0/cf/en/sc1560.sbl#0045", "es": "¡Obtuviste un Segment File!"}
 {"key": "0/cf/en/sc1560.sbl#0046", "es": "¡Ah! Además, encontré esto por mi cuenta, así que también se lo doy. ♪"}
 {"key": "0/cf/en/sc1560.sbl#0047", "es": "¡Obtuviste el Decodificador 06!"}
@@ -50,7 +50,7 @@
 {"key": "0/cf/en/sc1560.sbl#0053", "es": "Hola, soy del Servicio de Aguas de Miltia. Últimamente hemos tenido problemas con el agua por aquí, así que vine a revisar."}
 {"key": "0/cf/en/sc1560.sbl#0054", "es": "Es peligroso pasar de este punto. Solo se permite el paso al personal del Servicio de Aguas."}
 {"key": "0/cf/en/sc1560.sbl#0055", "es": "¿Qué podrá ser? ¿Qué estará pasando allá abajo?"}
-{"key": "0/cf/en/sc1560.sbl#0056", "es": "¡Los dispersores de nanomáquinas de tratamiento de agua nunca habían fallado!"}
+{"key": "0/cf/en/sc1560.sbl#0056", "es": "¡Los dispensadores de nanomáquinas de tratamiento de agua nunca habían fallado!"}
 {"key": "0/cf/en/sc1560.sbl#0057", "es": "¡Ah, eres tú! ¡Te debemos una muy grande! Gracias a ti, evitamos un desastre en el suministro de agua de Miltia."}
 {"key": "0/cf/en/sc1560.sbl#0058", "es": "Aunque todavía tengo la sensación de que algo anda mal en el tanque de tratamiento de agua. Quizá solo sean imaginaciones mías..."}
 {"key": "0/cf/en/sc1560.sbl#0059", "es": "¡Parece que otra vez algo falló allá abajo, en las alcantarillas!"}
@@ -58,7 +58,7 @@
 {"key": "0/cf/en/sc1560.sbl#0061", "es": "Vaya... ¡¿Quién iba a imaginar que podía pasar algo así en el tanque de agua?!"}
 {"key": "0/cf/en/sc1560.sbl#0062", "es": "Enfrentarse a nanomáquinas monstruosas no es precisamente trabajo para aficionados."}
 {"key": "0/cf/en/sc1560.sbl#0063", "es": "¿Un lugar para una cita? ¡Nada le gana al Parque del Durandal!"}
-{"key": "0/cf/en/sc1560.sbl#0064", "es": "Parece que los dispersores de nanomáquinas de tratamiento de agua se volvieron locos."}
+{"key": "0/cf/en/sc1560.sbl#0064", "es": "Parece que los dispensadores de nanomáquinas de tratamiento de agua se volvieron locos."}
 {"key": "0/cf/en/sc1560.sbl#0065", "es": "Bueno, como sea, allá abajo no hay nada que les interese a los ciudadanos comunes, así que no te acerques, por favor."}
 {"key": "0/cf/en/sc1560.sbl#0066", "es": "¡Eso fue demasiado raro! En cuanto terminemos de limpiar todo, me largo de aquí."}
 {"key": "0/cf/en/sc1560.sbl#0067", "es": "Increíble. Y yo que pensaba salir temprano del trabajo para ir a tomar algo con Ciaran."}
@@ -237,12 +237,12 @@
 {"key": "0/cf/en/sc1560.sbl#0242", "es": "¡Ya puedes usar el Ataque doble «Destructor gemelo»! Destructor gemelo es un Ataque doble de Shion y KOS-MOS."}
 {"key": "0/cf/en/sc1560.sbl#0243", "es": "¡Jajaja! ¿Sabes qué? ¡Mi Pase GS está al máximo! Así que ¡pierdes! ¡Bravo!"}
 {"key": "0/cf/en/sc1560.sbl#0245", "es": "¡Alguien menos compitiendo por la corona de Miss Miltia! Ay, pero qué carita tan triste. Está bien, está bien. No soy un monstruo. ¡Te voy a contar un secreto que aprendí trabajando de agente! "}
-{"key": "0/cf/en/sc1560.sbl#0246", "es": "¡Tenemos un pequeño problema! Debajo de nosotros está el sistema de purificación de agua de Segunda Miltia, y parece que los dispersores de nanomáquinas de tratamiento de agua se volvieron locos. Si las cosas siguen así, ¡nadie va a poder tomar el agua! Lo único que hay que hacer es bajar y destruir todos los dispersores averiados, pero es que son muchísimos. Ya hay personal del Servicio de Aguas allá abajo, pero ¿te interesaría echarnos una mano?"}
+{"key": "0/cf/en/sc1560.sbl#0246", "es": "¡Tenemos un pequeño problema! Debajo de nosotros está el sistema de purificación de agua de Segunda Miltia, y parece que los dispensadores de nanomáquinas de tratamiento de agua se volvieron locos. Si las cosas siguen así, ¡nadie va a poder tomar el agua! Lo único que hay que hacer es bajar y destruir todos los dispensadores averiados, pero es que son muchísimos. Ya hay personal del Servicio de Aguas allá abajo, pero ¿te interesaría echarnos una mano?"}
 {"key": "0/cf/en/sc1560.sbl#0247", "es": "¡Claro que sí!\n¡Ni hablar!"}
 {"key": "0/cf/en/sc1560.sbl#0248", "es": "¡¿En serio?! ¡Muchísimas gracias!"}
 {"key": "0/cf/en/sc1560.sbl#0250", "es": "Ya hay un técnico allá abajo, así que si hay algo que no entiendas, ¡solo pregúntale! Además, si el trabajo sale bien, te daré una cosita como agradecimiento, así que ¡no dejes de venir a hablar conmigo!"}
 {"key": "0/cf/en/sc1560.sbl#0251", "es": "Ah. Bueno, pensaba recompensarte por ello, pero..."}
-{"key": "0/cf/en/sc1560.sbl#0252", "es": "¡Ah! ¿Destruiste todos los dispersores defectuosos? ¡Gracias! ¡De verdad te debemos una!"}
+{"key": "0/cf/en/sc1560.sbl#0252", "es": "¡Ah! ¿Destruiste todos los dispensadores defectuosos? ¡Gracias! ¡De verdad te debemos una!"}
 {"key": "0/cf/en/sc1560.sbl#0254", "es": "¡Te voy a dar una cosita, tal como prometí! Es lo menos que puedo hacer. "}
 {"key": "0/cf/en/sc1560.sbl#0255", "es": "¡Obtuviste la Llave secreta 11! Esta llave abre la habilidad «Resistencia a estados 20», de Nivel 2, Clase H."}
 {"key": "0/cf/en/sc1560.sbl#0256", "es": "¡Tengo un favor especial que pedirte! Se trata de Emelia. Decidió que hay algo de mí que no le gusta y me dejó, ¿no? Pues ¡se me ocurrió un plan! ¡Voy a reconquistar a Emelia invitándola a una cita! Ahí es donde entras tú. ¡Quiero que investigues qué lugares para citas están de moda ahora mismo! ¿Qué dices? ¿Me ayudas?"}
@@ -263,7 +263,7 @@
 {"key": "0/cf/en/sc1560.sbl#0271", "es": "¡Genial! Estuvo cerca. La verdad es que, si lo hubiéramos dejado así, ¡Segunda Miltia podría haber sufrido un apagón masivo! Sé que no es gran cosa, pero acepte esto como agradecimiento."}
 {"key": "0/cf/en/sc1560.sbl#0272", "es": "¡Ya puedes usar el Ataque doble «Velo explosivo»! Velo explosivo es un Ataque doble de Shion y MOMO."}
 {"key": "0/cf/en/sc1560.sbl#0273", "es": "Este incidente me enseñó la fragilidad de la infraestructura de la ciudad, pero, más que eso, ¡me enseñó mi propia fragilidad! Aunque uno entienda cómo hacer algo, si no puede hacerlo en la práctica, es completamente inútil. ¡Voy a asegurarme de poder ser útil cuando pase algo en el futuro!"}
-{"key": "0/cf/en/sc1560.sbl#0274", "es": "¡Yo sabía que el problema no se había eliminado del todo! ¿Recuerdas cuando te pedimos que quitaras los dispersores de nanomáquinas? Pues ahora hay una misteriosa obstrucción de agua en el nivel de abajo. Sé que en realidad no es tu problema, pero ¿podrías ayudarnos otra vez?"}
+{"key": "0/cf/en/sc1560.sbl#0274", "es": "¡Yo sabía que el problema no se había eliminado del todo! ¿Recuerdas cuando te pedimos que quitaras los dispensadores de nanomáquinas? Pues ahora hay una misteriosa obstrucción de agua en el nivel de abajo. Sé que en realidad no es tu problema, pero ¿podrías ayudarnos otra vez?"}
 {"key": "0/cf/en/sc1560.sbl#0275", "es": "¡Muchas gracias!"}
 {"key": "0/cf/en/sc1560.sbl#0276", "es": "Toma esto. Esta llave desbloquea la compuerta del tanque de tratamiento de agua A. ¿Recuerdas el ascensor del fondo? Usa la llave cerca de la luz roja y podrás tomar el ascensor que baja al tanque de tratamiento de agua A."}
 {"key": "0/cf/en/sc1560.sbl#0277", "es": "Obtuviste la Llave del tanque de agua A."}
