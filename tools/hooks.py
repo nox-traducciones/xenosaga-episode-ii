@@ -138,6 +138,21 @@ ACCEPTED = [
     ("glosario", "0/cf/en/sc1560.sbl#0219"),  # Miss Miltia, el concurso; no el título
     ("glosario", "0/cf/en/sc1560.sbl#0230"),  # lo mismo
     ("glosario", "0/cf/en/sc1560.sbl#0245"),  # lo mismo
+    ("glosario", "0/cf/en/sc1930.sbl#0003"),  # «Dra.», una doctora
+    ("glosario", "0/cf/en/sc1930.sbl#0078"),  # lo mismo
+    ("glosario", "0/cf/en/sc1930.sbl#0080"),  # lo mismo
+    ("glosario", "0/cf/en/sc1940.sbl#0021"),  # lo mismo
+    ("glosario", "0/cf/en/sc1910.sbl#0017"),  # lo mismo
+    ("glosario", "0/cf/en/sc1910.sbl#0021"),  # lo mismo
+    ("glosario", "0/cf/en/sc1920.sbl#0014"),  # lo mismo
+    ("glosario", "0/cf/en/sc1920.sbl#0046"),  # lo mismo
+    ("glosario", "0/cf/en/sc1940.sbl#0029"),  # mass-produced, el verbo: «entra en producción en masa»
+    ("regional", "0/cf/en/sc1610.sbl#0097"),  # la tía, un parentesco
+    ("regional", "0/cf/en/sc1610.sbl#0098"),  # lo mismo
+    ("regional", "0/cf/en/sc1610.sbl#0100"),  # lo mismo
+    ("regional", "0/cf/en/sc1610.sbl#0102"),  # lo mismo
+    ("regional", "0/cf/en/sc1610.sbl#0103"),  # lo mismo
+    ("regional", "0/cf/en/sc2540.sbl#0018"),  # «fortaleza móvil», el adjetivo
 ]
 
 

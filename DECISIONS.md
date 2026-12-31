@@ -24,3 +24,4 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-30** Se sigue con otros seis lotes de tamaño doble después del piloto, a pedido del usuario; la prueba en el juego del piloto queda para después.
 - **2026-12-31** Las dudas de los lotes no se presentan después de cada tanda: quedan en PENDING.md con su solución provisional, y el usuario las ve todas juntas al terminar la traducción.
 - **2026-12-31** Otros cuatro lotes, a pedido del usuario: `historia-004`, `historia-005`, `campo-003` y `campo-004`.
+- **2026-12-31** Otros cuatro lotes, a pedido del usuario: `campo-005` a `campo-008`.
