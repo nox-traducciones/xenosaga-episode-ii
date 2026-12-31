@@ -3,13 +3,13 @@
  "status": "beta",
  "stage": "Piloto",
  "version": null,
- "lines": 12187,
- "done": 12187,
+ "lines": 12218,
+ "done": 12218,
  "sections": [
   {
    "name": "Interfaz",
-   "lines": 691,
-   "done": 691,
+   "lines": 722,
+   "done": 722,
    "common": true
   },
   {
@@ -72,7 +72,7 @@
    "n": 2,
    "name": "Inventario y costo",
    "state": "done",
-   "note": "12.187 líneas"
+   "note": "12.218 líneas"
   },
   {
    "n": 3,
