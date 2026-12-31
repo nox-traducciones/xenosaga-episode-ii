@@ -154,6 +154,8 @@ ACCEPTED = [
     ("regional", "0/cf/en/sc1610.sbl#0103"),  # lo mismo
     ("regional", "0/cf/en/sc2540.sbl#0018"),  # «fortaleza móvil», el adjetivo
     ("honorifico", "0/cf/en/sc2560.sbl#0134"),  # «UU-KUN», parte de una dirección de correo
+    ("glosario", "0/cf/en/sc4110.sbl#0017"),  # lift, el verbo: levantar un peso
+    ("glosario", "0/cf/en/sc5770.sbl#0010"),  # la pista va a Segunda Miltia, donde está el parque (PENDING.md)
 ]
 
 

@@ -1,10 +1,10 @@
 {
  "updated": "2026-12-31",
- "status": "translation",
+ "status": "beta",
  "stage": "Piloto",
  "version": null,
  "lines": 12187,
- "done": 11105,
+ "done": 12187,
  "sections": [
   {
    "name": "Interfaz",
@@ -45,7 +45,7 @@
   {
    "name": "Campo",
    "lines": 5027,
-   "done": 3945,
+   "done": 5027,
    "common": false
   },
   {
@@ -95,8 +95,8 @@
   {
    "n": 6,
    "name": "Traducción",
-   "state": "in_progress",
-   "note": "91,1 %"
+   "state": "done",
+   "note": "100,0 %"
   },
   {
    "n": 7,

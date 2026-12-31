@@ -1,4 +1,347 @@
+{"key": "0/cf/en/sc4060.sbl#0001", "es": "¿Qué pasa, cariño? ♪ Ah, ¿es el proyecto de Johnny? Solo tengo que jugar a piedra, papel o tijera, ¿no? ¡De acuerdo!"}
+{"key": "0/cf/en/sc4060.sbl#0002", "es": "¿Empezamos? ¡Uno, dos, tres, ya!"}
+{"key": "0/cf/en/sc4060.sbl#0004", "es": "Elegí piedra. ¡Parece que empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0005", "es": "Elegí tijera. ¡Parece que perdí! ♪"}
+{"key": "0/cf/en/sc4060.sbl#0006", "es": "Elegí papel. ¡Ay, no, gané!"}
+{"key": "0/cf/en/sc4060.sbl#0007", "es": "Elegí piedra. ¡Ay, no, gané!"}
+{"key": "0/cf/en/sc4060.sbl#0008", "es": "Elegí tijera. ¡Parece que empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0009", "es": "Elegí papel. ¡Parece que perdí! ♪"}
+{"key": "0/cf/en/sc4060.sbl#0010", "es": "Elegí piedra. ¡Parece que perdí! ♪"}
+{"key": "0/cf/en/sc4060.sbl#0011", "es": "Elegí tijera. ¡Ay, no, gané!"}
+{"key": "0/cf/en/sc4060.sbl#0012", "es": "Elegí papel. ¡Parece que empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0013", "es": "¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0014", "es": "¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0015", "es": "Parece que terminamos empatando. ♪"}
+{"key": "0/cf/en/sc4060.sbl#0016", "es": "Parece que Johnny empezó otro de sus proyectos raros. ♪"}
+{"key": "0/cf/en/sc4060.sbl#0017", "es": "¡Ay, pero si es el joven amo! Oye, me contaron que te gusta coleccionar libros antiguos."}
+{"key": "0/cf/en/sc4060.sbl#0018", "es": "Si de verdad te interesan, ¿qué tal si visitas a Kiku en Segunda Miltia? Parece que su pasatiempo también es coleccionar libros de papel."}
+{"key": "0/cf/en/sc4060.sbl#0019", "es": "Puede que Kiku tenga ese libro, «Reglas de la alta sociedad», del que todo el mundo habla ahora. ¡Creo que ustedes dos podrían llevarse bien!"}
+{"key": "0/cf/en/sc4060.sbl#0020", "es": "¿Te enteraste? ¡Hay un libro llamado «Reglas de la alta sociedad» del que todo el mundo habla!"}
+{"key": "0/cf/en/sc4060.sbl#0021", "es": "Aunque hoy en día no hay muchas oportunidades de conseguir libros de papel. ¡Quienes los tienen deben de ser auténticos fanáticos!"}
+{"key": "0/cf/en/sc4060.sbl#0022", "es": "¿Quieres conocer a Kiku? ¡Entonces ve a Área 40 de Segunda Miltia! Mientras esté de buen humor, seguro que hablará contigo. ♪"}
+{"key": "0/cf/en/sc4060.sbl#0023", "es": "Mmm... Kiku cae con bastante facilidad ante los halagos, así que, si juegas bien tus cartas, ¡quizá consigas que te dé uno o dos libros antiguos!"}
+{"key": "0/cf/en/sc4060.sbl#0024", "es": "¿Cómo dices? ¿El evento de piedra, papel o tijera de Johnny? ¡Bueno, eso no me lo puedo perder! Así que solo tengo que jugar a piedra, papel o tijera, ¿no? ¡Muy bien, allá voy!"}
+{"key": "0/cf/en/sc4060.sbl#0025", "es": "¡Uno, dos, tres, ya!"}
+{"key": "0/cf/en/sc4060.sbl#0026", "es": "Elegí piedra. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0027", "es": "Elegí tijera. ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0028", "es": "Elegí papel. ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0029", "es": "Elegí piedra. ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0030", "es": "Elegí tijera. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0031", "es": "Elegí papel. ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0032", "es": "Elegí piedra. ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0033", "es": "Elegí tijera. ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0034", "es": "Elegí papel. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0035", "es": "¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0036", "es": "¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0037", "es": "Empatamos."}
+{"key": "0/cf/en/sc4060.sbl#0038", "es": "Por muy locas que sean sus ideas, ¡me encanta el entusiasmo de Johnny!"}
+{"key": "0/cf/en/sc4060.sbl#0039", "es": "Mmm... ¿Eres tú quien anda tratando de husmear mi secreto?"}
+{"key": "0/cf/en/sc4060.sbl#0040", "es": "¡Así es!\n¡Nada de eso!"}
+{"key": "0/cf/en/sc4060.sbl#0041", "es": "¡Vaya! ¡¿Qué estás tratando de averiguar?!"}
+{"key": "0/cf/en/sc4060.sbl#0042", "es": "El secreto de las clases de aritmética de Roy.\nHistorias del pasado de Roy."}
+{"key": "0/cf/en/sc4060.sbl#0043", "es": "«8+5+7-17». ¡Es aritmética simple, pero encierra la clave de un secreto importante! Aunque no recuerdo qué tenía de importante."}
+{"key": "0/cf/en/sc4060.sbl#0044", "es": "Hace mucho tiempo, yo trabajaba en una fábrica. ¡Allí pasé toda mi juventud!"}
+{"key": "0/cf/en/sc4060.sbl#0045", "es": "No tienes sentido del humor, ¿eh?"}
+{"key": "0/cf/en/sc4060.sbl#0046", "es": "¡Después de cincuenta años, por fin me reencuentro con el librito picante que me acompañó en mi juventud!"}
+{"key": "0/cf/en/sc4060.sbl#0047", "es": "¡Esta noche me voy a soltar! ¡Jejeje!"}
+{"key": "0/cf/en/sc4060.sbl#0048", "es": "¡¿Qué?! ¡¿Estás ayudando a Johnny?! ¡Entonces yo también voy a ayudar! Tengo que jugar a piedra, papel o tijera, ¿no?"}
+{"key": "0/cf/en/sc4060.sbl#0049", "es": "¡Muy bien! ¡Uno, dos, tres, ya!"}
+{"key": "0/cf/en/sc4060.sbl#0050", "es": "Elegí piedra. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0051", "es": "Elegí tijera. ¡Lo lograste! ¡Tú ganas!"}
+{"key": "0/cf/en/sc4060.sbl#0052", "es": "Elegí papel. ¡Ay! ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0053", "es": "Elegí piedra. ¡Ay! ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0054", "es": "Elegí tijera. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0055", "es": "Elegí papel. ¡Lo lograste! ¡Tú ganas!"}
+{"key": "0/cf/en/sc4060.sbl#0056", "es": "Elegí piedra. ¡Lo lograste! ¡Tú ganas!"}
+{"key": "0/cf/en/sc4060.sbl#0057", "es": "Elegí tijera. ¡Ay! ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0058", "es": "Elegí papel. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0059", "es": "¿Gané?"}
+{"key": "0/cf/en/sc4060.sbl#0060", "es": "¡Tú ganas!"}
+{"key": "0/cf/en/sc4060.sbl#0061", "es": "Ah, empatamos."}
+{"key": "0/cf/en/sc4060.sbl#0062", "es": "¡Me encanta el pan de la Panadería Smile! ¡A todos mis amigos les gusta el pan A.G.W.S.!"}
+{"key": "0/cf/en/sc4060.sbl#0063", "es": "¡Ah, eres tú, joven amo! ¿Sabes lo que son los ingenieros de inmersión de segunda clase?"}
+{"key": "0/cf/en/sc4060.sbl#0064", "es": "Perdón, ¿qué?\n¿Crees que hay algo que no sepa?"}
+{"key": "0/cf/en/sc4060.sbl#0065", "es": "Ay, entonces supongo que mejor te lo cuento. ¡Los ingenieros de inmersión en el Encéfalo se dividen, por lo general, en primera y segunda clase! Los ingenieros de primera clase no se sumergen, sino que controlan las operaciones de la inmersión. Los de segunda clase son los que de verdad se sumergen en el Encéfalo y confirman que la simulación funcione bien. ¡Y ambas clases tienen niveles del uno al cinco! ¡Me lo contó Hugo!"}
+{"key": "0/cf/en/sc4060.sbl#0066", "es": "¡Guau! ¡Ese es nuestro joven amo!"}
+{"key": "0/cf/en/sc4060.sbl#0067", "es": "¡En la Fundación hay un hombre llamado Hugo que es ingeniero de inmersión en el Encéfalo!"}
+{"key": "0/cf/en/sc4060.sbl#0068", "es": "Si buscas a Hugo, ¡debería estar en la zona de embarque de la lanzadera!"}
+{"key": "0/cf/en/sc4060.sbl#0069", "es": "El otro día, ¡el suelo empezó a vibrar mientras yo corría por ahí! ¡Cuando miré hacia abajo, vi un anillo ahí tirado!"}
+{"key": "0/cf/en/sc4060.sbl#0070", "es": "Era un anillo bonito, así que pensé en regalárselo a mi mamá, ¡pero se enojó conmigo por llevarme cosas ajenas!"}
+{"key": "0/cf/en/sc4060.sbl#0071", "es": "¡¿Quién me está llamando gallina?! A-Ah... ¡Joven amo! Oiga, vamos. No me mire así. ¡Cambié de vida y ahora me estoy esforzando mucho!"}
+{"key": "0/cf/en/sc4060.sbl#0072", "es": "¿Que por qué cambié de vida? ¡Decidí hacerme panadero por mi amada Mina!"}
+{"key": "0/cf/en/sc4060.sbl#0073", "es": "Y estoy planeando un evento para demostrarle que soy un hombre maduro en quien se puede confiar. Pero por ahora es un secreto. ¡No puedo contárselo ni a usted, joven amo!"}
+{"key": "0/cf/en/sc4060.sbl#0074", "es": "¡Vaya, qué linda eres, niña! ¡Pero no le ganas a mi Mina!"}
+{"key": "0/cf/en/sc4060.sbl#0075", "es": "¡Dentro de poco voy a hacer un gran evento para promocionar la Panadería Smile! Quizá tenga algo especial para una niña tan linda como tú, ¡así que vuelve a verme!"}
+{"key": "0/cf/en/sc4060.sbl#0076", "es": "¡Qué día tan agradable! ¡Seguro que hoy Mina está de buen humor!"}
+{"key": "0/cf/en/sc4060.sbl#0077", "es": "¡Ey! ¡Bienvenidos! Pronto voy a organizar un evento especial, así que, por favor, vengan a ayudar... Eh, digo, ¡vengan a comprar pan cuando empiece!"}
+{"key": "0/cf/en/sc4060.sbl#0078", "es": "Mmm. ¡Parece que la promoción va bien! Quizá sea hora de empezar el festival del pan."}
+{"key": "0/cf/en/sc4060.sbl#0079", "es": " Faltan 12 personas."}
+{"key": "0/cf/en/sc4060.sbl#0080", "es": " Faltan 11 personas."}
+{"key": "0/cf/en/sc4060.sbl#0081", "es": " Faltan 10 personas."}
+{"key": "0/cf/en/sc4060.sbl#0082", "es": " Faltan 9 personas."}
+{"key": "0/cf/en/sc4060.sbl#0083", "es": " Faltan 8 personas."}
+{"key": "0/cf/en/sc4060.sbl#0084", "es": " Faltan 7 personas."}
+{"key": "0/cf/en/sc4060.sbl#0085", "es": " Faltan 6 personas."}
+{"key": "0/cf/en/sc4060.sbl#0086", "es": " Faltan 5 personas."}
+{"key": "0/cf/en/sc4060.sbl#0087", "es": " Faltan 4 personas."}
+{"key": "0/cf/en/sc4060.sbl#0088", "es": " Faltan 3 personas."}
+{"key": "0/cf/en/sc4060.sbl#0089", "es": " Faltan 2 personas."}
+{"key": "0/cf/en/sc4060.sbl#0090", "es": " Falta 1 persona."}
+{"key": "0/cf/en/sc4060.sbl#0091", "es": "Mmm. ¿Cuál es el mejor momento para proponer matrimonio?"}
+{"key": "0/cf/en/sc4060.sbl#0092", "es": "Pero, vaya, me cuesta imaginarme llamando «papá» a Farouk."}
+{"key": "0/cf/en/sc4060.sbl#0093", "es": "Bueno, puede que este evento haya terminado en fracaso, ¡pero no me voy a rendir tan fácilmente!"}
+{"key": "0/cf/en/sc4060.sbl#0094", "es": "¡Mi próximo evento se llama «Cita de espías y pan»! ¡Estén atentos! ¿De qué trata? ¡Jejeje, eso no se lo puedo decir!"}
+{"key": "0/cf/en/sc4060.sbl#0095", "es": "¿Qué? ¿Piedra, papel o tijera? ¿Si pierdo, me sale más barato el pan? ¡Qué raro! Bueno, está bien, ¡juguemos!"}
+{"key": "0/cf/en/sc4060.sbl#0096", "es": "Uno, dos, tres, ya. ♪"}
+{"key": "0/cf/en/sc4060.sbl#0097", "es": "Elegí piedra. Mmm, ¡empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0098", "es": "Elegí tijera. ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0099", "es": "Elegí papel. ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0100", "es": "Elegí piedra. ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0101", "es": "Elegí tijera. Mmm, ¡empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0102", "es": "Elegí papel. ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0103", "es": "Elegí piedra. ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0104", "es": "Elegí tijera. ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0105", "es": "Elegí papel. Mmm, ¡empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0106", "es": "¡Ay, no! ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0107", "es": "¡Muy bien, perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0108", "es": "Empatamos. ♪"}
+{"key": "0/cf/en/sc4060.sbl#0109", "es": "¡Qué divertido fue jugar a piedra, papel o tijera! ¡Salúdame a Johnny! ♪"}
+{"key": "0/cf/en/sc4060.sbl#0110", "es": "¡Yo sé el secreto de esta estatua! ¡De noche se le iluminan los ojos! ¡El alcalde era genial!"}
+{"key": "0/cf/en/sc4060.sbl#0111", "es": "Esta es una estatua del alcalde, ¿no? ¡Él me daba dulces!"}
+{"key": "0/cf/en/sc4060.sbl#0112", "es": "Quiero volver a ver al alcalde."}
+{"key": "0/cf/en/sc4060.sbl#0113", "es": "¡Janet volvió a la Fundación el otro día! ¡Miró la estatua del alcalde y lloró! ¿Por qué será?"}
+{"key": "0/cf/en/sc4060.sbl#0114", "es": "Si Janet vuelve, el alcalde también va a volver, ¿no? ¡Y así podré comer dulces otra vez!"}
+{"key": "0/cf/en/sc4060.sbl#0115", "es": "¡El alcalde y Janet en realidad se querían! ¡Pregúntale a Vimala! ¡Sabe todo sobre eso!"}
+{"key": "0/cf/en/sc4060.sbl#0116", "es": "¡Vimala está en el Ironman!"}
+{"key": "0/cf/en/sc4060.sbl#0117", "es": "¿Eh? ¿Johnny otra vez haciendo locuras? ¿Qué? ¿Pan con descuento especial? ¡Yo ayudo con eso! Mmm, así que jugamos a piedra, papel o tijera, ¿no?"}
+{"key": "0/cf/en/sc4060.sbl#0118", "es": "¡Uno, dos, tres, ya!"}
+{"key": "0/cf/en/sc4060.sbl#0119", "es": "¡Elegí piedra! ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0120", "es": "¡Elegí tijera! ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0121", "es": "¡Elegí papel! ¡Uy, gané!"}
+{"key": "0/cf/en/sc4060.sbl#0122", "es": "¡Elegí piedra! ¡Uy, gané!"}
+{"key": "0/cf/en/sc4060.sbl#0123", "es": "¡Elegí tijera! ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0124", "es": "¡Elegí papel! ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0125", "es": "¡Elegí piedra! ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0126", "es": "¡Elegí tijera! ¡Uy, gané!"}
+{"key": "0/cf/en/sc4060.sbl#0127", "es": "¡Elegí papel! ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0128", "es": "¡Parece que gané! Pero si gano, ¿no hay pan barato? ¡¿Qué rayos?!"}
+{"key": "0/cf/en/sc4060.sbl#0129", "es": "¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0130", "es": "¿Empatamos? Mmm."}
+{"key": "0/cf/en/sc4060.sbl#0131", "es": "¡Dile a Johnny que se tome más en serio su trabajo!"}
+{"key": "0/cf/en/sc4060.sbl#0132", "es": "*Suspiro* Qué tranquilidad."}
+{"key": "0/cf/en/sc4060.sbl#0133", "es": "¿Sabes que esos monstruos atacaron el otro día? Después de ese incidente, ¡mis nietos le agregaron un complemento vaporizador a mi Connection Gear! Ahora tengo esta función nuevecita, pero no hay con qué probarla, ¡así que me aburro un poco!"}
+{"key": "0/cf/en/sc4060.sbl#0134", "es": "¡Vaya que apareció! ¡Un droide raro vino aquí a molestarme! ¡Lo amenacé con mi complemento vaporizador y salió corriendo a toda velocidad! ¡Creo que logré herirlo! ¡Se le cayó esto! ¡A mí no me sirve para nada, así que quédatelo!"}
+{"key": "0/cf/en/sc4060.sbl#0135", "es": "¡Obtuviste la Pista de ZAZA 6!"}
+{"key": "0/cf/en/sc4060.sbl#0136", "es": "¿Quieres saber adónde escapó? No hay muchos lugares donde puedan reparar droides, así que apuesto a que es la Segunda División de Vector o el Centro de Control de la U.M.N."}
+{"key": "0/cf/en/sc4060.sbl#0137", "es": "¡No puedo creer que un droide se atreva a molestarme! ¡Bah!"}
+{"key": "0/cf/en/sc4060.sbl#0138", "es": "¿Un droide raro? ¡No vi ninguno! ¿Cómo dices? ¿Que podría ser peligroso? ¡Que intente amenazarme! ¡Lo haré polvo con el complemento vaporizador de mi Connection Gear!"}
+{"key": "0/cf/en/sc4060.sbl#0139", "es": "Ya veo, ya veo. Así que ese droide era de ustedes. Bueno, lamento haberlo roto, ¡pero no pueden culparme por defenderme cuando una cosa así ataca de repente!"}
+{"key": "0/cf/en/sc4060.sbl#0140", "es": "¿Quiere jugar a piedra, papel o tijera conmigo? Ah, ¿es algo que se le ocurrió a Johnny? Muy bien. Juguemos."}
+{"key": "0/cf/en/sc4060.sbl#0141", "es": "¡Muy bien! ¡Uno, dos, tres, ya!"}
+{"key": "0/cf/en/sc4060.sbl#0142", "es": "Elegí piedra. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0143", "es": "Elegí tijera. Jaja, parece que perdí."}
+{"key": "0/cf/en/sc4060.sbl#0144", "es": "Elegí papel. Parece que gané."}
+{"key": "0/cf/en/sc4060.sbl#0145", "es": "Elegí piedra. Parece que gané."}
+{"key": "0/cf/en/sc4060.sbl#0146", "es": "Elegí tijera. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0147", "es": "Elegí papel. Jaja, parece que perdí."}
+{"key": "0/cf/en/sc4060.sbl#0148", "es": "Elegí piedra. Jaja, parece que perdí."}
+{"key": "0/cf/en/sc4060.sbl#0149", "es": "Elegí tijera. Parece que gané."}
+{"key": "0/cf/en/sc4060.sbl#0150", "es": "Elegí papel. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0151", "es": "Jaja. Parece que gané."}
+{"key": "0/cf/en/sc4060.sbl#0152", "es": "¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0153", "es": "Empatamos."}
+{"key": "0/cf/en/sc4060.sbl#0154", "es": "Aunque no lo parezca, Johnny trabaja muy duro."}
+{"key": "0/cf/en/sc4060.sbl#0155", "es": "¿Conoce a Kate Blondel, la cantante que hace mucho tiempo cautivó el corazón de toda la juventud del sistema de Miltia? ¿Sabe qué está haciendo ahora?"}
+{"key": "0/cf/en/sc4060.sbl#0156", "es": "Leí en una revista de la red que perdió a su hermano menor en el conflicto de hace catorce años y no ha vuelto a cantar desde entonces. Qué pena."}
+{"key": "0/cf/en/sc4060.sbl#0157", "es": "Me encantaría tener la oportunidad de dejar que mi corazón baile otra vez al son de su voz."}
+{"key": "0/cf/en/sc4060.sbl#0158", "es": "¿Mmm? ¿Alguien que coleccione libros antiguos? Ahora que lo menciona, he oído que en Segunda Miltia hay un hombre raro que tiene una tienda de libros antiguos."}
+{"key": "0/cf/en/sc4060.sbl#0159", "es": "¿Cómo dice? ¿Que cómo es? Es alto, de pelo largo y, al parecer, bastante apuesto. Pero he oído que es un poco excéntrico, que pasa de los treinta y sigue soltero."}
+{"key": "0/cf/en/sc4060.sbl#0160", "es": "¿Aparte de él? Mmm. Se dice que Kiku, que también está en Segunda Miltia, colecciona libros antiguos con pasión, pero es muy cerrada. ¡Puede que ni siquiera le dirija la palabra!"}
+{"key": "0/cf/en/sc4060.sbl#0161", "es": "Hay otro libro, además de «Reglas de la alta sociedad», que está llamando mucho la atención últimamente. Se llama «Guía de entretenimiento». Es perfecto para todos los que vivimos en la Fundación."}
+{"key": "0/cf/en/sc4060.sbl#0162", "es": "¡Pero es difícil encontrar a alguien que de verdad lo tenga!"}
+{"key": "0/cf/en/sc4060.sbl#0163", "es": "¿Qué? ¿Una campaña especial para conseguir pan barato en la Panadería Smile? ¡Me encantaría participar!"}
+{"key": "0/cf/en/sc4060.sbl#0164", "es": "¡Uno, dos, tres, ya!"}
+{"key": "0/cf/en/sc4060.sbl#0165", "es": "Elegí piedra. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0166", "es": "Elegí tijera. Perdí. ♪"}
+{"key": "0/cf/en/sc4060.sbl#0167", "es": "Elegí papel. ¡Ay, no! ¡¿Gané?!"}
+{"key": "0/cf/en/sc4060.sbl#0168", "es": "Elegí piedra. ¡Ay, no! ¡¿Gané?!"}
+{"key": "0/cf/en/sc4060.sbl#0169", "es": "Elegí tijera. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0170", "es": "Elegí papel. Perdí. ♪"}
+{"key": "0/cf/en/sc4060.sbl#0171", "es": "Elegí piedra. Perdí. ♪"}
+{"key": "0/cf/en/sc4060.sbl#0172", "es": "Elegí tijera. ¡Ay, no! ¡¿Gané?!"}
+{"key": "0/cf/en/sc4060.sbl#0173", "es": "Elegí papel. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0174", "es": "¡¿Qué?! ¡¿Gané?!"}
+{"key": "0/cf/en/sc4060.sbl#0175", "es": "¡Parece que perdí! ♪"}
+{"key": "0/cf/en/sc4060.sbl#0176", "es": "Empatamos."}
+{"key": "0/cf/en/sc4060.sbl#0177", "es": "Incluso sin un festival especial, ¡a mí me sigue encantando el pan de allí! ¡Dígale a Johnny que no tiene que preocuparse tanto!"}
+{"key": "0/cf/en/sc4060.sbl#0178", "es": "Joven amo, ¿podría no contarle al director Gaignun lo que le voy a decir?"}
+{"key": "0/cf/en/sc4060.sbl#0179", "es": "Bueno, está bien...\n¡¿Qué?! ¡No puedo hacer eso!"}
+{"key": "0/cf/en/sc4060.sbl#0180", "es": "Oí hablar al escultor y, al parecer, ¡usaron nanomáquinas de construcción para hacer esa estatua del alcalde! Es algo poco común en este distrito, pero, bueno, eso en sí no era gran cosa. El caso es que hubo un problema con esas nanomáquinas. Por lo visto, le hicieron a la estatua una especie de añadido por su cuenta. El escultor debió habérselo dicho al director Gaignun, pero no lo hizo. Cuando la hija del alcalde volvió a la Fundación, el escultor le confesó en secreto lo que pasó. Me pregunto qué clase de truco habrán metido en esa estatua. Supongo que podría preguntarle a Janet."}
+{"key": "0/cf/en/sc4060.sbl#0181", "es": "Sí, claro. Supongo que no puedo pedirle que le mienta al director Gaignun."}
+{"key": "0/cf/en/sc4060.sbl#0182", "es": "¿Qué? ¿Janet estuvo aquí? Entonces me pregunto si fue a ver a Vimala."}
+{"key": "0/cf/en/sc4060.sbl#0183", "es": "El alcalde anterior perdió a su esposa cuando Janet era muy pequeña, así que Vimala se encargó de cuidarla."}
+{"key": "0/cf/en/sc4060.sbl#0184", "es": "¡Ah, ya entiendo! Johnny empezó algo para tratar de impresionar a Mina, ¿eh? Bueno, supongo que le daré una mano. Solo tengo que jugar a piedra, papel o tijera, ¿no? ¡Vamos!"}
+{"key": "0/cf/en/sc4060.sbl#0185", "es": "¡Uno, dos, tres, ya!"}
+{"key": "0/cf/en/sc4060.sbl#0186", "es": "Elegí piedra. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0187", "es": "Elegí tijera. ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0188", "es": "Elegí papel. ¡Parece que gané!"}
+{"key": "0/cf/en/sc4060.sbl#0189", "es": "Elegí piedra. ¡Parece que gané!"}
+{"key": "0/cf/en/sc4060.sbl#0190", "es": "Elegí tijera. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0191", "es": "Elegí papel. ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0192", "es": "Elegí piedra. ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0193", "es": "Elegí tijera. ¡Parece que gané!"}
+{"key": "0/cf/en/sc4060.sbl#0194", "es": "Elegí papel. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0195", "es": "Mmm, ¡parece que gané!"}
+{"key": "0/cf/en/sc4060.sbl#0196", "es": "¡Maldición, perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0197", "es": "¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0198", "es": "¡Dile a ese bobo de Johnny que no se rinda!"}
+{"key": "0/cf/en/sc4060.sbl#0199", "es": "¡Oh, joven amo! ¿Cómo dice? ¿Que si conozco a Bonny la Soñadora? Claro, he oído hablar de ella. Es esa maestra del robo que anda causando problemas en el espacio de Miltia últimamente."}
+{"key": "0/cf/en/sc4060.sbl#0200", "es": "No es que la haya visto con mis propios ojos ni nada parecido. Parece que en realidad nadie la ha visto, aunque sin duda hay muchísima gente que habla de ella."}
+{"key": "0/cf/en/sc4060.sbl#0201", "es": "¿Qué? ¿Que cómo creo que es Bonny? Es difícil de decir. Todas las descripciones son distintas. Unos dicen que es una mujer enorme de tres metros de alto. Otros, que es una anciana de noventa años. Hasta he oído decir que en realidad es un hombre vestido de mujer. ¡No me imagino cómo es en verdad!"}
+{"key": "0/cf/en/sc4060.sbl#0202", "es": "Jejeje, apuesto a que vienes a preguntar por Margoyles, ¿verdad?"}
+{"key": "0/cf/en/sc4060.sbl#0203", "es": "¡No pasa nada! ¡A todo el mundo le encantan los chismes! Según he oído, Margoyles está en plena mala racha. ¿Cómo dices? ¿Que cómo puedes animarlo? Mmm, bueno, es músico, así que supongo que podrías animarlo con algo musical."}
+{"key": "0/cf/en/sc4060.sbl#0204", "es": "¡He oído que Lavare empezó un servicio de alquiler de ropa!"}
+{"key": "0/cf/en/sc4060.sbl#0205", "es": "Pero ¡lo único que tienen es ropa para mujeres de más de 170 cm de estatura! Nunca he visto a una mujer tan alta. Bueno, al menos no en la Fundación."}
+{"key": "0/cf/en/sc4060.sbl#0206", "es": "¿Un torneo de piedra, papel o tijera? ¡Claro, vamos! ♪"}
+{"key": "0/cf/en/sc4060.sbl#0207", "es": "¡Uno, dos, tres, ya!"}
+{"key": "0/cf/en/sc4060.sbl#0208", "es": "Elegí piedra. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0209", "es": "Elegí tijera. ¡Oh, perdí! ♪"}
+{"key": "0/cf/en/sc4060.sbl#0210", "es": "Elegí papel. ¡¿Qué?! ¡¿Gané?!"}
+{"key": "0/cf/en/sc4060.sbl#0211", "es": "Elegí piedra. ¡¿Qué?! ¡¿Gané?!"}
+{"key": "0/cf/en/sc4060.sbl#0212", "es": "Elegí tijera. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0213", "es": "Elegí papel. ¡Oh, perdí! ♪"}
+{"key": "0/cf/en/sc4060.sbl#0214", "es": "Elegí piedra. ¡Oh, perdí! ♪"}
+{"key": "0/cf/en/sc4060.sbl#0215", "es": "Elegí tijera. ¡¿Qué?! ¡¿Gané?!"}
+{"key": "0/cf/en/sc4060.sbl#0216", "es": "Elegí papel. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0217", "es": "¡Gané! Espera, ¿tengo que perder? ¡¿Qué?!"}
+{"key": "0/cf/en/sc4060.sbl#0218", "es": "¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0219", "es": "¡Empatamos! ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0220", "es": "¿Era para un evento especial de la panadería? ¡Si lo hubiera sabido, me habría esforzado más!"}
+{"key": "0/cf/en/sc4060.sbl#0221", "es": "¡Hola, Jr.! ♪ ¡Escucha lo que dijo Dominic, el de la tintorería!"}
+{"key": "0/cf/en/sc4060.sbl#0222", "es": "¡Dijo que su mami no le hace nada de caso! Por eso los adultos son tan fastidiosos."}
+{"key": "0/cf/en/sc4060.sbl#0223", "es": "¡Dominic dijo que está planeando una broma buenísima!"}
+{"key": "0/cf/en/sc4060.sbl#0224", "es": "El otro día vi a Caito leyendo un libro. ¿Quieres saber cómo se llamaba?"}
+{"key": "0/cf/en/sc4060.sbl#0225", "es": "Dímelo, por favor.\nMmm, no me hace falta saberlo."}
+{"key": "0/cf/en/sc4060.sbl#0226", "es": "Eh, bueno, yo no puedo leer palabras difíciles, así que le pregunté a mami. Mami me dijo que se llama «Reglas de la alta sociedad»."}
+{"key": "0/cf/en/sc4060.sbl#0227", "es": "Ah. ¡Entonces no te lo digo!"}
+{"key": "0/cf/en/sc4060.sbl#0228", "es": "¿Sabes qué? ¡Ahora en la tienda de Sheila alquilan ropa!"}
+{"key": "0/cf/en/sc4060.sbl#0229", "es": "Yo quiero que me presten esa ropa que usan las novias."}
+{"key": "0/cf/en/sc4060.sbl#0230", "es": "¿Un festival de la Panadería Smile? Solo tengo que jugar a piedra, papel o tijera, ¿no?"}
+{"key": "0/cf/en/sc4060.sbl#0231", "es": "Muy bien, ¡uno, dos, tres, ya!"}
+{"key": "0/cf/en/sc4060.sbl#0232", "es": "¡Elegí piedra! ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0233", "es": "¡Elegí tijera! Supongo que perdí."}
+{"key": "0/cf/en/sc4060.sbl#0234", "es": "¡Elegí papel! ¡Maldición! ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0235", "es": "¡Elegí piedra! ¡Maldición! ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0236", "es": "¡Elegí tijera! ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0237", "es": "¡Elegí papel! Supongo que perdí."}
+{"key": "0/cf/en/sc4060.sbl#0238", "es": "¡Elegí piedra! Supongo que perdí."}
+{"key": "0/cf/en/sc4060.sbl#0239", "es": "¡Elegí tijera! ¡Maldición! ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0240", "es": "¡Elegí papel! ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0241", "es": "¡Maldición, gané!"}
+{"key": "0/cf/en/sc4060.sbl#0242", "es": "Jeje, ¡lo siento! ¡Parece que perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0243", "es": "Mmm, empatamos."}
+{"key": "0/cf/en/sc4060.sbl#0244", "es": "A veces Johnny tiene ideas interesantes."}
+{"key": "0/cf/en/sc4060.sbl#0245", "es": "¡Joven amo, ayúdame, por favor! ¿Conoces a ese gato, Josephine, el que tiene King? ¡Se porta raro últimamente!"}
+{"key": "0/cf/en/sc4060.sbl#0246", "es": "¡Eso es un problema, porque ahora King está de mal humor y molesta a todo el mundo! Lo conozco desde hace mucho, ¡y cada vez que nos cruzamos no me deja en paz!"}
+{"key": "0/cf/en/sc4060.sbl#0247", "es": "Por desgracia, ¡en la Fundación no hay ningún veterinario de nanotratamiento! ¿Conoces a alguien, joven amo?"}
+{"key": "0/cf/en/sc4060.sbl#0248", "es": "¿Conoces el trabajo de repartir cartas?"}
+{"key": "0/cf/en/sc4060.sbl#0249", "es": "¡No, no lo conozco!\n¡Claro que sí!"}
+{"key": "0/cf/en/sc4060.sbl#0250", "es": "Parece que en la época en que no existía la tecnología de transferencia de la U.M.N., ¡había gente que trabajaba entregando paquetes y cartas en mano! A esos repartidores les gustaba usar el lema «Entregamos sinceridad». ¡Parece que todavía queda una agencia de reparto que imita ese estilo y entrega los paquetes uno por uno en mano! La verdad, no veo qué diferencia hay entre usar eso y la U.M.N. De cualquier modo, es otra persona quien lo hace por ti."}
+{"key": "0/cf/en/sc4060.sbl#0251", "es": "Qué raro que alguien de tu edad sepa eso."}
+{"key": "0/cf/en/sc4060.sbl#0252", "es": "¿La Flor de Ariadne? ¡Claro que la conozco! Aunque, después de lo que le pasó a Ariadne, ya no se consiguen naturales."}
+{"key": "0/cf/en/sc4060.sbl#0253", "es": "La Flor de Ariadne florece en primavera. Desde aquello, ¡unas semillas llamadas Semillas de primavera se venden a un precio altísimo!"}
+{"key": "0/cf/en/sc4060.sbl#0254", "es": "¡Ah, ya me enteré! El festival del pan de la Panadería Smile, ¿verdad? ¿Hay que jugar a piedra, papel o tijera?"}
+{"key": "0/cf/en/sc4060.sbl#0255", "es": "¿Empezamos? ¡Uno, dos, tres, ya!"}
+{"key": "0/cf/en/sc4060.sbl#0256", "es": "Elegí piedra. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0257", "es": "Elegí tijera. ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0258", "es": "Elegí papel. ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0259", "es": "Elegí piedra. ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0260", "es": "Elegí tijera. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0261", "es": "Elegí papel. ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0262", "es": "Elegí piedra. ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0263", "es": "Elegí tijera. ¡Gané!"}
+{"key": "0/cf/en/sc4060.sbl#0264", "es": "Elegí papel. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0265", "es": "Mmm, ¡gané!"}
+{"key": "0/cf/en/sc4060.sbl#0266", "es": "¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0267", "es": "Parece que empatamos."}
+{"key": "0/cf/en/sc4060.sbl#0268", "es": "¡Me encantan las promociones especiales de esa panadería!"}
+{"key": "0/cf/en/sc4060.sbl#0269", "es": "Puede que ya lo sepa, pero en la Fundación los ciclos de día y noche se establecen ajustando el ángulo de unos espejos."}
+{"key": "0/cf/en/sc4060.sbl#0270", "es": "Se lo comento porque una amiga mía de Segunda Miltia me dijo que me había enviado una carta sobre el día y la noche allá, pero todavía no llega."}
+{"key": "0/cf/en/sc4060.sbl#0271", "es": "Seguro que está pensando que hoy en día basta con usar la transferencia de la U.M.N. en vez de escribir una carta, ¿verdad? ¡Pues se equivoca! ¡Esas cartas en forma de diamante son la prueba de nuestra amistad!"}
+{"key": "0/cf/en/sc4060.sbl#0272", "es": "Usted debe de ser quien viene de Envíos Sinceros a traer la carta de diamantes de mi amiga. ♪ ¡Entréguemela, por favor!"}
+{"key": "0/cf/en/sc4060.sbl#0273", "es": "Entregar.\nNo entregar."}
+{"key": "0/cf/en/sc4060.sbl#0274", "es": "Sabía que usted todavía tenía respeto por los demás. Muchísimas gracias. Que encuentre la felicidad."}
+{"key": "0/cf/en/sc4060.sbl#0275", "es": "Ay, qué cruel es el destino."}
+{"key": "0/cf/en/sc4060.sbl#0276", "es": "Miltia tiene un ciclo natural de día y noche, a diferencia de la Fundación. Mi amiga siempre plasma sus impresiones en cartas muy poéticas. Las espero con mucha ilusión."}
+{"key": "0/cf/en/sc4060.sbl#0277", "es": "La carta nunca llegó. ¿Se habrá olvidado de mí mi amiga?"}
+{"key": "0/cf/en/sc4060.sbl#0278", "es": "Ah, este debe de ser el festival que planeó Johnny, ¿no? ¡Yo nunca pierdo a piedra, papel o tijera!"}
+{"key": "0/cf/en/sc4060.sbl#0279", "es": "¿Empezamos? ¡Uno, dos, tres, ya!"}
+{"key": "0/cf/en/sc4060.sbl#0280", "es": "Elegí piedra. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0281", "es": "Elegí tijera. ¡Uy! ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0282", "es": "Elegí papel. ¡¿Gané?!"}
+{"key": "0/cf/en/sc4060.sbl#0283", "es": "Elegí piedra. ¡¿Gané?!"}
+{"key": "0/cf/en/sc4060.sbl#0284", "es": "Elegí tijera. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0285", "es": "Elegí papel. ¡Uy! ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0286", "es": "Elegí piedra. ¡Uy! ¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0287", "es": "Elegí tijera. ¡¿Gané?!"}
+{"key": "0/cf/en/sc4060.sbl#0288", "es": "Elegí papel. ¡Empatamos!"}
+{"key": "0/cf/en/sc4060.sbl#0289", "es": "Rayos, gané..."}
+{"key": "0/cf/en/sc4060.sbl#0290", "es": "¡Perdí!"}
+{"key": "0/cf/en/sc4060.sbl#0291", "es": "¿Empatamos?"}
+{"key": "0/cf/en/sc4060.sbl#0292", "es": "¡Eso fue divertido!"}
+{"key": "0/cf/en/sc4060.sbl#0293", "es": "¡Ey, joven amo! Oí un rumor sobre ese tal Caito, el que lleva el Ironman. ¿Sabes cuál es?"}
+{"key": "0/cf/en/sc4060.sbl#0294", "es": "¿Qué rumor?\nNo me interesa mucho."}
+{"key": "0/cf/en/sc4060.sbl#0295", "es": "¡He oído que le encantan las sirvientas, sobre todo las que van de rosa! ¡Qué gracioso imaginar así a un grandulón como él! ¡Dicen que quiere que todas sus meseras usen uniforme de sirvienta!"}
+{"key": "0/cf/en/sc4060.sbl#0296", "es": "¿En serio? A mí me parece muy gracioso."}
+{"key": "0/cf/en/sc4060.sbl#0297", "es": "Conoces ese libro antiguo, «Reglas de la alta sociedad», del que todo el mundo habla, ¿no? Bueno, ¿adivina qué? ¡Encontré otro libro de papel muy parecido! ¿Quieres saber de él?"}
+{"key": "0/cf/en/sc4060.sbl#0298", "es": "Sí, ¡a mí también me interesan los libros antiguos!\nMmm, no mucho."}
+{"key": "0/cf/en/sc4060.sbl#0299", "es": "¡Ya veo! Bueno, ¡el libro se titula «Guía de entretenimiento»! Los dos libros retratan fielmente la vida cotidiana de la gente de hace mucho. ¡Y lo genial de este libro es lo fácil que se entiende su contenido!"}
+{"key": "0/cf/en/sc4060.sbl#0300", "es": "Ah, bueno, desde luego no se lo voy a contar a quien no tiene interés en escuchar."}
+{"key": "0/cf/en/sc4060.sbl#0301", "es": "¿Conoces la Batería potente que vende Vector?"}
+{"key": "0/cf/en/sc4060.sbl#0303", "es": "Es una batería recargable de primera y de larga duración. Pero es tan cara y tiene un uso tan limitado ¡que no la venden en cualquier parte!"}
+{"key": "0/cf/en/sc4060.sbl#0304", "es": "Ah. Si conoces esa batería, ¡te deben de apasionar muchísimo los robots!"}
+{"key": "0/cf/en/sc4060.sbl#0305", "es": "Soy el escultor que hizo la estatua de este distrito. ¿Qué? ¡¿Estás investigando el problema de esa estatua?! ¡L-Lo siento! ¡No era mi intención ocultarlo! ¡Aquí tienes el plano! Si lo llevas a cualquier centro de investigación, ¡deberían poder descifrar el truco! ¡Perdóname, por favor!"}
+{"key": "0/cf/en/sc4060.sbl#0306", "es": "¡Obtuviste el Plano de la estatua!"}
+{"key": "0/cf/en/sc4060.sbl#0307", "es": "¡Te di el plano de la estatua! Si lo revisas, ¡podrás descifrar el truco de esa estatua!"}
+{"key": "0/cf/en/sc4060.sbl#0308", "es": "¿Qué? ¿Necesitas algo de mí?"}
+{"key": "0/cf/en/sc4060.sbl#0309", "es": "¡Devuelve la bitácora del capitán!\nNo, la verdad."}
+{"key": "0/cf/en/sc4060.sbl#0310", "es": "Ah, ¿la bitácora del capitán del carguero? ¡Ya la puse a escondidas donde la tomé! Vaya, la seguridad tampoco estaba mejor la segunda vez. ¿Mmm? Parece que todavía tienes algo que decir."}
+{"key": "0/cf/en/sc4060.sbl#0311", "es": "¿No eres tú quien tiene algo que decir?\nNo, ya terminé."}
+{"key": "0/cf/en/sc4060.sbl#0312", "es": "¿Q-Qué? Si, y digo «si», yo tuviera algún problema, ¿estás diciendo que me escucharías y me ayudarías?"}
+{"key": "0/cf/en/sc4060.sbl#0313", "es": "¡Claro que sí!\nLa vida no es tan fácil."}
 {"key": "0/cf/en/sc4060.sbl#0314", "es": "¿En serio?"}
+{"key": "0/cf/en/sc4060.sbl#0315", "es": "¡Vaya! ¡Qué fría es la gente hoy en día!"}
+{"key": "0/cf/en/sc4060.sbl#0316", "es": "Si no tienes nada que tratar conmigo, ¡entonces deja de mirarme! ¡Me tiene harta que la gente me mire como si fuera basura!"}
+{"key": "0/cf/en/sc4060.sbl#0317", "es": "¡Bah! Ahora mismo estoy de mal humor, ¡así que déjame en paz!"}
+{"key": "0/cf/en/sc4060.sbl#0318", "es": "Bueno, puede que ya lo sepas, ¡pero tengo cierta fama de ladrona! ¿Te acuerdas de la primera vez que nos cruzamos? ¿Cuando le robé el osito de peluche a esa niña? Antes ni se me había pasado por la cabeza robarle a alguien indefenso, ¡y mucho menos un osito a una niñita! ¡Pero tenía un motivo para robarlo! ¡Ese osito es igual al que me regaló mi papá! Murió cuando yo era pequeña, y fue lo último que me compró. Cuando lo vi, ¡me lo llevé sin siquiera pensarlo! Después me quedé pensando en muchas cosas, como que, si mi papá supiera que ando haciendo cosas así, seguro que se pondría triste. Por eso, ¡decidí que iba a llevar una vida honrada! Así que ahora estoy buscando trabajo. Pero me está costando encontrar uno, ¡y me estoy poniendo de mal humor! Bueno, ahora que te conté esta historia tan vergonzosa, ¿crees que podrías ayudarme a encontrar trabajo?"}
+{"key": "0/cf/en/sc4060.sbl#0320", "es": "¡¿En serio?! ¡Gracias!"}
+{"key": "0/cf/en/sc4060.sbl#0322", "es": "La verdad, ¡ya tengo un lugar en mente! Conoces ese bar, el Ironman, en el distrito de al lado, ¿no? ¡Ahora mismo buscan meseras! Apuesto a que puedo hacerlo. Quiero ese trabajo de verdad. Pero para conseguirlo, ¡voy a necesitar un vestido bonito y un libro de modales! Muy bien, entonces, ¡yo me adelanto al Ironman! Cuando tengas todo listo, ¡ven a hablar conmigo!"}
+{"key": "0/cf/en/sc4060.sbl#0323", "es": "¡Bah! ¡Eres igual que todos los demás! Para ti no soy más que una ladrona de poca monta, ¿verdad?"}
+{"key": "0/cf/en/sc4060.sbl#0324", "es": "¡Ay, ay! ¡Ay, ay! ¿Que cuál es el problema, preguntas? Bueno, hace mucho tiempo, ¡metí una cápsula del tiempo en el lugar donde trabajaba! Tenía muchas ganas de abrirla décadas después, ¡pero las circunstancias hacen que me sea imposible volver a donde la escondí! En pocas palabras, ¡olvidé dónde la escondí! ¿Dónde diablos la habré metido? ¡Ah, ya sé! ¡Llegas en el momento perfecto! ¿Qué tal si buscas la cápsula del tiempo por mí?"}
+{"key": "0/cf/en/sc4060.sbl#0325", "es": "¡Muchísimas gracias! Mi memoria ya no es lo que era."}
+{"key": "0/cf/en/sc4060.sbl#0327", "es": "Fue en una fábrica. Es todo lo que recuerdo. En fin, si encuentras esa cápsula del tiempo y me traes lo que tiene dentro, ¡te daré una recompensa increíble!"}
+{"key": "0/cf/en/sc4060.sbl#0328", "es": "¡¿Qué?! ¡¿Cómo puedes tener el corazón tan frío?!"}
+{"key": "0/cf/en/sc4060.sbl#0330", "es": "¡Oh! ¡Es esto! ¡Es esto! ¡Este es el objeto de mis recuerdos! ¿Mmm? ¿Quieres verlo? La verdad, preferiría no mostrártelo. Es que es... bueno... ¡es un librito picante! Toma, ¡llévate esto mejor!"}
+{"key": "0/cf/en/sc4060.sbl#0331", "es": "¡Obtuviste Mejora de Habilidad E x6!"}
+{"key": "0/cf/en/sc4060.sbl#0332", "es": "Si ya terminaste, ¿quieres irte de una vez? ¡Voy a ponerme un poco travieso por primera vez en cincuenta años! ¡Jejeje!"}
+{"key": "0/cf/en/sc4060.sbl#0333", "es": "¿Volver a la guarida de King?"}
+{"key": "0/cf/en/sc4060.sbl#0334", "es": "A ver, escuchen esto. Hice de la Panadería Smile lo que es hoy a base de un sinfín de promociones, y todo ha sido por mi amada Mina. En fin, esta vez estoy pensando en serio en proponerle matrimonio, pero para eso tengo que demostrarle a Farouk que soy alguien en quien se puede confiar. Así que lo que se me ocurrió es el «Festival del Pan de Piedra, Papel o Tijera». Genial, ¿eh? En este fabuloso festival, alguien de la Panadería Smile saldrá a jugar a piedra, papel o tijera con la gente y, si gana, ¡le haremos un descuento al cliente! ¿Qué? ¿Por qué al cliente le toca descuento cuando pierde? Oigan, no hagan preguntas tontas, ¿quieren? Solo escuchen. ¡La idea de esta promoción es ver hasta dónde podemos complacer al cliente! El problema es que la Panadería Smile solo tiene tres empleados: Mina, Farouk y yo. Bueno, está el idiota de Axel, pero él no cuenta porque no sabe hacer absolutamente nada. Ahora bien, Mina está ocupada en la caja, Farouk está ocupado horneando y yo estoy ocupado atrayendo clientes. Y justo cuando me preguntaba quién podría salir a jugar a piedra, papel o tijera, aparecieron ustedes. ¡Así que les encargo el trabajo! ¿Qué dicen? ¿Lo intentarán?"}
+{"key": "0/cf/en/sc4060.sbl#0335", "es": "¡Muy bien! ¡Gracias!"}
+{"key": "0/cf/en/sc4060.sbl#0336", "es": "Muy bien, les voy a explicar brevemente cómo funciona este evento. ¡Hablen con todos los que viven en este distrito! Al hacerlo, empezarán a jugar a piedra, papel o tijera. La partida es al mejor de tres. Si pierden, todo este proyecto podría terminar en fracaso, ¡así que tengan cuidado! Cuando terminen de jugar con todos, ¡vuelvan a hablar conmigo! ¡Suerte!"}
+{"key": "0/cf/en/sc4060.sbl#0337", "es": "Mmm. ¡Me impresiona que mi persuasivo discurso no los haya hipnotizado!"}
+{"key": "0/cf/en/sc4060.sbl#0338", "es": "¡Muy bien! ¡Parece que consiguieron una buena racha de victorias! ¡Gracias a ustedes, a la Panadería Smile le va de maravilla y Farouk ahora me ve como un hombre de verdad!"}
+{"key": "0/cf/en/sc4060.sbl#0339", "es": "No es mucho, ¡pero acepten esto, por favor!"}
+{"key": "0/cf/en/sc4060.sbl#0340", "es": "¡Ya puedes usar el Ataque doble «Puño en cruz»! Puño en cruz es un Ataque doble de Ziggy y KOS-MOS."}
+{"key": "0/cf/en/sc4060.sbl#0341", "es": "¡Ahora puedo ir a proponerle matrimonio a Mina! ¡Gracias a todos!"}
+{"key": "0/cf/en/sc4060.sbl#0342", "es": "¿Mmm? ¿Qué rayos? ¡Casi no han ganado! ¡Este proyecto es un fracaso!"}
+{"key": "0/cf/en/sc4060.sbl#0344", "es": "Bueno, en fin. Aquí tienen una recompensa por su esfuerzo."}
+{"key": "0/cf/en/sc4060.sbl#0345", "es": "Bueno, no tiene sentido echarles la culpa de esto. Si el proyecto terminó en fracaso, es solo porque mi idea no era interesante. Pero no se preocupen, ¡tengo muchísimas ideas más! ¡Gracias de todos modos!"}
+{"key": "0/cf/en/sc4060.sbl#0346", "es": "Es el mostrador de la panadería. (provisional)"}
+{"key": "0/cf/en/sc4060.sbl#0347", "es": "¡Se acerca el Festival del Pan de Piedra, Papel o Tijera!"}
+{"key": "0/cf/en/sc4060.sbl#0348", "es": "¡El Festival del Pan de Piedra, Papel o Tijera ya está en marcha!"}
+{"key": "0/cf/en/sc4060.sbl#0349", "es": "¡Gracias a todos por participar en el Festival del Pan de Piedra, Papel o Tijera!"}
+{"key": "0/cf/en/sc4060.sbl#0350", "es": "Es el mostrador de la tintorería. (provisional)"}
+{"key": "0/cf/en/sc4060.sbl#0351", "es": "¡Empezamos a alquilar trajes! ¡También tenemos uniformes de sirvienta! ♪"}
 {"key": "0/cf/en/sc4060.sbl#0352", "es": "El detector de vibraciones está reaccionando. ¿Qué quieres hacer?"}
 {"key": "0/cf/en/sc4060.sbl#0353", "es": "Volver a comprobar la reacción.\nDejarlo así.\nRegistrarlo como el anillo correcto y recogerlo."}
 {"key": "0/cf/en/sc4060.sbl#0354", "es": "Comprobación de la reacción completada."}
@@ -6,3 +349,7 @@
 {"key": "0/cf/en/sc4060.sbl#0356", "es": "Cuando recojas un anillo, el detector de vibraciones dejará de funcionar. Ya no podrás buscar anillos. ¿Quieres continuar?"}
 {"key": "0/cf/en/sc4060.sbl#0357", "es": "Sí.\nNo, no recogerlo."}
 {"key": "0/cf/en/sc4060.sbl#0358", "es": "¡Obtuviste un Anillo de compromiso!"}
+{"key": "0/cf/en/sc4060.sbl#0359", "es": "Aquí rendimos homenaje a un héroe que se mantuvo firme en defensa de la Fundación. ―Gaignun Kukai"}
+{"key": "0/cf/en/sc4060.sbl#0360", "es": "Introduzca el código de desbloqueo, por favor."}
+{"key": "0/cf/en/sc4060.sbl#0361", "es": "Corrigiendo la estatua."}
+{"key": "0/cf/en/sc4060.sbl#0363", "es": "Error al autorizar el código de desbloqueo."}

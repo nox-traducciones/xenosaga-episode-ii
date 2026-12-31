@@ -1,2 +1,4 @@
 {"key": "0/cf/en/sc4620.sbl#0003", "es": "¿Presionar el botón?"}
 {"key": "0/cf/en/sc4620.sbl#0005", "es": "Hay un botón con instrucciones."}
+{"key": "0/cf/en/sc4620.sbl#0006", "es": "Leer las instrucciones.\nRestablecer el nivel del agua.\nNo hacer nada."}
+{"key": "0/cf/en/sc4620.sbl#0007", "es": "Para pasar a la siguiente zona, ajusta el nivel del agua a 0.\nAdvertencia: Si el nivel del agua pasa de 4 (-4), volverá al valor inicial de 3 (-3)."}
