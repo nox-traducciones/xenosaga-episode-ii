@@ -130,6 +130,14 @@ ACCEPTED = [
     ("glosario", "img/rotulos-titulos#18"),  # lo mismo: «Hab.»
     ("glosario", "img/rotulos-combate#12"),  # lo mismo: «Bloq. de Ruptura»
     ("vosotros", "img/rotulos-titulos#28"),  # «UNID.», de UNIDAD
+    ("glosario", "0/cf/en/sc8068.sbl#0020"),  # lift, el verbo; no el ascensor
+    ("glosario", "0/cf/en/sc8075.sbl#0046"),  # chaos, el sustantivo; no el personaje
+    ("glosario", "2/movie/en/s080810.txt#0050"),  # lift, llevar a alguien
+    ("glosario", "img/sinopsis#14"),  # chaos, el sustantivo
+    ("vosotros", "0/cf/en/sc1550.sbl#0060"),  # «Hirad», un nombre
+    ("glosario", "0/cf/en/sc1560.sbl#0219"),  # Miss Miltia, el concurso; no el título
+    ("glosario", "0/cf/en/sc1560.sbl#0230"),  # lo mismo
+    ("glosario", "0/cf/en/sc1560.sbl#0245"),  # lo mismo
 ]
 
 
