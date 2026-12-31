@@ -13,7 +13,7 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 ## Fichas
 
 - [ ] `0/cf/en/sc8054.sbl`, `0/cf/en/sc8060.sbl`, `0/cf/en/sc8062.sbl`, `2/movie/en/s090410.txt` (perfilador, E-30): tratos que dependen de la historia. Ya tienen solución provisional, tomada de la escena y del japonés: tú en `sc8060` y `s090410`; en `sc8062`, tú, salvo `#0012`, `#0014` y `#0041`, de usted. Se confirman en el juego.
-- [ ] `0/cf/en/sc2560.sbl#0098` (perfilador, E-23): «It's tee time!» y su réplica (#0117): juego de palabras, se resuelven juntas.
+- [ ] `0/cf/en/sc2560.sbl#0098`, `#0117` (delicadas, E-23): «It's tee time!» y la réplica «...I'm pretty sure he means "showtime."» → «¡Llegó el hoyo de la verdad!» y «...quiere decir «la hora de la verdad»». Confunde «hora» con «hoyo»: suena a error creíble y conserva el golf, que vuelve en `#0192` a `#0194`. Se pierde el espectáculo de *showtime*. Alternativa que lo guarda, sin golf: «¡Que se abra el talón!» por «¡Que se abra el telón!».
 
 ## Para la prueba en el juego
 
@@ -69,3 +69,15 @@ Se deciden al ver la pantalla.
 - [ ] `0/cf/en/sc2540.sbl#0022`, `#0017`, `sc2550.sbl` (corrector, E-30): los droides del Elsa tratan de tú o de usted según la línea. En el juego, ver a quién le hablan.
 - [ ] `0/cf/en/sc2160.sbl#0012`, `#0013` (traductor, E-1): «face rock» → «la roca con cara»; se compara con el escenario.
 - [ ] `characters/secundarios.md`, Lilly (revisor, E-40): género «pendiente», pero el japonés de `sc1910.sbl#0057` la marca como mujer. Propuesta: femenino.
+- [ ] `0/cf/en/sc3810.sbl#0081`, `#0089`, `#0091`, `#0095`, `#0100` (delicadas, E-23): la unidad de habla juvenil. *Like* → «o sea» al empezar la frase y «como que» en medio, sin «tipo», que como muletilla suena a unos países más que a otros (la ficha lo incluye: habría que quitarlo). «sherlocked», «sherlock» → «sherlockeó», «sherlockeando»: verbo inventado, como en inglés. «marinate» → «póngase en modo relax». «Shut up!» → «¡No me diga!», de la ficha. Alternativas: «hice de Sherlock» y «quédese un rato de relax».
+- [ ] `0/cf/en/sc3810.sbl#0046` (delicadas, E-23): «I do believe I'm starting to talk like Mary.» → «Pa' mí que ya se me está pegando el modo de hablar de Mary.». La frase misma lleva la marca de Mary («pa'»), como *I do believe* en inglés. Alternativa: «Caray, creo que ya estoy empezando a hablar como Mary.».
+- [ ] `0/cf/en/sc4020.sbl#0117` (delicadas, E-23): «♪ Meat...muscle! And there're four of them! ♪» → «♪ ¡Carne... músculo! ¡Y son cuatro! ♪». Letra ridícula y corta, que se puede cantar, sin agregar nada. Alternativa: «♪ ¡Carne... y músculo! ¡Y hay cuatro de ellos! ♪».
+- [ ] `0/cf/en/sc2560.sbl#0132`, `#0134` (traductor, G-2): «Dragon Knight-ish bug» → «bicho con pinta de Caballero Dragón». No es un enemigo con ese nombre en el glosario, y *bug* podría ser también un error del simulador. Se ve en el juego.
+- [ ] `0/cf/en/sc2570.sbl#0065` (revisor, E-40): «baby» → «PRECIOSURA»; no se sabe a quién se lo dice, y con un hombre sonaría raro. Se ve en el juego.
+- [ ] `0/cf/en/sc3130.sbl#0012` (revisor, E-1): «Buenos días»; el japonés es un saludo de trabajo sin hora. Si la escena es de noche: «Saludos».
+- [ ] `0/cf/en/sc3850.sbl#0115` a `#0118` (traductor, E-1): el japonés trae otro diálogo; queda el inglés. En el juego, ver que cada respuesta encaje con su réplica.
+- [ ] `0/cf/en/sc3850.sbl#0078` (revisor, E-30): va de tú y a una sola persona, según el japonés. Si sale con Jr. al frente, pediría usted.
+- [ ] `0/cf/en/sc4030.sbl#0061`, `#0073` (traductor y revisor, E-23): preguntas del concurso que dependen del escenario: el letrero en inglés («LOANS ST») y los «estantes para libros». En el juego, comprobar que llevan a la respuesta correcta.
+- [ ] `0/cf/en/sc4030.sbl#0115`, `#0127` (traductor, G-3): «llave de desbloqueo» y «Llave de la bóveda», como en el glosario; en japonés es la misma palabra. Se ve en el juego si es el mismo objeto.
+- [ ] `0/cf/en/sc4020.sbl#0134`, `#0135` (revisor, E-40): «una experta», porque en japonés la respuesta la da MOMO. En el juego, ver si sale también con otra persona.
+- [ ] `characters/secundarios.md`, Luther (revisor, E-40): género «pendiente», pero en japonés habla como hombre y `sc3850.sbl#0049` ya lo marca. Propuesta: masculino.

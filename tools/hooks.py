@@ -153,6 +153,7 @@ ACCEPTED = [
     ("regional", "0/cf/en/sc1610.sbl#0102"),  # lo mismo
     ("regional", "0/cf/en/sc1610.sbl#0103"),  # lo mismo
     ("regional", "0/cf/en/sc2540.sbl#0018"),  # «fortaleza móvil», el adjetivo
+    ("honorifico", "0/cf/en/sc2560.sbl#0134"),  # «UU-KUN», parte de una dirección de correo
 ]
 
 

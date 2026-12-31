@@ -26,7 +26,7 @@ Todavía no hay una versión para descargar.
 
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Campo | 5.027 | 2.674 | 53,2 % |
+| Campo | 5.027 | 3.945 | 78,5 % |
 | Combate | 1.828 | 1.828 | 100,0 % |
 <!-- /loc:progress -->
 
