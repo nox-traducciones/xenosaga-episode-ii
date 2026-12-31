@@ -10,6 +10,7 @@ from functools import lru_cache
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import captions # noqa: E402
 import exe      # noqa: E402
 import iso      # noqa: E402
 import labels   # noqa: E402
@@ -34,7 +35,9 @@ BOXES = [       # (textos, ancho del renglón, separación entre letras)
     (re.compile(r'0/yosikawa/MainMenu\.txd#0(37[89]|38|39|4[0-3]|44[0-3])'), 540, 0),    # barra de ayuda: borde de la pantalla
     (re.compile(r'0/yosikawa/MainMenu\.txd#0(34[2-9]|35[01])'), 210, 0),     # opciones: pisa la columna de los valores
     (re.compile(r'0/yosikawa/MainMenu\.txd#0(35[5-9]|36|37[01])'), 205, 0),  # valores: borde de la ventana
-    (re.compile(r'0/yosikawa/MainMenu\.txd#0(20[6-9]|21[0-6])'), 500, 0),    # avisos del principio: borde de la caja
+    (re.compile(r'0/yosikawa/MainMenu\.txd#0(20[6-9]|21[0-3]|21[56])'), 500, 0),    # avisos del principio: borde de la caja
+    (re.compile(r'0/yosikawa/MainMenu\.txd#0214'), 195, 0),                 # «End setup?»: borde de la ventana
+    (re.compile(r'0/yosikawa/MainMenu\.txd#0226'), 125, 0),                 # «End Setup»: borde de la pantalla
     (re.compile(r'0/yosikawa/MainMenu\.txd#0(53|54|55)'), 611, 0),           # tarjeta de memoria: el más largo del original
 ]
 
@@ -74,7 +77,7 @@ def tables():
 def check(key, item, es):
     en, res = item['src'], []
     if key.startswith('img/'):
-        bad = pictures.check(key, es) + (labels.check(key, es, *tables()) if key in labels.LABELS else [])
+        bad = captions.check(key, es) + pictures.check(key, es) + (labels.check(key, es, *tables()) if key in labels.LABELS else [])
         return [('dibujado', 'T-3', m) for m in bad]
     if '\n' in en and '/cf/en/' in key and not item.get('speaker') and en.startswith('Yes\nNo') and es.count('\n') != en.count('\n'):
         res.append(('opciones', 'T-3', f'{es.count(chr(10)) + 1} opciones; el original tiene {en.count(chr(10)) + 1}'))
@@ -127,6 +130,7 @@ ACCEPTED = [
     ("glosario", "0/iwase/Treasure.txt#014-Item"),  # forma corta del glosario (20 bytes)
     ("glosario", "0/iwase/Treasure.txt#016-Item"),  # forma corta del glosario (20 bytes)
     ("glosario", "img/rotulos-controles#04"),  # abreviado por el ancho (T-3)
+    ("glosario", "img/rotulos-titulos#14"),  # «Piloto», frente a «Copiloto»: más largo lo tapa el retrato
     ("glosario", "img/rotulos-titulos#18"),  # lo mismo: «Hab.»
     ("glosario", "img/rotulos-combate#12"),  # lo mismo: «Bloq. de Ruptura»
     ("vosotros", "img/rotulos-titulos#28"),  # «UNID.», de UNIDAD
@@ -154,6 +158,8 @@ ACCEPTED = [
     ("regional", "0/cf/en/sc1610.sbl#0103"),  # lo mismo
     ("regional", "0/cf/en/sc2540.sbl#0018"),  # «fortaleza móvil», el adjetivo
     ("honorifico", "0/cf/en/sc2560.sbl#0134"),  # «UU-KUN», parte de una dirección de correo
+    ("glosario", "0/cf/en/sc4110.sbl#0017"),  # lift, el verbo: levantar un peso
+    ("glosario", "0/cf/en/sc5770.sbl#0010"),  # la pista va a Segunda Miltia, donde está el parque (PENDING.md)
 ]
 
 

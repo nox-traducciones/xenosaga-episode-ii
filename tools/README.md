@@ -9,6 +9,7 @@ Lo que se programó para este juego: el adaptador del kit y lo propio. Lo que se
 | `exe.py` | Textos fijos del ejecutable y de `OV02.OVL` |
 | `menufont.py` | Letras españolas en las fuentes pequeñas de los menús |
 | `pictures.py` | Resúmenes, final, derrota, ajuste de pantalla y menú del título, en español |
+| `captions.py` | Nombres de lugar al entrar a una zona, EXIT, misiones GS, «Loading...» y «○ button: Start» |
 | `labels.py` | Rótulos dibujados en las texturas de los menús y del combate |
 | `fonts/` | Fuentes libres (OFL) con las que se componen, con su licencia |
 | `gs.py` | Texturas `.xtx` y `.txy`: leerlas y escribirlas |

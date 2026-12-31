@@ -575,7 +575,7 @@ Las filas *XS1 fecha* se heredan de Xenosaga Episode I [DECISIONS 2026-12-27]: s
 | Clear data check | Buscar partida completada | DECISIONS 2026-12-30 |  |
 | No clear data found | No hay ninguna partida completada | DECISIONS 2026-12-30 |  |
 | Feature unlocked | ¡Contenido desbloqueado! | DECISIONS 2026-12-30 |  |
-| End Setup | Terminar configuración | DECISIONS 2026-12-30 |  |
+| End Setup | Terminar | DECISIONS 2026-12-31 | Más largo se corta en el borde de la pantalla. |
 | EPISODE I | EPISODE I | DECISIONS 2026-12-30 | Título; queda igual, como «Xenosaga». |
 | Xenosaga EPISODE I | Xenosaga EPISODE I | DECISIONS 2026-12-30 |  |
 | Xenosaga Freaks | Xenosaga Freaks | DECISIONS 2026-12-30 | Título de otro juego. |

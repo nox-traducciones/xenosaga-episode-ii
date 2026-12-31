@@ -26,3 +26,5 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-31** Otros cuatro lotes, a pedido del usuario: `historia-004`, `historia-005`, `campo-003` y `campo-004`.
 - **2026-12-31** Otros cuatro lotes, a pedido del usuario: `campo-005` a `campo-008`.
 - **2026-12-31** Otros cuatro lotes, a pedido del usuario: `campo-009` a `campo-012`.
+- **2026-12-31** Otros cuatro lotes, a pedido del usuario: `campo-013` a `campo-016`, los últimos de Campo.
+- **2026-12-31** Prueba en el juego: «End Setup» → «Terminar» y «Main Pilot», en el rótulo, → «Piloto»; más largos se cortan (T-3).

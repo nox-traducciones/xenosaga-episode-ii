@@ -1,15 +1,15 @@
 {
  "updated": "2026-12-31",
- "status": "translation",
+ "status": "beta",
  "stage": "Piloto",
  "version": null,
- "lines": 12187,
- "done": 11105,
+ "lines": 12218,
+ "done": 12218,
  "sections": [
   {
    "name": "Interfaz",
-   "lines": 691,
-   "done": 691,
+   "lines": 722,
+   "done": 722,
    "common": true
   },
   {
@@ -45,7 +45,7 @@
   {
    "name": "Campo",
    "lines": 5027,
-   "done": 3945,
+   "done": 5027,
    "common": false
   },
   {
@@ -72,7 +72,7 @@
    "n": 2,
    "name": "Inventario y costo",
    "state": "done",
-   "note": "12.187 líneas"
+   "note": "12.218 líneas"
   },
   {
    "n": 3,
@@ -95,8 +95,8 @@
   {
    "n": 6,
    "name": "Traducción",
-   "state": "in_progress",
-   "note": "91,1 %"
+   "state": "done",
+   "note": "100,0 %"
   },
   {
    "n": 7,

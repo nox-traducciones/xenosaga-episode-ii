@@ -3,5 +3,5 @@
 {"key": "exe/disco#2bd060", "es": "Disco incorrecto.\n\nInserta el DISCO 2 de\nXenosaga Episode II."}
 {"key": "exe/disco#2bd0a0", "es": "No hay ningún disco.\n\nInserta el DISCO 2 de\nXenosaga Episode II."}
 {"key": "exe/disco#2b78c0", "es": "{0B}{0D03}{1903}Pausa{1900}"}
-{"key": "exe/disco#2b7950", "es": "{0B}{0D03}{0C208020}△{0B}{0D03}{0C808080}{1903} botón: omitir y continuar"}
+{"key": "exe/disco#2b7950", "es": "{0B}{0D03}{0C208020}△{0B}{0D03}{0C808080}{1903}: omitir y continuar"}
 {"key": "exe/disco#2b7980", "es": "{0B}{0D03}{1903}Botón START: quitar la pausa{1900}"}

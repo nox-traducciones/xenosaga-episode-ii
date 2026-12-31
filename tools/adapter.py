@@ -20,6 +20,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
+import captions     # noqa: E402
 import exe          # noqa: E402
 import formats      # noqa: E402
 import iso as isomod    # noqa: E402
@@ -188,6 +189,7 @@ def redraw(iso, d, group, files, new, source):
     textures, code, hits = labels.build(read, elf, ovl, drawn)
     files.update(textures)
     files.update(pictures.build(read, drawn))
+    files.update(captions.build(read, drawn))
     out = {}
     if hits:
         out['OV01.OVL'] = isomod.Change(len(ovl))

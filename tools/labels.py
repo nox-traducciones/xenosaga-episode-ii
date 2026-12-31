@@ -273,7 +273,7 @@ class P:
 
 
 def _tab(i):
-    return [P('bg', i, TAB, wide=96), P('bg', i + 1, TABS, wide=96)]
+    return [P('bg', i, TAB, wide=88), P('bg', i + 1, TABS, wide=88)]     # el marco mide 78
 
 
 def _two(sharp, light):

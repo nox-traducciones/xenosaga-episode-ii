@@ -145,9 +145,9 @@
 {"key": "0/iwase/QuestMes.txt#023-Subject", "es": "Memoria robada"}
 {"key": "0/iwase/QuestMes.txt#023-Locate", "es": "Elsa"}
 {"key": "0/iwase/QuestMes.txt#023-Client", "es": "PANACHE"}
-{"key": "0/iwase/QuestMes.txt#023-MesIPG", "es": "¡HAY UN LADRÓN SUELTO EN EL\nELSA! NECESITO SABER QUIÉN SE\nLLEVÓ EL DIARIO DE A BORDO, ¡ASÍ\nQUE REPARE LA MEMORIA DE GIMLET!"}
-{"key": "0/iwase/QuestMes.txt#023-MesSCD", "es": "¡ASÍ QUE ESA LADRONA DE PELO ROSA\nROBÓ EL DIARIO DE A BORDO! ¿PARA\nQUÉ QUERRÁ ALGO ASÍ?"}
-{"key": "0/iwase/QuestMes.txt#023-UkunSCD", "es": "¡Así que quien robó en el\nElsa fue nada menos que\nBonny la Soñadora! Si de\nverdad robó el diario del\ncapitán, ¡tienes que\nencontrarla y recuperarlo!\nSerá una ladrona infame,\npero últimamente parece que\nse te cruza mucho. Seguro\nque aparecerá por algún\nlado si buscas bien. La\npróxima vez, ¡ve a\nconversar un ratito con\nella!"}
+{"key": "0/iwase/QuestMes.txt#023-MesIPG", "es": "¡HAY UN LADRÓN SUELTO EN EL\nELSA! NECESITO SABER QUIÉN SE\nLLEVÓ LA BITÁCORA, ¡ASÍ\nQUE REPARE LA MEMORIA DE GIMLET!"}
+{"key": "0/iwase/QuestMes.txt#023-MesSCD", "es": "¡ASÍ QUE ESA LADRONA DE PELO ROSA\nROBÓ LA BITÁCORA! ¿PARA\nQUÉ QUERRÁ ALGO ASÍ?"}
+{"key": "0/iwase/QuestMes.txt#023-UkunSCD", "es": "¡Así que quien robó en el\nElsa fue nada menos que\nBonny la Soñadora! Si de\nverdad robó la bitácora del\ncapitán, ¡tienes que dar\ncon ella y recuperarla!\nSerá una ladrona infame,\npero últimamente parece que\nse te cruza mucho. Seguro\nque aparecerá por algún\nlado si buscas bien. La\npróxima vez, ¡ve a\nconversar un ratito con\nella!"}
 {"key": "0/iwase/QuestMes.txt#024-Subject", "es": "¡Maestro de la trivia!"}
 {"key": "0/iwase/QuestMes.txt#024-Locate", "es": "Fundación Kukai"}
 {"key": "0/iwase/QuestMes.txt#024-Client", "es": "Simon"}
