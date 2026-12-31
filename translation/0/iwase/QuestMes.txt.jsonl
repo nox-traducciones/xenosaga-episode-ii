@@ -74,50 +74,165 @@
 {"key": "0/iwase/QuestMes.txt#012-Locate", "es": "Segunda Miltia"}
 {"key": "0/iwase/QuestMes.txt#012-Client", "es": "Ray"}
 {"key": "0/iwase/QuestMes.txt#012-MesIPG", "es": "¡Es muy fácil! Solo tienes que\ngirar las válvulas en orden y\ndejar que el agua salga por la\ncompuerta grande."}
+{"key": "0/iwase/QuestMes.txt#012-MesSCD", "es": "Gracias otra vez por sacarnos del\napuro. Pero sigo sin entender por\nqué no mejora la calidad del\nagua..."}
+{"key": "0/iwase/QuestMes.txt#012-UkunSCD", "es": "Primero unas nanomáquinas\naveriadas y ahora el agua\nque se corta sin motivo. En\nesas alcantarillas hay gato\nencerrado. Si esto sigue\nasí, habrá graves problemas\nen Segunda Miltia. Parece\nque arreglas las cosas\nmejor que la gente del\nServicio de Aguas. ¿Por qué\nno bajas y echas un último\nvistazo?"}
+{"key": "0/iwase/QuestMes.txt#013-Subject", "es": "Un bichito de agua"}
 {"key": "0/iwase/QuestMes.txt#013-Locate", "es": "Segunda Miltia"}
 {"key": "0/iwase/QuestMes.txt#013-Client", "es": "Glenn"}
+{"key": "0/iwase/QuestMes.txt#013-MesIPG", "es": "Creo que el origen del problema\ndel agua está en el cuarto del\nfondo. Oí unos ruidos extraños\nahí dentro."}
+{"key": "0/iwase/QuestMes.txt#013-MesSCD", "es": "Conque eran nanomáquinas\ndescontroladas, ¿eh? Parece que\nya ni de las máquinas se puede\nesperar que hagan bien el\ntrabajo."}
+{"key": "0/iwase/QuestMes.txt#013-UkunSCD", "es": "¡Sabía que había algo raro\nallá abajo! Como dijo\nGlenn, quizá confiamos\ndemasiado en la tecnología.\n¿Dices que una IA no\ndebería pensar eso? Bueno,\nquizá se me pegaron cosas\nde todos los humanos con\nlos que he tratado. Y oye,\n¿qué me harías si me\nvolviera loco como las\nnanomáquinas?"}
+{"key": "0/iwase/QuestMes.txt#014-Subject", "es": "El deseo de la cantante"}
 {"key": "0/iwase/QuestMes.txt#014-Locate", "es": "Segunda Miltia"}
 {"key": "0/iwase/QuestMes.txt#014-Client", "es": "Kate"}
+{"key": "0/iwase/QuestMes.txt#014-MesIPG", "es": "Dejé de cantar después de aquel\ndía, hace catorce años. No puedo\nevitar sentir que mi hermano\nsigue allí."}
+{"key": "0/iwase/QuestMes.txt#014-MesSCD", "es": "¡Gracias! Él estaba esperando\npara despedirse. ¡Ay, ahora\nsiento que puedo volver a actuar!"}
+{"key": "0/iwase/QuestMes.txt#014-UkunSCD", "es": "Según mis datos, la\ncantante Kate Blondel fue\nuna gran estrella en el\nespacio de Miltia. Es muy\ntriste que pasara algo así\ny la hiciera dejar de\ncantar. Su hermano solo\nesperaba para despedirse de\nella. ¿Sabes? Espero que\nese monstruo que apareció\nen el Encéfalo haya sido un\nsimple bug..."}
+{"key": "0/iwase/QuestMes.txt#015-Subject", "es": "El dilema de la novia"}
 {"key": "0/iwase/QuestMes.txt#015-Locate", "es": "Fundación Kukai"}
 {"key": "0/iwase/QuestMes.txt#015-Client", "es": "Mallory"}
+{"key": "0/iwase/QuestMes.txt#015-MesIPG", "es": "¡Ay, no! ¡Lo hice otra vez!\n¿Dónde rayos se me habrá caído el\nanillo de bodas?"}
+{"key": "0/iwase/QuestMes.txt#015-MesSCD", "es": "¡Muchísimas gracias! ¡Siempre\nando perdiendo cosas! ¡De ahora\nen adelante, ese anillo se queda\nguardado bajo llave en un cajón!"}
+{"key": "0/iwase/QuestMes.txt#015-MesFLD", "es": "No importa. ¡Conseguí otro anillo\nigualito! ¡Pero si él se entera,\nno habrá luna de miel!"}
+{"key": "0/iwase/QuestMes.txt#015-UkunSCD", "es": "Según mi base de datos,\ntambién encontraste su\nanillo de compromiso cuando\nlo perdió. ¿Y ahora el de\nbodas? Me pregunto cuánto\nquiere a Mickey. Aunque\nsupongo que hacen buena\npareja. Él no es precisamente\nuna lumbrera. ¡Me muero por\nver cómo termina este\nmatrimonio!"}
+{"key": "0/iwase/QuestMes.txt#015-UkunFLD", "es": "Ay, ay. ¿No encontraste tú\nsu anillo de compromiso\ncuando lo perdió la otra\nvez? Parece que esta vez no\nestaba dentro de un pez.\nSupongo que este anillo se\nle cayó donde nadie puede\nencontrarlo. ¡Qué\ndespistada! Hasta fue a\ncomprar otro igualito. ¡Es\ncomo si ya supiera que lo\niba a perder! ¡Eso sí, no se lo\ndigas a Mickey!"}
+{"key": "0/iwase/QuestMes.txt#016-Subject", "es": "El maestro sigue tocando"}
 {"key": "0/iwase/QuestMes.txt#016-Locate", "es": "Fundación Kukai"}
 {"key": "0/iwase/QuestMes.txt#016-Client", "es": "Margoyles"}
+{"key": "0/iwase/QuestMes.txt#016-MesIPG", "es": "Ay, ¿cuándo terminará este\nbloqueo? ¡Si tan solo pudiera oír\notra vez las dulces notas de\naquella caja de música!"}
+{"key": "0/iwase/QuestMes.txt#016-MesSCD", "es": "¡Oh, la dulce melodía de esta\ncaja de música! ¡Mi espíritu\ncreador vuelve a fluir\nlibremente!"}
+{"key": "0/iwase/QuestMes.txt#016-UkunSCD", "es": "¡Ah, así que hasta los\ngrandes compositores tienen\nsus secretitos! Creo que la\nmúsica que compone es...\nbueno... distinta de las\nbonitas melodías de esa\ncaja de música, pero quizá\nno deba mencionarlo. En\ntodo caso, seguro que a sus\nadmiradores les encantará\nsaber que regresa, ¡y ojalá\nsiga haciendo gran música\ndurante muchos años!"}
+{"key": "0/iwase/QuestMes.txt#017-Subject", "es": "El problema con Bonny"}
 {"key": "0/iwase/QuestMes.txt#017-Locate", "es": "Fundación Kukai"}
+{"key": "0/iwase/QuestMes.txt#017-Client", "es": "Bonny la Soñadora"}
+{"key": "0/iwase/QuestMes.txt#017-MesIPG", "es": "¡Voy a empezar de cero! Me voy a\nagenciar un puesto de mesera en\nel Ironman."}
+{"key": "0/iwase/QuestMes.txt#017-MesSCD", "es": "¡Mírame! Como siempre digo:\n\"¡No pierdas de vista el premio!\"\n¡Gracias por toda tu ayuda!"}
+{"key": "0/iwase/QuestMes.txt#017-MesFLD", "es": "Parece que a Caito le encantan\nlos uniformes rosas de sirvienta.\nBueno, al menos ya tengo un\ntrabajo de verdad."}
+{"key": "0/iwase/QuestMes.txt#017-UkunSCD", "es": "¿Qué? ¿Le conseguiste\ntrabajo a Bonny la\nSoñadora? ¡¿De mesera?!\nSupongo que, a fin de\ncuentas, el hábito sí hace\na la monja. Sabes, el\nuniforme le queda bien.\nPero todavía no me creo que\nhaya cambiado. ¿Cómo puede\nuna maestra del robo dar un\ngiro así? ¿Crees que de\nverdad se enmendó o solo\nestá preparando otro golpe?"}
+{"key": "0/iwase/QuestMes.txt#017-UkunFLD", "es": "¿De verdad le conseguiste a\nBonny un trabajo de mesera?\n¡Y Caito! ¿Quién iba a\ndecir que le gustaban tanto\nlos uniformes de sirvienta?\nSi me preguntas, le gustan\ndemasiado. ¿Qué más da si\nno conseguiste el uniforme\nque le gusta a Caito? Bonny\nigual se ve bien, y seguro\nque Caito aprenderá a\napreciarlo. ¡Al menos Bonny\nya tiene un trabajo de\nverdad!"}
+{"key": "0/iwase/QuestMes.txt#018-Subject", "es": "Mensaje de un héroe"}
 {"key": "0/iwase/QuestMes.txt#018-Locate", "es": "Segunda Miltia"}
 {"key": "0/iwase/QuestMes.txt#018-Client", "es": "Janet"}
+{"key": "0/iwase/QuestMes.txt#018-MesIPG", "es": "Por favor, busque al escultor y\npregúntele por el defecto de la\nestatua de mi padre que está en\nla Fundación."}
+{"key": "0/iwase/QuestMes.txt#018-MesSCD", "es": "Muchísimas gracias por defender\nel honor de mi padre. Por favor,\nacepte este código como muestra\nde mi gratitud."}
+{"key": "0/iwase/QuestMes.txt#018-UkunSCD", "es": "¡No puedo creer que alguien\nle pusiera un truco a la\nestatua del mayor héroe de\nla Fundación! Seguro que si\nrevisas el objeto que te\ndio Janet, sabrás cuál es.\nNunca se reconcilió con su\npapá antes de que muriera,\npero si él viera cómo\ndefiende su buen nombre,\nestaría muy orgulloso.\n¡Otro trabajo bien hecho!"}
+{"key": "0/iwase/QuestMes.txt#019-Subject", "es": "Una vida valiosa"}
 {"key": "0/iwase/QuestMes.txt#019-Locate", "es": "Fundación Kukai"}
 {"key": "0/iwase/QuestMes.txt#019-Client", "es": "King"}
+{"key": "0/iwase/QuestMes.txt#019-MesIPG", "es": "¡Mi pobre gatito chiquitito\nJosephine está mal! Por favor,\nayúdame a encontrar un\nnanoveterinario antes de que..."}
+{"key": "0/iwase/QuestMes.txt#019-MesSCD", "es": "¡Pero qué lumbrera tenemos\naquí! ¡Mi gatito chiquitito\nJosephine vuelve a ser el mismo\nde siempre! ¡Besos y abrazos!"}
+{"key": "0/iwase/QuestMes.txt#019-UkunSCD", "es": "Al ver a King preocuparse\nasí por su gato, uno piensa\nque en el fondo es buena\npersona. Pero ¿preocuparse\npor un embarazo psicológico\ncuando Josephine es\n«macho»? Eso sí que es un\npoco tonto. En fin, quizá\npor esas tonterías la gente\nde la Fundación lo quiere.\nNo puedo imaginar que\nalguien así sea del todo\nmalo."}
+{"key": "0/iwase/QuestMes.txt#020-Subject", "es": "Un corazón de oro mugriento"}
 {"key": "0/iwase/QuestMes.txt#020-Locate", "es": "Fundación Kukai"}
 {"key": "0/iwase/QuestMes.txt#020-Client", "es": "Kramer"}
+{"key": "0/iwase/QuestMes.txt#020-MesIPG", "es": "¡Soy el limpiaventanas más rápido\nde la Fundación! ¡A ver si puedes\nsuperar mi tiempo!"}
+{"key": "0/iwase/QuestMes.txt#020-MesSCD", "es": "¡Vaya! ¡No puedo creer que\nlimpies ventanas así de bien! ¡Es\nincreíble!"}
+{"key": "0/iwase/QuestMes.txt#020-UkunSCD", "es": "Estar orgulloso de tu\ntrabajo, como Kramer, es\nalgo bueno. Ahora que\nperdió contra ti, seguro\nque se pondrá a mejorar su\ntécnica para la próxima. Y\nencima, Layla disfrutará de\nsus ventanas limpias y\nrelucientes. No sé si\ndebería decírtelo, pero\ntambién le pasé a\nescondidas un par de\nentradas para las Seraphim\nSisters."}
+{"key": "0/iwase/QuestMes.txt#021-Subject", "es": "Cosas ocultas en lugares ocultos"}
 {"key": "0/iwase/QuestMes.txt#021-Locate", "es": "Fundación Kukai"}
 {"key": "0/iwase/QuestMes.txt#021-Client", "es": "Roy"}
+{"key": "0/iwase/QuestMes.txt#021-MesIPG", "es": "¡Ay, Dios! ¡Por favor, encuentra\nmi cápsula del tiempo! ¡Está en\nuna fábrica dentro del Encéfalo!"}
+{"key": "0/iwase/QuestMes.txt#021-MesSCD", "es": "¡Has hecho muy feliz a este\nviejo! ¡Gracias a ti puedo\nrevivir los maravillosos días de\nmi juventud!"}
+{"key": "0/iwase/QuestMes.txt#021-UkunSCD", "es": "¡Conque ese Libro rosa era\nuna página de la juventud\nde Roy! ¡A ese viejo\ntodavía le queda cuerda!\n¡Si sigue así, podría vivir\ncien años más! Sabes, me\npregunto si los\nresponsables de la Campaña\nGS querían que fuera así.\nDeberían pensar un poco\nmejor a qué público se\ndirigen, ¿no?"}
+{"key": "0/iwase/QuestMes.txt#022-Subject", "es": "Mucho pan y mucho descaro"}
 {"key": "0/iwase/QuestMes.txt#022-Locate", "es": "Fundación Kukai"}
 {"key": "0/iwase/QuestMes.txt#022-Client", "es": "Johnny"}
+{"key": "0/iwase/QuestMes.txt#022-MesIPG", "es": "¡Oye! ¡Haz que mi campaña\n\"Festival del Pan de \\(Piedra,\nPapel o Tijera\\)\" sea un éxito!\nCuento contigo, ¿eh?"}
+{"key": "0/iwase/QuestMes.txt#022-MesSCD", "es": "¡Eso! ¡Lo lograste! ¡Ahora Farouk\nme tomará en serio, y Mina y yo\npor fin podremos estar juntos!"}
+{"key": "0/iwase/QuestMes.txt#022-MesFLD", "es": "¡¿En qué estabas pensando?!\n¡Ahora tengo que idear otro plan\npara poder casarme con Mina!"}
+{"key": "0/iwase/QuestMes.txt#022-UkunSCD", "es": "Mmm. Me pregunto si Johnny\nsiempre es así. Sabes, solo\npensaba en sí mismo, ¡pero\na la Panadería Smile ahora\ntambién le va bien! Y aun\nasí, los sueños del pobre\ntodavía no tienen pinta de\ncumplirse. Pero cuando veo\na un joven tan alocado, me\nda envidia. ¡Es tan humano!\n¡Ojalá yo pudiera hacer\nlocuras así!"}
+{"key": "0/iwase/QuestMes.txt#022-UkunFLD", "es": "¡Qué triste! Johnny no\npodrá casarse por un\ntiempo. Bueno, eso se gana\npor usar a los demás para\nsus propias ambiciones. La\nverdad es que tengo\ncuriosidad por ver qué se\nle ocurre ahora. Claro,\ntiene su lado intrigante,\npero no es del todo malo.\nLa gente de la Fundación\ntambién lo sabe."}
+{"key": "0/iwase/QuestMes.txt#023-Subject", "es": "Memoria robada"}
 {"key": "0/iwase/QuestMes.txt#023-Locate", "es": "Elsa"}
 {"key": "0/iwase/QuestMes.txt#023-Client", "es": "PANACHE"}
+{"key": "0/iwase/QuestMes.txt#023-MesIPG", "es": "¡HAY UN LADRÓN SUELTO EN EL\nELSA! NECESITO SABER QUIÉN SE\nLLEVÓ EL DIARIO DE A BORDO, ¡ASÍ\nQUE REPARE LA MEMORIA DE GIMLET!"}
+{"key": "0/iwase/QuestMes.txt#023-MesSCD", "es": "¡ASÍ QUE ESA LADRONA DE PELO ROSA\nROBÓ EL DIARIO DE A BORDO! ¿PARA\nQUÉ QUERRÁ ALGO ASÍ?"}
+{"key": "0/iwase/QuestMes.txt#023-UkunSCD", "es": "¡Así que quien robó en el\nElsa fue nada menos que\nBonny la Soñadora! Si de\nverdad robó el diario del\ncapitán, ¡tienes que\nencontrarla y recuperarlo!\nSerá una ladrona infame,\npero últimamente parece que\nse te cruza mucho. Seguro\nque aparecerá por algún\nlado si buscas bien. La\npróxima vez, ¡ve a\nconversar un ratito con\nella!"}
+{"key": "0/iwase/QuestMes.txt#024-Subject", "es": "¡Maestro de la trivia!"}
 {"key": "0/iwase/QuestMes.txt#024-Locate", "es": "Fundación Kukai"}
 {"key": "0/iwase/QuestMes.txt#024-Client", "es": "Simon"}
+{"key": "0/iwase/QuestMes.txt#024-MesIPG", "es": "Por favor, quíteme este peso de\nencima ganando el juego de\npreguntas del hotel. ¡Sé que se\npuede lograr!"}
+{"key": "0/iwase/QuestMes.txt#024-MesSCD", "es": "Me he entregado demasiado a\nlos datos triviales. ¡De ahora en\nadelante me acordaré de\ndivertirme más!"}
+{"key": "0/iwase/QuestMes.txt#024-UkunSCD", "es": "¡Simon, el genio de los\nconcursos! Será listo para\nsu edad, pero enojarse así\nsolo porque no sabía un\ndato de trivia es bastante\ninfantil, si me preguntas.\nEs solo un juego, ¿no? ¡Pero\ntú! ¡Respondiste todas esas\npreguntas como un\nprofesional! Yo solo acerté\ncinco. ¡Ahora el título de la\ntrivia es tuyo!"}
+{"key": "0/iwase/QuestMes.txt#025-Subject", "es": "Los recuerdos de una vieja bailarina"}
 {"key": "0/iwase/QuestMes.txt#025-Locate", "es": "Segunda Miltia"}
 {"key": "0/iwase/QuestMes.txt#025-Client", "es": "Stella"}
+{"key": "0/iwase/QuestMes.txt#025-MesIPG", "es": "¡Por favor, encuentra mis\nqueridísimos objetos de ballet!\nCon uno o dos volverán recuerdos\nmaravillosos, pero con más,\n¡podría revivir mi gloria!"}
+{"key": "0/iwase/QuestMes.txt#025-MesSCD", "es": "¡Oh, encontraste los tres!\n¡Muchísimas gracias! ¡Ahora\nveamos si todavía me salen\nalgunos pasos!"}
+{"key": "0/iwase/QuestMes.txt#025-MesFLD", "es": "Supongo que pedir los tres era\nmucho. No importa, cariño. Hasta\ncon esto seguiré bailando."}
+{"key": "0/iwase/QuestMes.txt#025-UkunSCD", "es": "Esa señora fue una\nbailarina muy famosa.\nEstaba muy deprimida antes\nde que la ayudaras. Era\ncomo si no tuviera nada por\nlo que vivir. ¡Mírala ahora!\n¡Es otra mujer! No baila\ndesde hace décadas y le\ncostará recuperar la soltura,\npero si vuelve a bailar en un\nescenario, ¡estaré sentado\nen primera fila!"}
+{"key": "0/iwase/QuestMes.txt#025-UkunFLD", "es": "¡Ay, pobre Stella! Supongo\nque conseguir tres objetos\nes mucho más difícil de lo\nque parece. Pero ¿viste su\ncara con solo una o dos\ncosas? ¡Estaba feliz! Lo\nque hiciste no fue en vano,\ny Stella también lo sabe.\nSi vuelve a bailar en un\nescenario, ¡me encantaría\nestar ahí en primera fila!"}
+{"key": "0/iwase/QuestMes.txt#026-Subject", "es": "¡Rescate!"}
 {"key": "0/iwase/QuestMes.txt#026-Locate", "es": "Fundación Kukai"}
 {"key": "0/iwase/QuestMes.txt#026-Client", "es": "Pitt"}
+{"key": "0/iwase/QuestMes.txt#026-MesIPG", "es": "¡Ayúdeme, por favor! ¡Solo me\ndistraje un segundo y mi hijo\ninició una inmersión en el\nEncéfalo!"}
+{"key": "0/iwase/QuestMes.txt#026-MesSCD", "es": "¡No tengo cómo agradecerle que\nhaya traído de vuelta a mi hijo!\n¡No volveré a perderlo de vista!"}
+{"key": "0/iwase/QuestMes.txt#026-MesFLD", "es": "Mi hijo... mi hijo... Algún día\nvolveré a ver tu carita\nsonriente. ¡Te prometo que te\ntraeré de vuelta!"}
+{"key": "0/iwase/QuestMes.txt#026-UkunSCD", "es": "¡Uf, estuvo cerca! ¡La\njuguetería era la opción\ncorrecta! Sabes, también\nhay una juguetería en la\nCiudad Sumergida. Aunque,\nsi hubieras usado la llave\npara abrir esa tienda, la\nmente del niño podría haber\nquedado hecha pedazos por\nla retroalimentación de la\nU.M.N. Otra lección de que\ntoda precaución es poca con\nla U.M.N."}
+{"key": "0/iwase/QuestMes.txt#026-UkunFLD", "es": "No... no sé qué decir.\nQuizá si hubieras usado la\nllave en la juguetería de\nMiltia de hace 14 años, se\nhabría podido salvar al\nniño. No me malinterpretes,\n¡no trato de echarte la\nculpa! Es que es muy\ntriste. Tenemos que seguir\ninvestigando el Encéfalo,\n¡para que nadie tenga que\nvolver a pasar por algo\nasí!"}
+{"key": "0/iwase/QuestMes.txt#027-Subject", "es": "El maestro cantinero"}
 {"key": "0/iwase/QuestMes.txt#027-Locate", "es": "Elsa"}
 {"key": "0/iwase/QuestMes.txt#027-Client", "es": "ADONIS"}
+{"key": "0/iwase/QuestMes.txt#027-MesIPG", "es": "¡POR FAVOR, AYÚDEME A PREPARAR UN\nTRAGO QUE ALIVIE LAS RESACAS DEL\nCAPITÁN! ¡TODOS LOS DROIDES\nCONTAMOS CON USTED!"}
+{"key": "0/iwase/QuestMes.txt#027-MesSCD", "es": "¡GENIAL! CREO QUE ENCONTRÓ UNA\nMEZCLA QUE EL CAPITÁN PUEDE\nTOLERAR. DESÉEME SUERTE DESPUÉS\nDE SU PRÓXIMA BORRACHERA."}
+{"key": "0/iwase/QuestMes.txt#027-MesFLD", "es": "¡AY, NO! ¡NO LOGRÉ PREPARAR UN\nTRAGO QUE REMEDIE LAS RESACAS DEL\nCAPITÁN! CREO QUE MEJOR VOY\nPIDIENDO MIS REPUESTOS."}
+{"key": "0/iwase/QuestMes.txt#027-UkunSCD", "es": "¡Vaya! ¡Descubriste un\nremedio para las resacas de\nMatthews! Me pregunto qué\nnombre le pondrán los\ndroides al trago. Oye,\n¿notaste que todos los\ndroides del Elsa tienen\nnombres de cócteles?\nMatthews hará trabajar duro\na sus droides, pero seguro\nque les tiene mucho cariño.\nClaro que, si supiera que\ndije eso, me daría una\npatada en la cabeza."}
+{"key": "0/iwase/QuestMes.txt#027-UkunFLD", "es": "¡Ay, ay! Pobres droides.\nMatthews está tan estresado\nque quién sabe cuánto\nbeberá la próxima vez que\npase por el bar del Elsa.\nOye, ¿notaste que todos los\ndroides del Elsa tienen\nnombres de cócteles?\nMatthews hará trabajar duro\na sus droides, pero seguro\nque les tiene mucho cariño.\nClaro que, si supiera que\ndije eso, me daría una\npatada en la cabeza."}
+{"key": "0/iwase/QuestMes.txt#028-Subject", "es": "Pelea en el Ironman"}
 {"key": "0/iwase/QuestMes.txt#028-Locate", "es": "Fundación Kukai"}
 {"key": "0/iwase/QuestMes.txt#028-Client", "es": "Caito"}
+{"key": "0/iwase/QuestMes.txt#028-MesIPG", "es": "Mad Skelter era el villano\nprincipal de los \\(Iron 3\\),\n¡pero se largó! ¡Encuentra a ese\ndesgraciado y acaba con él!"}
+{"key": "0/iwase/QuestMes.txt#028-MesSCD", "es": "¿Así que acabaste con Mad\nSkelter? No he visto a nadie tan\nfuerte como tú. Seguro que los\n\\(Iron 3\\) estarían orgullosos."}
+{"key": "0/iwase/QuestMes.txt#028-UkunSCD", "es": "Era el villano principal de\nlos \\(Iron 3\\), ¡y lo\nderribaste como si nada!\nTengo algunos datos sobre\nlos \\(Iron 3\\), y esa pelea\nfue mucho más dura que las\nde su villano de siempre.\nPero ¿no están los \\(Iron 4\\)\ntratando de derrotar a Mad\nSkelter? Si tú ya lo venciste,\n¿contra quién demonios van\na pelear ahora los \\(Iron 4\\)?"}
+{"key": "0/iwase/QuestMes.txt#029-Subject", "es": "Un gran cuento de pescadores"}
 {"key": "0/iwase/QuestMes.txt#029-Locate", "es": "Fundación Kukai"}
 {"key": "0/iwase/QuestMes.txt#029-Client", "es": "Butch"}
+{"key": "0/iwase/QuestMes.txt#029-MesIPG", "es": "¡Ja, ja, ja! Vamos, ¿de qué\ntienes miedo? ¡Ese gigantesco Ojo\nRojo te está esperando!"}
+{"key": "0/iwase/QuestMes.txt#029-MesSCD", "es": "¡Que me parta un rayo! ¡De verdad\nsacaste a Ojo Rojo! ¡Tu nombre\npasará a la historia de la pesca!"}
+{"key": "0/iwase/QuestMes.txt#029-UkunSCD", "es": "¡No tenía ni idea de que\npescaras tan bien! ¡El\nlegendario Ojo Rojo! Butch\ndecía que había un pez\nalterado genéticamente en\nalgún lugar allá abajo.\nSupongo que siempre hay\nriesgos cuando se juega con\nla vida. Parece que Butch\nsigue buscando tesoros\nhundidos. Etsuko tiene\nrazón: primero debería\naprender a nadar."}
+{"key": "0/iwase/QuestMes.txt#030-Subject", "es": "Cinco gatitos"}
 {"key": "0/iwase/QuestMes.txt#030-Locate", "es": "Fundación Kukai"}
 {"key": "0/iwase/QuestMes.txt#030-Client", "es": "Clive"}
+{"key": "0/iwase/QuestMes.txt#030-MesIPG", "es": "¡Auxilio! ¡Josephine trajo un\nmontón de gatos callejeros!\n¿Puede ayudarme a encontrarles un\nhogar?"}
+{"key": "0/iwase/QuestMes.txt#030-MesSCD", "es": "¡Gracias por encontrarles hogar a\nlos gatos! Aunque King se ve un\npoco triste de que se vayan."}
+{"key": "0/iwase/QuestMes.txt#030-UkunSCD", "es": "¡Qué suerte que llegaste\npara encontrarles casa a\nlos gatos! Pero es curioso.\nAsí como los pandilleros de\nla Fundación acuden en masa\na King, quizá los gatos\ncallejeros veían a\nJosephine como un hermano\nmayor (o hermana). Dicen\nque las mascotas salen a\nsus dueños, ¿no? A King le\ndio tristeza verlos partir,\n¡pero pronto volverá a ser\nel de antes!"}
+{"key": "0/iwase/QuestMes.txt#031-Subject", "es": "Los recuerdos son para siempre"}
 {"key": "0/iwase/QuestMes.txt#031-Locate", "es": "Fundación Kukai"}
 {"key": "0/iwase/QuestMes.txt#031-Client", "es": "Layla"}
+{"key": "0/iwase/QuestMes.txt#031-MesIPG", "es": "¿Quién nos tomó esa foto a mamá,\na papá y a mí? ¿Dónde la tomaron?\nEs todo lo que me queda de ellos."}
+{"key": "0/iwase/QuestMes.txt#031-MesSCD", "es": "¡Así que todavía quedan adultos\nbuenos en el mundo! Casi lo había\nolvidado. ¡Muchísimas gracias!"}
+{"key": "0/iwase/QuestMes.txt#031-UkunSCD", "es": "Layla es increíble. Esa\nniñita la ha pasado mal\ndesde que murieron sus\npadres, pero sigue\nadelante. Siempre pone\nbuena cara, aunque se\nsiente muy sola. Los lazos\nde esa familia eran más\nfuertes que nada. Debe de\ntener un montón de\nrecuerdos maravillosos.\nOjalá el hotel siga abierto\nmuchos años más."}
+{"key": "0/iwase/QuestMes.txt#032-Subject", "es": "¡Por el capitán!"}
 {"key": "0/iwase/QuestMes.txt#032-Locate", "es": "Elsa"}
 {"key": "0/iwase/QuestMes.txt#032-Client", "es": "KAMIKAZE"}
+{"key": "0/iwase/QuestMes.txt#032-MesIPG", "es": "LA DEUDA DEL CAPITÁN SE HA VUELTO\nUN VERDADERO PROBLEMA. ¡SI NO LA\nPAGAMOS, TODOS NOS QUEDAREMOS SIN\nTRABAJO!"}
+{"key": "0/iwase/QuestMes.txt#032-MesSCD", "es": "¡MUCHAS GRACIAS! AHORA PUEDO\nABRIR MI TIENDA. PERO ¿CÓMO VOY A\nGANAR DINERO VENDIÉNDOLE SOLO A\nLA TRIPULACIÓN?"}
+{"key": "0/iwase/QuestMes.txt#032-UkunSCD", "es": "Sabía que Matthews debía\ndinero, ¡pero no que había\nacumulado una deuda de\n10.000.000 G! Y gracias a\nti, quedó saldada. Aunque,\ncomo dicen los droides,\nseguro que vuelve a\nendeudarse antes de que te\ndes cuenta. ¡Sería una pena\nque todo tu esfuerzo se\nechara a perder! Trata de\nque no se desvíe, ¿sí?"}
+{"key": "0/iwase/QuestMes.txt#033-Subject", "es": "Aventura en el Encéfalo"}
 {"key": "0/iwase/QuestMes.txt#033-Locate", "es": "Fundación Kukai"}
 {"key": "0/iwase/QuestMes.txt#033-Client", "es": "Hugo"}
+{"key": "0/iwase/QuestMes.txt#033-MesIPG", "es": "¿Crees que puedes desactivar las\ntrampas que escondí en el\nEncéfalo? ¡Anda, inténtalo!"}
+{"key": "0/iwase/QuestMes.txt#033-MesSCD", "es": "Vaya, vaya. Así que desactivaste\ntodas las trampas. Gracias a ti,\nquizá ahora pueda volver a hacer\nlo que me encanta."}
+{"key": "0/iwase/QuestMes.txt#033-UkunSCD", "es": "Hugo era un genio del\nproyecto Encéfalo. Fue\nquien propuso al equipo de\ninvestigación del espacio\nvirtual la arquitectura\nrevolucionaria. ¡Pero de\nrepente desapareció! Así\nque eso fue lo que le pasó.\nLa ingeniería de inmersión\nen el Encéfalo desgasta\nmucho los nervios. A veces\nentiendo un poco cómo se\nsiente."}
+{"key": "0/iwase/QuestMes.txt#034-Subject", "es": "Romance en Miltia"}
 {"key": "0/iwase/QuestMes.txt#034-Locate", "es": "Segunda Miltia"}
 {"key": "0/iwase/QuestMes.txt#034-Client", "es": "Carlos"}
+{"key": "0/iwase/QuestMes.txt#034-MesIPG", "es": "¡Oye, ayúdame a recuperar a mi\nchica, Emelia! ¡Tienes que\naveriguar cuál es el mejor lugar\npara una cita!"}
+{"key": "0/iwase/QuestMes.txt#034-MesSCD", "es": "¡Así que el mejor lugar para una\ncita es Segunda Miltia! Me lo\nimaginaba, pero oye, ¡te debo\nuna!"}
+{"key": "0/iwase/QuestMes.txt#034-MesFLD", "es": "¡Ay, no, el lugar que me dijiste\nno era el correcto! ¡Ahora Emelia\nse fue para siempre!"}
+{"key": "0/iwase/QuestMes.txt#034-UkunSCD", "es": "¡Vaya! ¡Diste con el lugar\npara una cita ideal y\nuniste a dos jóvenes\nenamorados! Seguro que\nCarlos no lo habría logrado\nsolo. La propia Emelia lo\ndijo: ¡hay algo raro en él!\nNo puedo creer que Emelia\nvuelva con alguien así.\nSabes, si fuera yo...\nBueno, quizá una IA no\ndebería decir esas cosas."}
+{"key": "0/iwase/QuestMes.txt#034-UkunFLD", "es": "¿Así que ni tú pudiste\nencontrar el mejor lugar\npara una cita? Supongo que\nen una ciudad tan grande\ncada quien opina distinto.\nEncontrar el sitio perfecto\npara alguien tan voluble\ncomo Emelia es un trabajo\nmuy difícil. Quizá sea\nbueno que a Carlos lo\nhayan dejado. No debería\nandar pidiendo a extraños\nque inviten a salir a alguien\npor él. ¡Debería ser hombre\ny hacerlo él mismo!"}
+{"key": "0/iwase/QuestMes.txt#035-Subject", "es": "Reparaciones en el techo"}
 {"key": "0/iwase/QuestMes.txt#035-Locate", "es": "Fundación Kukai"}
 {"key": "0/iwase/QuestMes.txt#035-Client", "es": "Camille"}
+{"key": "0/iwase/QuestMes.txt#035-MesIPG", "es": "Cariño, ¡arregla el techo con\nesta sartén, por favor! ¡Yo no\ntengo corazón para hacerlo! ¡La\nsartén es el alma de una dama!"}
+{"key": "0/iwase/QuestMes.txt#035-MesSCD", "es": "¡Gracias, cielito! A ver, ¿dónde\nhabrá quedado el martillo? Ay, no\nte preocupes. Ya aparecerá por\nalgún lado."}
+{"key": "0/iwase/QuestMes.txt#035-UkunSCD", "es": "¡Camille, la vieja más\nentrometida de la\nFundación! No es gran cosa,\npero parece que confía en\ntu trabajo. Por cierto,\n¿sabes dónde está el\nmartillo? ¡Yo sí! Tal vez\nlo encuentres si hablas con\nsuficiente gente, pero no\nle digamos a Camille. Si no\nlo encuentra por su cuenta,\nle hará lo mismo a algún\notro pobre."}
+{"key": "0/iwase/QuestMes.txt#036-Subject", "es": "¡Miss Miltia!"}
 {"key": "0/iwase/QuestMes.txt#036-Locate", "es": "Segunda Miltia"}
 {"key": "0/iwase/QuestMes.txt#036-Client", "es": "Winona"}
+{"key": "0/iwase/QuestMes.txt#036-MesIPG", "es": "¿Cuánto llevas hecho del Pase GS?\n¡Ven y enfréntate a mí por el\ntítulo de Miss Miltia!"}
+{"key": "0/iwase/QuestMes.txt#036-MesSCD", "es": "¡No! En fin, me ganaste\nlimpiamente. ¡Pero cuidado!\n¡Algún día me vengaré!"}
+{"key": "0/iwase/QuestMes.txt#036-MesFLD", "es": "¡Ja, ja, ja! ¡Gané! ¡Es todo mío!\n¡Damas y caballeros! ¡Su nueva\nMiss Miltia! ¡Gracias! ¡Gracias!"}
+{"key": "0/iwase/QuestMes.txt#036-UkunSCD", "es": "Oye, ¿qué crees que haces\napostando con la Campaña\nGS? Bueno, supongo que algo\nasí tenía que pasar tarde o\ntemprano. Felicidades por\ntu victoria. ¡Ahora seguro\nque serás la próxima Miss\nMiltia! A un tipo como yo\nnunca le pasa nada así. En\nfin, ¡tus 36 casos nos\nayudaron de verdad!\n¡Muchísimas gracias por todo\ntu esfuerzo!"}
+{"key": "0/iwase/QuestMes.txt#036-UkunFLD", "es": "Oye, ¡deberías haber sabido\nque no eres la única\npersona que es agente de la\nCampaña GS! Pero, de toda\nla gente que evaluamos como\ncandidatos a agente, ¿cómo\nentró una creída tan\nsuperficial? Bueno, aunque lo\nhizo todo en su propio\nprovecho, al menos la gente\na su alrededor también\nrecibió ayuda. Quizá haya\nalgo bueno en eso."}

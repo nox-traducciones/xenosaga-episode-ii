@@ -1,0 +1,71 @@
+{"key": "0/model/map/en/E2_SYD01.sbl#0001", "es": "$zoom13;Memoria del tiempo"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0002", "es": "$zoom15;$col7AF9FB;¡Ha llegado el final!"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0003", "es": "$zoom15;$col7AF9FB;Arma atascada."}
+{"key": "0/model/map/en/E2_SYD01.sbl#0004", "es": "$zoom13;A solas en la oscuridad (Perforación/Ceguera L)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0005", "es": "$zoom13;Viento helado (Perforación/Hielo/Lentitud L)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0006", "es": "$zoom13;Inmolación (Fuego)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0007", "es": "$zoom15;$col7AF9FB;¡Llegó la hora final! ¡No hay escapatoria!"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0008", "es": "$zoom13;Entierro en vida (Golpe)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0009", "es": "$zoom13;Carne putrefacta (Perforación/Absorción de HP/Debilidad L)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0010", "es": "$zoom15;$col7AF9FB;Comprobando cuántas balas quedan..."}
+{"key": "0/model/map/en/E2_SYD01.sbl#0011", "es": "$zoom21;$col7AF9FB;   1"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0012", "es": "$zoom21;$col7AF9FB;   2"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0013", "es": "$zoom21;$col7AF9FB;   3"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0014", "es": "$zoom21;$col7AF9FB;   4"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0015", "es": "$zoom21;$col7AF9FB;   5"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0016", "es": "$zoom21;$col7AF9FB;   6"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0017", "es": "$zoom21;$col7AF9FB;   7"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0018", "es": "$zoom21;$col7AF9FB;   8"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0019", "es": "$zoom21;$col7AF9FB;   9"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0020", "es": "$zoom15;$col7AF9FB;Cargador vacío."}
+{"key": "0/model/map/en/E2_SYD01.sbl#0021", "es": "$zoom13;Horror"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0022", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 1\n$col7AF9FB;El olor del miedo fortalece su ataque.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0023", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 2\n$col7AF9FB;El olor del miedo fortalece su ataque.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0024", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 3\n$col7AF9FB;El olor del miedo fortalece su ataque.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0025", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 4\n$col7AF9FB;El olor del miedo fortalece su ataque.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0026", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 5\n$col7AF9FB;El olor del miedo fortalece su ataque.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0027", "es": "$zoom13;Terror"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0028", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 1\n$col7AF9FB;El olor del miedo mejora su destreza.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0029", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 2\n$col7AF9FB;El olor del miedo mejora su destreza.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0030", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 3\n$col7AF9FB;El olor del miedo mejora su destreza.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0031", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 4\n$col7AF9FB;El olor del miedo mejora su destreza.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0032", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 5\n$col7AF9FB;El olor del miedo mejora su destreza.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0033", "es": "$zoom13;Pánico"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0034", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 1\n$col7AF9FB;El olor del miedo aumenta su velocidad.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0035", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 2\n$col7AF9FB;El olor del miedo aumenta su velocidad.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0036", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 3\n$col7AF9FB;El olor del miedo aumenta su velocidad.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0037", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 4\n$col7AF9FB;El olor del miedo aumenta su velocidad.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0038", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 5\n$col7AF9FB;El olor del miedo aumenta su velocidad.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0039", "es": "$zoom13;Frenesí"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0040", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 1\n$col7AF9FB;¡Ahora resiste cualquier ataque de frente!$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0041", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 2\n$col7AF9FB;¡Ahora resiste cualquier ataque de frente!$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0042", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 3\n$col7AF9FB;¡Ahora resiste cualquier ataque de frente!$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0043", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 4\n$col7AF9FB;¡Ahora resiste cualquier ataque de frente!$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0044", "es": "$zoom15;$colFAB2AA;Miedo: Nivel 5\n$col7AF9FB;¡Ahora resiste cualquier ataque de frente!$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0045", "es": "$zoom13;Palabras tranquilizadoras"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0046", "es": "$zoom15;$colc0c0c0;El olor del miedo se disipó\ny volvió a la normalidad.$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0047", "es": "$zoom15;$colFAB2AA;Miedo: Máximo\n$col0fd0e0;¡No puede soportarlo!$colc0c0c0;\n¡El frenesí se disipó!$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0048", "es": "$zoom15;$colFAB2AA;Miedo: Máximo\n$col0fd0e0;¡No puede soportarlo!$colc0c0c0;"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0049", "es": "$zoom13;Recarga >> Desesperación"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0050", "es": "$zoom13;Recarga >> Miseria"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0051", "es": "$zoom13;Recarga >> Pesar"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0052", "es": "$zoom13;Recarga >> Aflicción"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0053", "es": "$zoom13;Disparo único (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0054", "es": "$zoom13;Disparo único I (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0055", "es": "$zoom13;Disparo único II (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0056", "es": "$zoom13;Disparo único III (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0057", "es": "$zoom13;Disparo único IV (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0058", "es": "$zoom13;Disparo único V (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0059", "es": "$zoom13;Disparo único VI (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0060", "es": "$zoom13;Disparo único VII (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0061", "es": "$zoom13;Disparo único VIII (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0062", "es": "$zoom13;Disparo único IX (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0063", "es": "$zoom13;Fuego rápido I (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0064", "es": "$zoom13;Fuego rápido II (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0065", "es": "$zoom13;Fuego rápido III (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0066", "es": "$zoom13;Fuego rápido IV (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0067", "es": "$zoom13;Fuego rápido V (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0068", "es": "$zoom13;Fuego rápido VI (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0069", "es": "$zoom13;Fuego rápido VII (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0070", "es": "$zoom13;Fuego rápido VIII (Perforación)"}
+{"key": "0/model/map/en/E2_SYD01.sbl#0071", "es": "$zoom13;Fuego rápido: Final (Perforación)"}

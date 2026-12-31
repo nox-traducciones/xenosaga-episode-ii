@@ -15,19 +15,19 @@ Todavía no hay una versión para descargar.
 <!-- loc:progress -->
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Interfaz | 691 | 462 | 66,9 % |
-| Objetos y equipo | 790 | 534 | 67,6 % |
+| Interfaz | 691 | 691 | 100,0 % |
+| Objetos y equipo | 790 | 790 | 100,0 % |
 | Criaturas | 123 | 123 | 100,0 % |
 | Lugares | 79 | 79 | 100,0 % |
-| Historia | 3.111 | 673 | 21,6 % |
-| Secundarias | 538 | 393 | 73,0 % |
+| Historia | 3.111 | 1.973 | 63,4 % |
+| Secundarias | 538 | 538 | 100,0 % |
 
 **Propio de este juego**
 
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Campo | 5.027 | 343 | 6,8 % |
-| Combate | 1.830 | 784 | 42,8 % |
+| Campo | 5.027 | 990 | 19,7 % |
+| Combate | 1.828 | 1.828 | 100,0 % |
 <!-- /loc:progress -->
 
 ## Documentación

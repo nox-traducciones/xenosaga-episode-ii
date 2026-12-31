@@ -1,3 +1,30 @@
+{"key": "0/model/map/en/E2_EXC10.sbl#0000", "es": "$zoom15;$colc0c0c0;¡No están nada mal!\n¡Me impresionan!●"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0001", "es": "$zoom15;$colc0c0c0;¿Qué tal? ¿Quieren jugar a algo\nque ponga a prueba nuestro valor?●"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0002", "es": "$zoom15;$col7AF9FB;¡Me quedaré aquí sentado mientras\nuno de ustedes me ataca! Si no puede\nvencerme de un golpe, entonces le\ntocará quedarse sin defensa.●"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0003", "es": "$zoom15;$col7AF9FB;¡Bueno, empiecen cuando quieran!\n¡Vamos a divertirnos!●"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0005", "es": "$zoom13;Recarga >> Magna"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0006", "es": "$zoom13;Recarga >> Hemorragia"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0007", "es": "$zoom13;Recarga >> Kreuz"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0008", "es": "$zoom15;$col7AF9FB;¡El bloqueo desapareció!$colc0c0c0;"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0009", "es": "$zoom15;$col7AF9FB;¡Se abre la puerta a la ruina!"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0010", "es": "$zoom13;Memoria del tiempo"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0011", "es": "$zoom13;Disparo Magna (Perforación)"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0012", "es": "$zoom13;Disparo hemorrágico (Perforación/Veneno de EP L)"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0013", "es": "$zoom13;Disparo Kreuz (Perforación/Atadura H)"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0014", "es": "$zoom13;Ragnarok (Fuego)"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0015", "es": "$zoom15;$colc0c0c0;El destino es ineludible."}
+{"key": "0/model/map/en/E2_EXC10.sbl#0016", "es": "$zoom13;Abrazo (Golpe)"}
 {"key": "0/model/map/en/E2_EXC10.sbl#0017", "es": "$zoom13;Rapidez"}
 {"key": "0/model/map/en/E2_EXC10.sbl#0018", "es": "$zoom13;Nivel de seguridad"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0019", "es": "$zoom15;$col7AF9FB;¡Ahora es impenetrable por el frente!$colc0c0c0;"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0020", "es": "$zoom13;Bloqueo inquebrantable"}
 {"key": "0/model/map/en/E2_EXC10.sbl#0021", "es": "$zoom13;Impulso 1"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0022", "es": "$zoom15;$col7AF9FB;¡Imitó los parámetros del objetivo\nde mayor nivel!$colc0c0c0;"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0023", "es": "$zoom13;Estigma (Perforación)"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0024", "es": "$zoom13;Flecha ineludible: Disparo 1 (Perforación/Red. resistencia L)"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0025", "es": "$zoom13;Flecha ineludible: Disparo 2 (Perforación/Debilidad L)"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0026", "es": "$zoom13;Flecha ineludible: Disparo 3 (Perforación/Lentitud L)"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0027", "es": "$zoom13;Flecha ineludible: Final (Perforación)"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0028", "es": "$zoom13;Puerta de Pandora"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0029", "es": "$zoom13;La maldición del cero (Veneno L)"}
+{"key": "0/model/map/en/E2_EXC10.sbl#0030", "es": "$zoom13;Condiciones de invencibilidad"}

@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "status": "translation",
  "stage": "Piloto",
  "version": null,
- "lines": 12189,
- "done": 3391,
+ "lines": 12187,
+ "done": 7012,
  "sections": [
   {
    "name": "Interfaz",
    "lines": 691,
-   "done": 462,
+   "done": 691,
    "common": true
   },
   {
    "name": "Objetos y equipo",
    "lines": 790,
-   "done": 534,
+   "done": 790,
    "common": true
   },
   {
@@ -33,25 +33,25 @@
   {
    "name": "Historia",
    "lines": 3111,
-   "done": 673,
+   "done": 1973,
    "common": true
   },
   {
    "name": "Secundarias",
    "lines": 538,
-   "done": 393,
+   "done": 538,
    "common": true
   },
   {
    "name": "Campo",
    "lines": 5027,
-   "done": 343,
+   "done": 990,
    "common": false
   },
   {
    "name": "Combate",
-   "lines": 1830,
-   "done": 784,
+   "lines": 1828,
+   "done": 1828,
    "common": false
   }
  ],
@@ -72,7 +72,7 @@
    "n": 2,
    "name": "Inventario y costo",
    "state": "done",
-   "note": "12.189 líneas"
+   "note": "12.187 líneas"
   },
   {
    "n": 3,
@@ -96,7 +96,7 @@
    "n": 6,
    "name": "Traducción",
    "state": "in_progress",
-   "note": "27,8 %"
+   "note": "57,5 %"
   },
   {
    "n": 7,

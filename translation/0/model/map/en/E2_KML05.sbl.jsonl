@@ -1,1 +1,20 @@
+{"key": "0/model/map/en/E2_KML05.sbl#0000", "es": "$zoom13;Proyectil U-TIC de 5,66mm (Perforación)"}
+{"key": "0/model/map/en/E2_KML05.sbl#0001", "es": "$zoom13;Hyams M87R (Perforación)"}
+{"key": "0/model/map/en/E2_KML05.sbl#0002", "es": "$zoom13;Proyectil EAP (Láser)"}
+{"key": "0/model/map/en/E2_KML05.sbl#0003", "es": "$zoom13;Toque venenoso (Golpe/Veneno L)"}
+{"key": "0/model/map/en/E2_KML05.sbl#0004", "es": "$zoom13;Polvo Hedro (Golpe/Veneno L)"}
+{"key": "0/model/map/en/E2_KML05.sbl#0005", "es": "$zoom13;Combo de toque venenoso (Golpe/Veneno L)"}
 {"key": "0/model/map/en/E2_KML05.sbl#0006", "es": "$zoom13;Rapidez"}
+{"key": "0/model/map/en/E2_KML05.sbl#0007", "es": "$col808080;Veo que ya te vas acostumbrando a los combates.\nAhora te explicaré los comandos del menú.●"}
+{"key": "0/model/map/en/E2_KML05.sbl#0008", "es": "$col7AF9FB;【ACOPIO】\n$col808080;Suma uno a tu Barra de Acopio. Así.●"}
+{"key": "0/model/map/en/E2_KML05.sbl#0009", "es": "$col808080;Con Acopio puedes añadir ataques extra tras los\nbásicos. La Barra de Acopio llega hasta tres,\nasí que puedes hacer un ataque de cinco golpes\ncomo &01&02&03&03&03.●"}
+{"key": "0/model/map/en/E2_KML05.sbl#0010", "es": "$col808080;Con los ataques extra de Acopio podrás mandar al\nenemigo de la Ruptura al Aire o al Suelo\nsin usar el Impulso.●"}
+{"key": "0/model/map/en/E2_KML05.sbl#0011", "es": "$col7AF9FB;【DOBLE】\n$col808080;Los ataques dobles son ataques especiales que\ndos personajes hacen en conjunto.●"}
+{"key": "0/model/map/en/E2_KML05.sbl#0012", "es": "$col808080;Ahora no se puede usar el comando. Hay que\ncumplir ciertas condiciones para usarlo.●"}
+{"key": "0/model/map/en/E2_KML05.sbl#0013", "es": "$col808080;Ahora ya se puede elegir. Se puede usar cuando el\npersonaje actual y el que usa el Impulso han\naprendido un ataque doble. ●"}
+{"key": "0/model/map/en/E2_KML05.sbl#0014", "es": "$col808080;Parece que podemos usar un ataque doble llamado\nFilo de hielo. Pero para usarlo hay que cumplir\notra condición.●"}
+{"key": "0/model/map/en/E2_KML05.sbl#0015", "es": "$col808080;A la derecha de Filo de hielo aparece el número 2.\nEs el costo de Acopio, y los dos personajes\nnecesitan gastar esa cantidad.●"}
+{"key": "0/model/map/en/E2_KML05.sbl#0016", "es": "$col808080;Cada ataque doble solo se puede usar una vez por\ncombate. Ahora solo estamos el capitán Uzuki y yo,\nasí que Filo de hielo se puede usar una sola vez.●"}
+{"key": "0/model/map/en/E2_KML05.sbl#0017", "es": "$col808080;Usé el Impulso en el turno del capitán Uzuki,\npero el ataque doble también se puede usar\nen la situación contraria.●"}
+{"key": "0/model/map/en/E2_KML05.sbl#0018", "es": "$col808080;El capitán Uzuki usó el Impulso en mi turno,\npero el ataque doble también se puede usar\nen la situación contraria.●"}
+{"key": "0/model/map/en/E2_KML05.sbl#0019", "es": "$col808080;Aquí termina la explicación de los combates. Lo\ndemás es práctica. Llenaré la Barra de Impulso y la\nBarra de Acopio al máximo, así que buena suerte.●"}

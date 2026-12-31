@@ -61,7 +61,7 @@ def excluded(key, item):
     en = (item or {}).get('en') or (item or {}).get('src') or ''
     if 'yosikawa/' in key and (RESERVE.search(en) or not re.search('[A-Za-z]', re.sub(r'\$[^;]*;|%P', '', en))):
         return True
-    return 'xxxxxxxxxx' in en
+    return 'xxxxxxxxxx' in en or en in ('faceA', 'faceB')  # nombres internos de caras
 
 
 @lru_cache(None)
@@ -98,6 +98,38 @@ ACCEPTED = [
     ("vosotros", "nombres#0065"),  # lo mismo
     ("glosario", "0/yosikawa/MainMenu.txd#0210"),  # el resultado de la opción: «Búsqueda de partida completada»
     ("glosario", "0/yosikawa/MainMenu.txd#0424"),  # «Equipa habilidades»: la frase usa el verbo
+    ("vosotros", "nombres#0141"),  # nombre propio: Enid
+    ("vosotros", "nombres#0214"),  # nombre propio: Chad
+    ("vosotros", "nombres#0215"),  # nombre propio: Wilfred
+    ("glosario", "nombres#0283"),  # «Question 1x», no «Question 1»
+    ("glosario", "nombres#0284"),  # «Question 1x», no «Question 1»
+    ("glosario", "nombres#0285"),  # «Question 1x», no «Question 1»
+    ("glosario", "nombres#0286"),  # «Question 1x», no «Question 1»
+    ("glosario", "nombres#0287"),  # «Question 1x», no «Question 1»
+    ("glosario", "nombres#0288"),  # «Question 1x», no «Question 1»
+    ("glosario", "nombres#0289"),  # «Question 1x», no «Question 1»
+    ("glosario", "nombres#0290"),  # «Question 1x», no «Question 1»
+    ("glosario", "nombres#0291"),  # «Question 1x», no «Question 1»
+    ("glosario", "nombres#0292"),  # «Question 1x», no «Question 1»
+    ("regional", "0/yamamoto/batdat.us#12-028-d"),  # «tía», el parentesco
+    ("glosario", "0/yamamoto/batdat.us#13-015-d"),  # «Sword dance», no «Aura Sword»
+    ("glosario", "exe/memoria#a831c8"),  # «ranuras 1 y 2 de MEMORY CARD», por los bytes
+    ("glosario", "exe/memoria#a832d8"),  # lo mismo
+    ("glosario", "0/cf/en/sc8031.sbl#0028"),  # «chaos of war», la palabra común
+    ("glosario", "0/iwase/QuestMes.txt#024-MesIPG"),  # «lift» no es un ascensor
+    ("glosario", "0/iwase/QuestMes.txt#036-MesIPG"),  # el nombre dentro de una frase, no el rótulo
+    ("glosario", "0/iwase/QuestMes.txt#036-MesFLD"),  # el nombre dentro de una frase, no el rótulo
+    ("glosario", "0/iwase/QuestMes.txt#036-UkunSCD"),  # el nombre dentro de una frase, no el rótulo
+    ("glosario", "0/iwase/Treasure.txt#003-Item"),  # forma corta del glosario (20 bytes)
+    ("glosario", "0/iwase/Treasure.txt#007-Item"),  # forma corta del glosario (20 bytes)
+    ("glosario", "0/iwase/Treasure.txt#008-Item"),  # forma corta del glosario (20 bytes)
+    ("glosario", "0/iwase/Treasure.txt#013-Item"),  # forma corta del glosario (20 bytes)
+    ("glosario", "0/iwase/Treasure.txt#014-Item"),  # forma corta del glosario (20 bytes)
+    ("glosario", "0/iwase/Treasure.txt#016-Item"),  # forma corta del glosario (20 bytes)
+    ("glosario", "img/rotulos-controles#04"),  # abreviado por el ancho (T-3)
+    ("glosario", "img/rotulos-titulos#18"),  # lo mismo: «Hab.»
+    ("glosario", "img/rotulos-combate#12"),  # lo mismo: «Bloq. de Ruptura»
+    ("vosotros", "img/rotulos-titulos#28"),  # «UNID.», de UNIDAD
 ]
 
 
