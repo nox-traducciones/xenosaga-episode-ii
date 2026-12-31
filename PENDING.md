@@ -12,7 +12,7 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 
 ## Fichas
 
-- [ ] `0/cf/en/sc8054.sbl`, `0/cf/en/sc8060.sbl`, `0/cf/en/sc8062.sbl`, `2/movie/en/s090410.txt` (perfilador, E-30): tratos que dependen de la historia. Se deciden al traducir cada escena, con el japonés; aquí no se explican.
+- [ ] `0/cf/en/sc8054.sbl`, `0/cf/en/sc8060.sbl`, `0/cf/en/sc8062.sbl`, `2/movie/en/s090410.txt` (perfilador, E-30): tratos que dependen de la historia. Ya tienen solución provisional, tomada de la escena y del japonés: tú en `sc8060` y `s090410`; en `sc8062`, tú, salvo `#0012`, `#0014` y `#0041`, de usted. Se confirman en el juego.
 - [ ] `0/cf/en/sc2560.sbl#0098` (perfilador, E-23): «It's tee time!» y su réplica (#0117): juego de palabras, se resuelven juntas.
 
 ## Para la prueba en el juego
@@ -48,3 +48,13 @@ Se deciden al ver la pantalla.
 - [ ] `0/cf/en/sc1520.sbl#0057`, `#0070`, `#0082` (traductor, E-40): le hablan a una mujer, como en los dos originales. En el juego, ver si salen también con un hombre al frente del grupo.
 - [ ] `0/iwase/QuestMes.txt#034-MesFLD` (traductor, E-61): el original escribe distinto el nombre de Emelia que en el resto de la misión; se unificó.
 - [ ] Para ver en el juego (T-3), lotes 002 y 003: rótulos abreviados por el ancho («predeterm.», «Palanca analógica izq.», «Hab.», «UNID.», «Bloq. de Ruptura»); `img/rotulos-combate#10`, «ESPALDA» (*BACK*): si es retroceder, sería «ATRÁS»; `exe/disco#2b7950`, «△ botón: omitir y continuar», con el orden del original por los códigos; `exe/menu#68d4c0`, «Obtienes: », y lo que el juego pone detrás; avisos de la tarjeta al límite de bytes (`exe/memoria#a83228`, `#a83280`, `#a83390`); nombres de quien habla largos (`nombres#0151`, `#0356` a `#0358`); descripciones de más de 540 de ancho (`batdat.us#12-051-d`, `#14-020-d`); la tabla de números de `E2_KML03.sbl#0019`; los renglones de `Treasure.txt` y `QuestMes.txt`.
+- [ ] `2/movie/en/EP07.txt#0032` (delicadas, E-23): «...weaver of the eternal circle of Zarathustra.» → «...a ti, que tejes el círculo eterno de Zaratustra.». No encontré que sea una cita literal: alude al eterno retorno de *Así habló Zaratustra*, de Nietzsche. Con la grafía asentada en español, la alusión se reconoce, y «a ti, que tejes» no marca el género de a quien le habla. El nombre no está en el japonés ni en el glosario. Alternativa: «Zarathustra», como en inglés, si se prefiere tratarlo como nombre propio del juego.
+- [ ] `0/cf/en/sc8063.sbl#0011`, `#0012`, `2/movie/en/s100110.txt#0030` a `#0036` (traductor, E-22): sin hablante conocido; llevan la voz de Mary, por el dialecto del japonés. También sin hablante: `sc8073.sbl#0017`, `s080900.txt#0146` a `#0148` y `s100110.txt#0009`. Se ve en el juego.
+- [ ] `2/movie/en/s050400.txt#0024`, `s090600.txt#0044`, `s100700.txt#0031` (revisor, E-1): el inglés y el japonés dicen cosas distintas; queda el inglés.
+- [ ] `1/movie/en/s040100.txt#0009` (revisor, E-1): «¿La estás viendo?»: no se sabe qué se mira. Alternativa: «¿Lo estás viendo?». Se ve en el juego.
+- [ ] `2/movie/en/s080900.txt#0093` (orquestador, E-1): «You did this to them for that?» → «¿Para eso les hizo esto?», dirigido a una sola persona, como la línea anterior.
+- [ ] `0/cf/en/sc1550.sbl#0034` a `#0041` (revisor, E-30): Hirad trata de usted, y de tú solo a Shion. En el juego, ver si esa conversación sale también con Shion al frente del grupo.
+- [ ] `0/cf/en/sc1560.sbl#0186` a `#0196` (revisor, E-30): Tess tutea a Jin, según la tabla de secundarios; en japonés le habla con cortesía. Alternativa: usted.
+- [ ] `0/cf/en/sc1560.sbl#0084`, `#0160` (revisor, E-30): respuestas sin hablante, de tú y de usted. Se ve en el juego quién las dice.
+- [ ] `characters/secundarios.md`, Enrico (revisor, E-40): género «pendiente», pero `sc1540.sbl#0075` y `#0080` lo llaman «this man». Propuesta: masculino.
+- [ ] `0/cf/en/sc1530.sbl#0027` a `#0056` (revisor, E-61): *designer* → «escultor», como en la misión. En `sc4060.sbl` el original dice *architect*, al parecer de la misma persona. Se decide al traducir ese guion.

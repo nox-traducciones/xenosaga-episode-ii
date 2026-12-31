@@ -19,14 +19,14 @@ Todavía no hay una versión para descargar.
 | Objetos y equipo | 790 | 790 | 100,0 % |
 | Criaturas | 123 | 123 | 100,0 % |
 | Lugares | 79 | 79 | 100,0 % |
-| Historia | 3.111 | 1.973 | 63,4 % |
+| Historia | 3.111 | 3.111 | 100,0 % |
 | Secundarias | 538 | 538 | 100,0 % |
 
 **Propio de este juego**
 
 | Sección | Líneas | Traducidas | Avance |
 |---|---:|---:|---:|
-| Campo | 5.027 | 990 | 19,7 % |
+| Campo | 5.027 | 1.523 | 30,3 % |
 | Combate | 1.828 | 1.828 | 100,0 % |
 <!-- /loc:progress -->
 
