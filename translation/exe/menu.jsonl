@@ -1,5 +1,67 @@
+{"key": "exe/menu#69d530", "es": "Mapa"}
+{"key": "exe/menu#69d548", "es": "Extra"}
+{"key": "exe/menu#69d610", "es": "Nivel"}
 {"key": "exe/menu#69d618", "es": "Clase"}
+{"key": "exe/menu#69d620", "es": "Lista"}
+{"key": "exe/menu#69d628", "es": "Cant."}
+{"key": "exe/menu#69d630", "es": "EP"}
+{"key": "exe/menu#69d638", "es": "Pot."}
+{"key": "exe/menu#69d640", "es": "Fue."}
+{"key": "exe/menu#69d648", "es": "Bli."}
+{"key": "exe/menu#69d650", "es": "Vit."}
+{"key": "exe/menu#69d658", "es": "Des."}
+{"key": "exe/menu#69d660", "es": "Eva."}
+{"key": "exe/menu#69d668", "es": "Agi."}
+{"key": "exe/menu#69d670", "es": "Atq. E"}
+{"key": "exe/menu#69d678", "es": "Def. E"}
+{"key": "exe/menu#69d688", "es": "Sig. Nv."}
+{"key": "exe/menu#68aa10", "es": "Exp. total"}
 {"key": "exe/menu#69d690", "es": "Equipar"}
+{"key": "exe/menu#68aa20", "es": "Categoría"}
+{"key": "exe/menu#69d698", "es": "Ordenar"}
+{"key": "exe/menu#68aa30", "es": "Ataque normal"}
 {"key": "exe/menu#68aa40", "es": "Un enemigo"}
+{"key": "exe/menu#68aa50", "es": "Comando"}
+{"key": "exe/menu#68aa70", "es": "Ataque especial"}
+{"key": "exe/menu#68aa88", "es": "Doble"}
+{"key": "exe/menu#68aa98", "es": "Carga"}
+{"key": "exe/menu#68aaa8", "es": "Pareja"}
+{"key": "exe/menu#69d6a0", "es": "Nombre"}
+{"key": "exe/menu#68aab8", "es": "Detalles"}
+{"key": "exe/menu#69d6b0", "es": "Comando"}
+{"key": "exe/menu#69d6b8", "es": "Objetivo"}
+{"key": "exe/menu#69d6c0", "es": "Zona"}
+{"key": "exe/menu#69d6c8", "es": "Tipo"}
+{"key": "exe/menu#69d6d0", "es": "Alcance"}
+{"key": "exe/menu#68aad8", "es": "Atributo"}
+{"key": "exe/menu#68aae8", "es": "Condición"}
+{"key": "exe/menu#69d6d8", "es": "Efecto"}
+{"key": "exe/menu#69d6f0", "es": "Pareja"}
+{"key": "exe/menu#69d6f8", "es": "Copiloto"}
 {"key": "exe/menu#69d700", "es": "Ninguno"}
+{"key": "exe/menu#69d708", "es": "Carga"}
+{"key": "exe/menu#68aaf8", "es": "Nv. de clase"}
+{"key": "exe/menu#69d710", "es": "Pts.C :"}
+{"key": "exe/menu#68ab08", "es": "Hab. aprend. :"}
+{"key": "exe/menu#69d718", "es": "Pts.H :"}
+{"key": "exe/menu#68ab18", "es": "Licencia"}
+{"key": "exe/menu#69d720", "es": "Pts.C"}
+{"key": "exe/menu#69d728", "es": "Pts.H"}
+{"key": "exe/menu#69d730", "es": "Ruta"}
+{"key": "exe/menu#69d738", "es": "PASE"}
+{"key": "exe/menu#68ab28", "es": "Configuración"}
+{"key": "exe/menu#68ab38", "es": "Instrucciones"}
+{"key": "exe/menu#68ab48", "es": "Control"}
+{"key": "exe/menu#69d740", "es": "Tiempo"}
 {"key": "exe/menu#69d748", "es": "Canaan"}
+{"key": "exe/menu#69da58", "es": "/ Nv. "}
+{"key": "exe/menu#69da60", "es": "Tiempo /"}
+{"key": "exe/menu#69da70", "es": "SIN DATOS"}
+{"key": "exe/menu#68b678", "es": "Guardando..."}
+{"key": "exe/menu#68b688", "es": "Elegir"}
+{"key": "exe/menu#68b800", "es": "Configuración"}
+{"key": "exe/menu#68d430", "es": "No hay objetos para vender."}
+{"key": "exe/menu#68d3d8", "es": "Deuda restante: "}
+{"key": "exe/menu#68d4c0", "es": "Obtienes: "}
+{"key": "exe/menu#69dd00", "es": ":Vender"}
+{"key": "exe/menu#69dd08", "es": ":Cerrar"}

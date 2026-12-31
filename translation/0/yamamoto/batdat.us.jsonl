@@ -594,64 +594,320 @@
 {"key": "0/yamamoto/batdat.us#11-019-n", "es": "Llave secreta 20"}
 {"key": "0/yamamoto/batdat.us#11-019-d", "es": "Llave que abre la habilidad Más habilidad 10\n(Nv. 3, Clase H)."}
 {"key": "0/yamamoto/batdat.us#11-020-n", "es": "Llave secreta 21"}
+{"key": "0/yamamoto/batdat.us#11-020-d", "es": "Llave que abre la habilidad Más experiencia 10\n(Nv. 3, Clase H)."}
+{"key": "0/yamamoto/batdat.us#11-021-n", "es": "Llave secreta 22"}
+{"key": "0/yamamoto/batdat.us#11-021-d", "es": "Llave que abre la habilidad Impulso en combo\n(Nv. 3, Clase H)."}
+{"key": "0/yamamoto/batdat.us#11-022-n", "es": "Llave secreta 23"}
+{"key": "0/yamamoto/batdat.us#11-022-d", "es": "Llave que abre la habilidad EP a la mitad\n(Nv. 3, Clase H)."}
+{"key": "0/yamamoto/batdat.us#11-023-n", "es": "Llave secreta 24"}
+{"key": "0/yamamoto/batdat.us#11-023-d", "es": "Llave que abre la habilidad Maldición\n(Nv. 4, Clase A)."}
+{"key": "0/yamamoto/batdat.us#11-024-n", "es": "Llave secreta 25"}
+{"key": "0/yamamoto/batdat.us#11-024-d", "es": "Llave que abre la habilidad Concentración 2\n(Nv. 4, Clase B)."}
+{"key": "0/yamamoto/batdat.us#11-025-n", "es": "Llave secreta 26"}
+{"key": "0/yamamoto/batdat.us#11-025-d", "es": "Llave que abre la habilidad Sobrecarga\n(Nv. 4, Clase C)."}
+{"key": "0/yamamoto/batdat.us#11-026-n", "es": "Llave secreta 27"}
+{"key": "0/yamamoto/batdat.us#11-026-d", "es": "Llave que abre la habilidad Estado doble\n(Nv. 4, Clase C)."}
+{"key": "0/yamamoto/batdat.us#11-027-n", "es": "Llave secreta 28"}
+{"key": "0/yamamoto/batdat.us#11-027-d", "es": "Llave que abre la habilidad Mejor aliado\n(Nv. 4, Clase D)."}
+{"key": "0/yamamoto/batdat.us#11-028-n", "es": "Llave secreta 29"}
+{"key": "0/yamamoto/batdat.us#11-028-d", "es": "Llave que abre la habilidad Más habilidad 15\n(Nv. 4, Clase D)."}
+{"key": "0/yamamoto/batdat.us#11-029-n", "es": "Llave secreta 30"}
+{"key": "0/yamamoto/batdat.us#11-029-d", "es": "Llave que abre la habilidad Más experiencia 15\n(Nv. 4, Clase D)."}
+{"key": "0/yamamoto/batdat.us#11-030-n", "es": "Llave secreta 31"}
+{"key": "0/yamamoto/batdat.us#11-030-d", "es": "Llave que abre la habilidad Rebote\n(Nv. 4, Clase D)."}
+{"key": "0/yamamoto/batdat.us#12-000-n", "es": "Decodificador 01"}
+{"key": "0/yamamoto/batdat.us#12-000-d", "es": "Decodificador para abrir la Segment Address n.º 01."}
+{"key": "0/yamamoto/batdat.us#12-001-n", "es": "Decodificador 02"}
+{"key": "0/yamamoto/batdat.us#12-001-d", "es": "Decodificador para abrir la Segment Address n.º 02."}
+{"key": "0/yamamoto/batdat.us#12-002-n", "es": "Decodificador 03"}
+{"key": "0/yamamoto/batdat.us#12-002-d", "es": "Decodificador para abrir la Segment Address n.º 03."}
+{"key": "0/yamamoto/batdat.us#12-003-n", "es": "Decodificador 04"}
+{"key": "0/yamamoto/batdat.us#12-003-d", "es": "Decodificador para abrir la Segment Address n.º 04."}
+{"key": "0/yamamoto/batdat.us#12-004-n", "es": "Decodificador 05"}
+{"key": "0/yamamoto/batdat.us#12-004-d", "es": "Decodificador para abrir la Segment Address n.º 05."}
+{"key": "0/yamamoto/batdat.us#12-005-n", "es": "Decodificador 06"}
+{"key": "0/yamamoto/batdat.us#12-005-d", "es": "Decodificador para abrir la Segment Address n.º 06."}
+{"key": "0/yamamoto/batdat.us#12-006-n", "es": "Decodificador 07"}
+{"key": "0/yamamoto/batdat.us#12-006-d", "es": "Decodificador para abrir la Segment Address n.º 07."}
+{"key": "0/yamamoto/batdat.us#12-007-n", "es": "Decodificador 08"}
+{"key": "0/yamamoto/batdat.us#12-007-d", "es": "Decodificador para abrir la Segment Address n.º 08."}
+{"key": "0/yamamoto/batdat.us#12-008-n", "es": "Decodificador 09"}
+{"key": "0/yamamoto/batdat.us#12-008-d", "es": "Decodificador para abrir la Segment Address n.º 09."}
+{"key": "0/yamamoto/batdat.us#12-009-n", "es": "Decodificador 10"}
+{"key": "0/yamamoto/batdat.us#12-009-d", "es": "Decodificador para abrir la Segment Address n.º 10."}
+{"key": "0/yamamoto/batdat.us#12-010-n", "es": "Decodificador 11"}
+{"key": "0/yamamoto/batdat.us#12-010-d", "es": "Decodificador para abrir la Segment Address n.º 11."}
+{"key": "0/yamamoto/batdat.us#12-011-n", "es": "Decodificador 12"}
+{"key": "0/yamamoto/batdat.us#12-011-d", "es": "Decodificador para abrir la Segment Address n.º 12."}
+{"key": "0/yamamoto/batdat.us#12-012-n", "es": "Decodificador 13"}
+{"key": "0/yamamoto/batdat.us#12-012-d", "es": "Decodificador para abrir la Segment Address n.º 13."}
+{"key": "0/yamamoto/batdat.us#12-013-n", "es": "Decodificador 14"}
+{"key": "0/yamamoto/batdat.us#12-013-d", "es": "Decodificador para abrir la Segment Address n.º 14."}
+{"key": "0/yamamoto/batdat.us#12-014-n", "es": "Decodificador 15"}
+{"key": "0/yamamoto/batdat.us#12-014-d", "es": "Decodificador para abrir la Segment Address n.º 15."}
+{"key": "0/yamamoto/batdat.us#12-015-n", "es": "Decodificador 16"}
+{"key": "0/yamamoto/batdat.us#12-015-d", "es": "Decodificador para abrir la Segment Address n.º 16."}
+{"key": "0/yamamoto/batdat.us#12-016-n", "es": "Decodificador 17"}
+{"key": "0/yamamoto/batdat.us#12-016-d", "es": "Decodificador para abrir la Segment Address n.º 17."}
+{"key": "0/yamamoto/batdat.us#12-017-n", "es": "Decodificador 18"}
+{"key": "0/yamamoto/batdat.us#12-017-d", "es": "Decodificador para abrir la Segment Address n.º 18."}
+{"key": "0/yamamoto/batdat.us#12-018-n", "es": "Carta de amor"}
+{"key": "0/yamamoto/batdat.us#12-018-d", "es": "Carta de amor de Jacqueline para Sidney."}
+{"key": "0/yamamoto/batdat.us#12-019-n", "es": "Pista de ZAZA 1"}
+{"key": "0/yamamoto/batdat.us#12-019-d", "es": "Nota que dejó ZAZA, el robot del Elsa,\ncon el número 2 escrito."}
+{"key": "0/yamamoto/batdat.us#12-020-n", "es": "Pista de ZAZA 2"}
+{"key": "0/yamamoto/batdat.us#12-020-d", "es": "Nota que dejó ZAZA, el robot del Elsa,\ncon el número 5 escrito."}
+{"key": "0/yamamoto/batdat.us#12-021-n", "es": "Pista de ZAZA 3"}
+{"key": "0/yamamoto/batdat.us#12-021-d", "es": "Nota que dejó ZAZA, el robot del Elsa,\ncon el número 8 escrito."}
+{"key": "0/yamamoto/batdat.us#12-022-n", "es": "Pista de ZAZA 4"}
+{"key": "0/yamamoto/batdat.us#12-022-d", "es": "Nota que dejó ZAZA, el robot del Elsa,\ncon el número 7 escrito."}
+{"key": "0/yamamoto/batdat.us#12-023-n", "es": "Pista de ZAZA 5"}
+{"key": "0/yamamoto/batdat.us#12-023-d", "es": "Nota que dejó ZAZA, el robot del Elsa,\ncon el número 6 escrito."}
+{"key": "0/yamamoto/batdat.us#12-024-n", "es": "Pista de ZAZA 6"}
+{"key": "0/yamamoto/batdat.us#12-024-d", "es": "Nota que dejó ZAZA, el robot del Elsa,\ncon el número 4 escrito."}
+{"key": "0/yamamoto/batdat.us#12-025-n", "es": "Pista de ZAZA 7"}
+{"key": "0/yamamoto/batdat.us#12-025-d", "es": "Nota que dejó ZAZA, el robot del Elsa,\ncon el número 3 escrito."}
+{"key": "0/yamamoto/batdat.us#12-026-n", "es": "Carta de picas"}
+{"key": "0/yamamoto/batdat.us#12-026-d", "es": "Una carta en forma de pica que contiene\nun catálogo de venta por correo."}
+{"key": "0/yamamoto/batdat.us#12-027-n", "es": "Carta de corazones"}
+{"key": "0/yamamoto/batdat.us#12-027-d", "es": "Una carta en forma de corazón que contiene\ndocumentos de trabajo."}
+{"key": "0/yamamoto/batdat.us#12-028-n", "es": "Carta de tréboles"}
+{"key": "0/yamamoto/batdat.us#12-028-d", "es": "Una carta en forma de trébol que parece\nser de una sobrina a su tía."}
+{"key": "0/yamamoto/batdat.us#12-029-n", "es": "Carta de diamantes"}
+{"key": "0/yamamoto/batdat.us#12-029-d", "es": "Una carta en forma de diamante que parece describir\nlos días y las noches en Segunda Miltia."}
+{"key": "0/yamamoto/batdat.us#12-030-n", "es": "Llave de la instalación"}
+{"key": "0/yamamoto/batdat.us#12-030-d", "es": "Llave de la instalación de distribución eléctrica\nde Segunda Miltia."}
+{"key": "0/yamamoto/batdat.us#12-031-n", "es": "Zapatos de Stella"}
+{"key": "0/yamamoto/batdat.us#12-031-d", "es": "Zapatos de ballet de Stella."}
+{"key": "0/yamamoto/batdat.us#12-032-n", "es": "Horquilla de Stella"}
+{"key": "0/yamamoto/batdat.us#12-032-d", "es": "La horquilla de Stella de su última función."}
+{"key": "0/yamamoto/batdat.us#12-033-n", "es": "Corsé de Stella"}
+{"key": "0/yamamoto/batdat.us#12-033-d", "es": "El traje de escenario favorito de Stella."}
+{"key": "0/yamamoto/batdat.us#12-034-n", "es": "Llave del tanque de agua A"}
+{"key": "0/yamamoto/batdat.us#12-034-d", "es": "Llave del tanque de agua A del Servicio de Aguas\nde Segunda Miltia."}
+{"key": "0/yamamoto/batdat.us#12-035-n", "es": "Llave del tanque de agua B"}
+{"key": "0/yamamoto/batdat.us#12-035-d", "es": "Llave del tanque de agua B del Servicio de Aguas\nde Segunda Miltia."}
+{"key": "0/yamamoto/batdat.us#12-036-n", "es": "Semilla de primavera"}
+{"key": "0/yamamoto/batdat.us#12-036-d", "es": "Una semilla de flor de un azul radiante."}
+{"key": "0/yamamoto/batdat.us#12-037-n", "es": "Semilla de verano"}
+{"key": "0/yamamoto/batdat.us#12-037-d", "es": "Una semilla de flor hermosa."}
+{"key": "0/yamamoto/batdat.us#12-038-n", "es": "Semilla de otoño"}
+{"key": "0/yamamoto/batdat.us#12-038-d", "es": "La semilla de una flor desconocida."}
+{"key": "0/yamamoto/batdat.us#12-039-n", "es": "Semilla de invierno"}
+{"key": "0/yamamoto/batdat.us#12-039-d", "es": "Una semilla de flor que emana un aura sospechosa."}
+{"key": "0/yamamoto/batdat.us#12-040-n", "es": "Batería potente"}
+{"key": "0/yamamoto/batdat.us#12-040-d", "es": "Una batería recargable hecha por Vector Industries."}
+{"key": "0/yamamoto/batdat.us#12-041-n", "es": "Secuenciador A"}
+{"key": "0/yamamoto/batdat.us#12-041-d", "es": "Llave para desbloquear el Dispositivo Prohibido verde."}
+{"key": "0/yamamoto/batdat.us#12-042-n", "es": "Secuenciador B"}
+{"key": "0/yamamoto/batdat.us#12-042-d", "es": "Llave para desbloquear el Dispositivo Prohibido amarillo."}
+{"key": "0/yamamoto/batdat.us#12-043-n", "es": "Secuenciador C"}
+{"key": "0/yamamoto/batdat.us#12-043-d", "es": "Llave para desbloquear el Dispositivo Prohibido rojo."}
+{"key": "0/yamamoto/batdat.us#12-044-n", "es": "Secuenciador D"}
+{"key": "0/yamamoto/batdat.us#12-044-d", "es": "Llave para desbloquear el último Dispositivo Prohibido."}
+{"key": "0/yamamoto/batdat.us#12-045-n", "es": "Anillo de bodas"}
+{"key": "0/yamamoto/batdat.us#12-045-d", "es": "Un anillo lleno de amor de Mickey para Mallory."}
+{"key": "0/yamamoto/batdat.us#12-046-n", "es": "Anillo de compromiso"}
+{"key": "0/yamamoto/batdat.us#12-046-d", "es": "Un anillo que alguien perdió."}
+{"key": "0/yamamoto/batdat.us#12-047-n", "es": "Hiperfertilizante"}
+{"key": "0/yamamoto/batdat.us#12-047-d", "es": "Fertilizante natural de Segunda Miltia que\nacelera el crecimiento de las plantas."}
+{"key": "0/yamamoto/batdat.us#12-048-n", "es": "Llave de la bóveda"}
+{"key": "0/yamamoto/batdat.us#12-048-d", "es": "Llave de la bóveda de Our Treasure con\nel número 0813 escrito."}
+{"key": "0/yamamoto/batdat.us#12-049-n", "es": "Caja secreta"}
+{"key": "0/yamamoto/batdat.us#12-049-d", "es": "Una caja con «Dominic» escrito encima y\nllena de recibos de compra de ratones."}
+{"key": "0/yamamoto/batdat.us#12-050-n", "es": "Receta de curry"}
+{"key": "0/yamamoto/batdat.us#12-050-d", "es": "La receta de curry definitiva de Chop."}
+{"key": "0/yamamoto/batdat.us#12-051-n", "es": "Oso de peluche"}
+{"key": "0/yamamoto/batdat.us#12-051-d", "es": "Oso de peluche que Maple recibió de su padre en su cumpleaños."}
+{"key": "0/yamamoto/batdat.us#12-052-n", "es": "Medallón de recuerdo"}
+{"key": "0/yamamoto/batdat.us#12-052-d", "es": "Medallón con una foto de Kate y Rod."}
+{"key": "0/yamamoto/batdat.us#12-053-n", "es": "Caja de música"}
+{"key": "0/yamamoto/batdat.us#12-053-d", "es": "Una caja de música antigua con una melodía nostálgica."}
+{"key": "0/yamamoto/batdat.us#12-054-n", "es": "Guía de entretenimiento"}
+{"key": "0/yamamoto/batdat.us#12-054-d", "es": "Un documento antiguo de papel\nlleno de información sobre entretenimiento."}
+{"key": "0/yamamoto/batdat.us#12-055-n", "es": "Reglas de la alta sociedad"}
+{"key": "0/yamamoto/batdat.us#12-055-d", "es": "Un documento antiguo de papel\nlleno de reglas para vivir en la alta sociedad."}
+{"key": "0/yamamoto/batdat.us#12-056-n", "es": "Uniforme azul de sirvienta"}
+{"key": "0/yamamoto/batdat.us#12-056-d", "es": "Un lindo uniforme azul de mesera."}
+{"key": "0/yamamoto/batdat.us#12-057-n", "es": "Uniforme rosa de sirvienta"}
+{"key": "0/yamamoto/batdat.us#12-057-d", "es": "Un escandaloso uniforme rosa de mesera."}
+{"key": "0/yamamoto/batdat.us#12-058-n", "es": "Uniforme negro de sirvienta"}
+{"key": "0/yamamoto/batdat.us#12-058-d", "es": "Un cautivador uniforme negro de mesera."}
+{"key": "0/yamamoto/batdat.us#12-059-n", "es": "Uniforme aguamarina de sirvienta"}
+{"key": "0/yamamoto/batdat.us#12-059-d", "es": "Un inmaculado uniforme aguamarina de mesera."}
+{"key": "0/yamamoto/batdat.us#12-060-n", "es": "Plano de la estatua"}
+{"key": "0/yamamoto/batdat.us#12-060-d", "es": "Plano de la estatua de piedra de la Fundación\nque Janet buscaba."}
+{"key": "0/yamamoto/batdat.us#12-061-n", "es": "Libro rosa"}
+{"key": "0/yamamoto/batdat.us#12-061-d", "es": "Libro lleno de recuerdos de la adolescencia de Roy."}
+{"key": "0/yamamoto/batdat.us#12-062-n", "es": "Ficha de juego gratis"}
+{"key": "0/yamamoto/batdat.us#12-062-d", "es": "Participa en el juego de preguntas de la Fundación."}
+{"key": "0/yamamoto/batdat.us#12-063-n", "es": "Llave de la juguetería"}
+{"key": "0/yamamoto/batdat.us#12-063-d", "es": "Llave del almacén de Toy's Universe. Solo se usa una vez.\nEl código de acceso es «4949»."}
+{"key": "0/yamamoto/batdat.us#12-064-n", "es": "Estampa de Ojo Rojo"}
+{"key": "0/yamamoto/batdat.us#12-064-d", "es": "Estampa del pez gigante que arrasó\nlas playas de la Fundación."}
+{"key": "0/yamamoto/batdat.us#12-065-n", "es": "Partitura de Iron 4"}
+{"key": "0/yamamoto/batdat.us#12-065-d", "es": "Partitura del tema musical de Iron 4\ncompuesto por Margoyles."}
+{"key": "0/yamamoto/batdat.us#12-066-n", "es": "Código de desbloqueo"}
+{"key": "0/yamamoto/batdat.us#12-066-d", "es": "Código que revela el truco de la estatua de piedra de la\nFundación. Tiene escrito el número 3859."}
+{"key": "0/yamamoto/batdat.us#12-067-n", "es": "Llave de King"}
+{"key": "0/yamamoto/batdat.us#12-067-d", "es": "Llave del almacén secreto de King.\nTiene escrito el número 1857."}
+{"key": "0/yamamoto/batdat.us#12-068-n", "es": "Traje de baño geriátrico"}
+{"key": "0/yamamoto/batdat.us#12-068-d", "es": "Traje de baño de biofibras para no ahogarse.\n¡El estampado del robot en la espalda es genial!"}
+{"key": "0/yamamoto/batdat.us#12-069-n", "es": "Carta de Sidney"}
+{"key": "0/yamamoto/batdat.us#12-069-d", "es": "Una carta muy vergonzosa para Jacqueline."}
+{"key": "0/yamamoto/batdat.us#12-070-n", "es": "Pieza de robot: brazo derecho"}
+{"key": "0/yamamoto/batdat.us#12-070-d", "es": "El brazo derecho de un robot gigante.\n¡Lleva los dos brazos al profesor para una habilidad etérica!"}
+{"key": "0/yamamoto/batdat.us#12-071-n", "es": "Pieza de robot: brazo izquierdo"}
+{"key": "0/yamamoto/batdat.us#12-071-d", "es": "El brazo izquierdo de un robot gigante.\n¡Lleva los dos brazos al profesor para una habilidad etérica!"}
+{"key": "0/yamamoto/batdat.us#12-072-n", "es": "Pieza de robot: pierna derecha"}
+{"key": "0/yamamoto/batdat.us#12-072-d", "es": "La pierna derecha de un robot gigante.\n¡Lleva las dos piernas al profesor para una habilidad etérica!"}
+{"key": "0/yamamoto/batdat.us#12-073-n", "es": "Pieza de robot: pierna izquierda"}
+{"key": "0/yamamoto/batdat.us#12-073-d", "es": "La pierna izquierda de un robot gigante.\n¡Lleva las dos piernas al profesor para una habilidad etérica!"}
+{"key": "0/yamamoto/batdat.us#12-074-n", "es": "Pieza de robot: cabeza"}
+{"key": "0/yamamoto/batdat.us#12-074-d", "es": "La cabeza de un robot gigante.\n¡Llévala al profesor para una habilidad etérica!"}
+{"key": "0/yamamoto/batdat.us#12-075-n", "es": "Pieza de robot: torso"}
+{"key": "0/yamamoto/batdat.us#12-075-d", "es": "El torso de un robot gigante.\n¡Llévalo al profesor para una habilidad etérica!"}
 {"key": "0/yamamoto/batdat.us#12-076-n", "es": "Llave secreta 1"}
+{"key": "0/yamamoto/batdat.us#12-076-d", "es": "Llave que abre la habilidad Bolsillo psíquico\n(Nivel 1, Clase H)."}
 {"key": "0/yamamoto/batdat.us#12-077-n", "es": "Llave secreta 2"}
+{"key": "0/yamamoto/batdat.us#12-077-d", "es": "Llave que abre la habilidad Bonus de Ruptura 10\n(Nivel 1, Clase H)."}
 {"key": "0/yamamoto/batdat.us#12-078-n", "es": "Llave secreta 3"}
+{"key": "0/yamamoto/batdat.us#12-078-d", "es": "Llave que abre la habilidad Concentración 1\n(Nivel 1, Clase H)."}
 {"key": "0/yamamoto/batdat.us#12-079-n", "es": "Llave secreta 4"}
+{"key": "0/yamamoto/batdat.us#12-079-d", "es": "Llave que abre la habilidad Regen. de EP\n(Nivel 1, Clase H)."}
 {"key": "0/yamamoto/batdat.us#12-080-n", "es": "Llave secreta 5"}
+{"key": "0/yamamoto/batdat.us#12-080-d", "es": "Llave que abre la habilidad Acopio 1\n(Nivel 2, Clase D)."}
 {"key": "0/yamamoto/batdat.us#12-081-n", "es": "Llave secreta 6"}
+{"key": "0/yamamoto/batdat.us#12-081-d", "es": "Llave que abre la habilidad Raro+10\n(Nivel 2, Clase D)."}
 {"key": "0/yamamoto/batdat.us#12-082-n", "es": "Llave secreta 7"}
+{"key": "0/yamamoto/batdat.us#12-082-d", "es": "Llave que abre la habilidad Láser chatarra\n(Nivel 2, Clase F)."}
 {"key": "0/yamamoto/batdat.us#12-083-n", "es": "Llave secreta 8"}
+{"key": "0/yamamoto/batdat.us#12-083-d", "es": "Llave que abre la habilidad Impulso 1\n(Nivel 2, Clase H)."}
 {"key": "0/yamamoto/batdat.us#12-084-n", "es": "Llave secreta 9"}
+{"key": "0/yamamoto/batdat.us#12-084-d", "es": "Llave que abre la habilidad Paquete de expansión\n(Nivel 2, Clase H)."}
 {"key": "0/yamamoto/batdat.us#12-085-n", "es": "Llave secreta 10"}
+{"key": "0/yamamoto/batdat.us#12-085-d", "es": "Llave que abre la habilidad Paz interior\n(Nivel 2, Clase H)."}
 {"key": "0/yamamoto/batdat.us#12-086-n", "es": "Llave secreta 11"}
+{"key": "0/yamamoto/batdat.us#12-086-d", "es": "Llave que abre la habilidad Resistencia a estados 20\n(Nivel 2, Clase H)."}
 {"key": "0/yamamoto/batdat.us#12-087-n", "es": "Llave secreta 12"}
+{"key": "0/yamamoto/batdat.us#12-087-d", "es": "Llave que abre la habilidad Nivel de seguridad\n(Nivel 3, Clase A)."}
 {"key": "0/yamamoto/batdat.us#12-088-n", "es": "Llave secreta 13"}
+{"key": "0/yamamoto/batdat.us#12-088-d", "es": "Llave que abre la habilidad Límite ampliado\n(Nivel 3, Clase A)."}
 {"key": "0/yamamoto/batdat.us#12-089-n", "es": "Llave secreta 14"}
+{"key": "0/yamamoto/batdat.us#12-089-d", "es": "Llave que abre la habilidad Renovación rápida\n(Nivel 3, Clase C)."}
 {"key": "0/yamamoto/batdat.us#12-090-n", "es": "Llave secreta 15"}
+{"key": "0/yamamoto/batdat.us#12-090-d", "es": "Llave que abre la habilidad Última revancha\n(Nivel 3, Clase C)."}
 {"key": "0/yamamoto/batdat.us#12-091-n", "es": "Llave secreta 16"}
+{"key": "0/yamamoto/batdat.us#12-091-d", "es": "Llave que abre la habilidad Primer combo\n(Nivel 3, Clase E)."}
 {"key": "0/yamamoto/batdat.us#12-092-n", "es": "Llave secreta 17"}
+{"key": "0/yamamoto/batdat.us#12-092-d", "es": "Llave que abre la habilidad Bonus de Ruptura 15\n(Nivel 3, Clase F)."}
 {"key": "0/yamamoto/batdat.us#12-093-n", "es": "Llave secreta 18"}
+{"key": "0/yamamoto/batdat.us#12-093-d", "es": "Llave que abre la habilidad Raro+30\n(Nivel 3, Clase F)."}
 {"key": "0/yamamoto/batdat.us#12-094-n", "es": "Llave secreta 19"}
+{"key": "0/yamamoto/batdat.us#12-094-d", "es": "Llave que abre la habilidad Explosión de éter\n(Nivel 3, Clase G)."}
 {"key": "0/yamamoto/batdat.us#12-095-n", "es": "Llave secreta 20"}
+{"key": "0/yamamoto/batdat.us#12-095-d", "es": "Llave que abre la habilidad Más habilidad 10\n(Nivel 3, Clase H)."}
 {"key": "0/yamamoto/batdat.us#12-096-n", "es": "Llave secreta 21"}
+{"key": "0/yamamoto/batdat.us#12-096-d", "es": "Llave que abre la habilidad Más experiencia 10\n(Nivel 3, Clase H)."}
+{"key": "0/yamamoto/batdat.us#12-097-n", "es": "Llave secreta 22"}
+{"key": "0/yamamoto/batdat.us#12-097-d", "es": "Llave que abre la habilidad Impulso en combo\n(Nivel 3, Clase H)."}
+{"key": "0/yamamoto/batdat.us#12-098-n", "es": "Llave secreta 23"}
+{"key": "0/yamamoto/batdat.us#12-098-d", "es": "Llave que abre la habilidad EP a la mitad\n(Nivel 3, Clase H)."}
+{"key": "0/yamamoto/batdat.us#12-099-n", "es": "Llave secreta 24"}
+{"key": "0/yamamoto/batdat.us#12-099-d", "es": "Llave que abre la habilidad Maldición\n(Nivel 4, Clase A)."}
+{"key": "0/yamamoto/batdat.us#12-100-n", "es": "Llave secreta 25"}
+{"key": "0/yamamoto/batdat.us#12-100-d", "es": "Llave que abre la habilidad Concentración 2\n(Nivel 4, Clase B)."}
+{"key": "0/yamamoto/batdat.us#12-101-n", "es": "Llave secreta 26"}
+{"key": "0/yamamoto/batdat.us#12-101-d", "es": "Llave que abre la habilidad Sobrecarga\n(Nivel 4, Clase C)."}
+{"key": "0/yamamoto/batdat.us#12-102-n", "es": "Llave secreta 27"}
+{"key": "0/yamamoto/batdat.us#12-102-d", "es": "Llave que abre la habilidad Estado doble\n(Nivel 4, Clase C)."}
+{"key": "0/yamamoto/batdat.us#12-103-n", "es": "Llave secreta 28"}
+{"key": "0/yamamoto/batdat.us#12-103-d", "es": "Llave que abre la habilidad Mejor aliado\n(Nivel 4, Clase D)."}
+{"key": "0/yamamoto/batdat.us#12-104-n", "es": "Llave secreta 29"}
+{"key": "0/yamamoto/batdat.us#12-104-d", "es": "Llave que abre la habilidad Más habilidad 15\n(Nivel 4, Clase D)."}
+{"key": "0/yamamoto/batdat.us#12-105-n", "es": "Llave secreta 30"}
+{"key": "0/yamamoto/batdat.us#12-105-d", "es": "Llave que abre la habilidad Más experiencia 15\n(Nivel 4, Clase D)."}
+{"key": "0/yamamoto/batdat.us#12-106-n", "es": "Llave secreta 31"}
+{"key": "0/yamamoto/batdat.us#12-106-d", "es": "Llave que abre la habilidad Rebote\n(Nivel 4, Clase D)."}
 {"key": "0/yamamoto/batdat.us#13-000-n", "es": "Filo de hielo"}
+{"key": "0/yamamoto/batdat.us#13-000-d", "es": "Un enemigo/P/Corte/Hielo\nLa espada de hielo corta al enemigo."}
 {"key": "0/yamamoto/batdat.us#13-001-n", "es": "Velo explosivo"}
+{"key": "0/yamamoto/batdat.us#13-001-d", "es": "Todos los aliados/Apoyo (Velo explosivo)\nDuplica el efecto de los Éteres de velo."}
 {"key": "0/yamamoto/batdat.us#13-002-n", "es": "Nocturno elemental"}
+{"key": "0/yamamoto/batdat.us#13-002-d", "es": "Todos los enemigos/E/Aura\nAtaque doble de aura."}
 {"key": "0/yamamoto/batdat.us#13-003-n", "es": "Réquiem del arcángel"}
+{"key": "0/yamamoto/batdat.us#13-003-d", "es": "Todos los enemigos/P/Perforación\nLluvia perforante de plumas de ángel."}
 {"key": "0/yamamoto/batdat.us#13-004-n", "es": "Rayo Hechizo doble"}
+{"key": "0/yamamoto/batdat.us#13-004-d", "es": "Un enemigo/E/Láser\nRayo Hechizo reforzado."}
 {"key": "0/yamamoto/batdat.us#13-005-n", "es": "Puño en cruz"}
+{"key": "0/yamamoto/batdat.us#13-005-d", "es": "Un enemigo/P/Golpe\nPotente ataque combinado."}
 {"key": "0/yamamoto/batdat.us#13-006-n", "es": "Bomba gravitatoria"}
+{"key": "0/yamamoto/batdat.us#13-006-d", "es": "Un enemigo/P/Golpe (Lentitud L)\nGolpe gravitatorio."}
 {"key": "0/yamamoto/batdat.us#13-007-n", "es": "Dueto de plata"}
+{"key": "0/yamamoto/batdat.us#13-007-d", "es": "Un enemigo/E/No elemental\nCadena de castigo."}
 {"key": "0/yamamoto/batdat.us#13-008-n", "es": "Golpe potente"}
+{"key": "0/yamamoto/batdat.us#13-008-d", "es": "Un enemigo/P/Golpe/Fuego\nEl ataque de sacrificio de Ziggy."}
 {"key": "0/yamamoto/batdat.us#13-009-n", "es": "Corazón de león"}
+{"key": "0/yamamoto/batdat.us#13-009-d", "es": "Un enemigo/P/Corte\nEspada exorcista."}
 {"key": "0/yamamoto/batdat.us#13-010-n", "es": "Hilbert en cruz"}
+{"key": "0/yamamoto/batdat.us#13-010-d", "es": "Todos los enemigos/Estado (Pérdida H)\nAtaque que usa el efecto Hilbert."}
 {"key": "0/yamamoto/batdat.us#13-011-n", "es": "Milagro bendito"}
+{"key": "0/yamamoto/batdat.us#13-011-d", "es": "Todos los aliados/Apoyo (Mejor aliado)\nReanimación automática."}
 {"key": "0/yamamoto/batdat.us#13-012-n", "es": "Destructor gemelo"}
+{"key": "0/yamamoto/batdat.us#13-012-d", "es": "Un enemigo/E/Láser\nCañón destructor de KOS-MOS."}
+{"key": "0/yamamoto/batdat.us#13-013-n", "es": "Gran ronda"}
+{"key": "0/yamamoto/batdat.us#13-013-d", "es": "Un enemigo/P/Golpe\nMagnífico ataque combinado."}
 {"key": "0/yamamoto/batdat.us#13-014-n", "es": "Ritornelo ardiente"}
+{"key": "0/yamamoto/batdat.us#13-014-d", "es": "Todos los enemigos/P/Perforación/Fuego\nAbrasadora lluvia de balas."}
 {"key": "0/yamamoto/batdat.us#13-015-n", "es": "Hoja de fénix"}
+{"key": "0/yamamoto/batdat.us#13-015-d", "es": "Un enemigo/E/Aura\nDanza de espadas."}
 {"key": "0/yamamoto/batdat.us#14-000-n", "es": "Puño espiral"}
+{"key": "0/yamamoto/batdat.us#14-000-d", "es": "Un enemigo/Largo/P/Golpe\nPuño cohete de un brazo."}
 {"key": "0/yamamoto/batdat.us#14-001-n", "es": "Puño tornado"}
+{"key": "0/yamamoto/batdat.us#14-001-d", "es": "Un enemigo/Largo/P/Trueno/Golpe\nPuño cohete de dos brazos."}
 {"key": "0/yamamoto/batdat.us#14-002-n", "es": "Dragones gemelos"}
+{"key": "0/yamamoto/batdat.us#14-002-d", "es": "Un enemigo/Corto/P/Corte\nCorta al enemigo como un dragón que asciende."}
 {"key": "0/yamamoto/batdat.us#14-003-n", "es": "Estallido encadenado"}
+{"key": "0/yamamoto/batdat.us#14-003-d", "es": "Un enemigo/Corto/P/Aura/Golpe\nGolpea al enemigo con energía de aura."}
 {"key": "0/yamamoto/batdat.us#14-004-n", "es": "Tormenta de meteoros"}
+{"key": "0/yamamoto/batdat.us#14-004-d", "es": "Un enemigo/Largo/E/Fuego\nAtaque de bola de fuego concentrada."}
 {"key": "0/yamamoto/batdat.us#14-005-n", "es": "X-BUSTER"}
+{"key": "0/yamamoto/batdat.us#14-005-d", "es": "Todos los enemigos/Largo/E/Láser\nAtaque de láser disperso."}
 {"key": "0/yamamoto/batdat.us#14-006-n", "es": "Hoja de hierro"}
+{"key": "0/yamamoto/batdat.us#14-006-d", "es": "Un enemigo/Largo/P/Aura/Corte\nCorta el metal sin siquiera tocarlo."}
 {"key": "0/yamamoto/batdat.us#14-007-n", "es": "Lluvia de flechas"}
+{"key": "0/yamamoto/batdat.us#14-007-d", "es": "Todos los enemigos/Largo/E/Perforación\nFlechas de luz llueven del cielo."}
 {"key": "0/yamamoto/batdat.us#14-008-n", "es": "Flecha de luz estelar"}
+{"key": "0/yamamoto/batdat.us#14-008-d", "es": "Un enemigo/Largo/E/Perforación\nAtaque de luz como una estrella fugaz."}
 {"key": "0/yamamoto/batdat.us#14-009-n", "es": "Arco dorado"}
+{"key": "0/yamamoto/batdat.us#14-009-d", "es": "Un enemigo/Largo/E/Aura/Perforación\nAtaque de flecha divina que además elimina estados."}
 {"key": "0/yamamoto/batdat.us#14-010-n", "es": "Rondó de hielo"}
+{"key": "0/yamamoto/batdat.us#14-010-d", "es": "Un enemigo/Corto/P/Hielo/Corte\nPatadas heladas con las hojas de las piernas."}
 {"key": "0/yamamoto/batdat.us#14-011-n", "es": "Patada potente"}
+{"key": "0/yamamoto/batdat.us#14-011-d", "es": "Un enemigo/Corto/P/Fuego/Golpe\nFurioso ataque de ráfaga."}
 {"key": "0/yamamoto/batdat.us#14-012-n", "es": "Aird"}
+{"key": "0/yamamoto/batdat.us#14-012-d", "es": "Todos los enemigos/Largo/E/Láser\nAtaque de láser esparcido."}
 {"key": "0/yamamoto/batdat.us#14-013-n", "es": "Estallido de meteoro"}
+{"key": "0/yamamoto/batdat.us#14-013-d", "es": "Un enemigo/Largo/E/Fuego\nAtaque de meteoro gigante."}
 {"key": "0/yamamoto/batdat.us#14-014-n", "es": "Disparo destructor"}
+{"key": "0/yamamoto/batdat.us#14-014-d", "es": "Un enemigo/Largo/E/Láser\nDispara un láser como una lanza."}
 {"key": "0/yamamoto/batdat.us#14-015-n", "es": "Estallido Gatling"}
+{"key": "0/yamamoto/batdat.us#14-015-d", "es": "Un enemigo/Largo/P/Perforación\nFuego rápido aniquilador."}
 {"key": "0/yamamoto/batdat.us#14-016-n", "es": "Alas de luz"}
+{"key": "0/yamamoto/batdat.us#14-016-d", "es": "Un enemigo/Corto/P/Aura/Corte\nDos haces de luz cortan al enemigo."}
 {"key": "0/yamamoto/batdat.us#14-017-n", "es": "Tormenta de hielo"}
+{"key": "0/yamamoto/batdat.us#14-017-d", "es": "Un enemigo/Largo/E/Hielo\nUna ráfaga de hielo y viento."}
 {"key": "0/yamamoto/batdat.us#14-018-n", "es": "Destructor solar"}
+{"key": "0/yamamoto/batdat.us#14-018-d", "es": "Un enemigo/Largo/E/Fuego\nUn cañonazo al rojo vivo desde arriba."}
 {"key": "0/yamamoto/batdat.us#14-019-n", "es": "Destructor de Odín"}
+{"key": "0/yamamoto/batdat.us#14-019-d", "es": "Un enemigo/Largo/E/Láser\nDisparo sincronizado con la mente del atacante."}
 {"key": "0/yamamoto/batdat.us#14-020-n", "es": "Hoja de luz de luna"}
+{"key": "0/yamamoto/batdat.us#14-020-d", "es": "Todos los enemigos/Largo/E/Aura\nUna ráfaga como el destello de luna en una espada desenvainada."}
 {"key": "0/yamamoto/batdat.us#15-000-n", "es": "MINIGUN"}
+{"key": "0/yamamoto/batdat.us#15-000-d", "es": "Un enemigo/Largo/P/Perforación\nAmetralladora Gatling de fuego rápido mejorada."}
 {"key": "0/yamamoto/batdat.us#15-001-n", "es": "MICROMISIL"}
+{"key": "0/yamamoto/batdat.us#15-001-d", "es": "Todos los enemigos/Largo/P/Golpe\nDispara misiles pequeños desde ambos brazos."}
 {"key": "0/yamamoto/batdat.us#15-002-n", "es": "HOJA DRAGÓN"}
+{"key": "0/yamamoto/batdat.us#15-002-d", "es": "Un enemigo/Largo/E/Láser\nDispara un láser de energía en modo rifle."}
 {"key": "0/yamamoto/batdat.us#15-003-n", "es": "X-BUSTER"}
+{"key": "0/yamamoto/batdat.us#15-003-d", "es": "Todos los enemigos en arco de 120 grados/Largo/E/Láser\nArma láser abdominal de haz disperso."}

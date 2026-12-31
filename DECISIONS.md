@@ -21,3 +21,4 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
 - **2026-12-30** «memory card» → «Memory Card», como en Xenosaga Episode I.
 - **2026-12-30** «HQ» y «headquarters», la central de Vector → «sede central». «Steel Goddess of War» → «Diosa de Acero».
 - **2026-12-30** El lote historia-001 lleva el doble de tamaño (600 líneas, unos 26.000 caracteres): se comparan sus hallazgos y su costo con los de campo-001. Si la calidad baja, se vuelve a 13.000.
+- **2026-12-30** Se sigue con otros seis lotes de tamaño doble después del piloto, a pedido del usuario; la prueba en el juego del piloto queda para después.

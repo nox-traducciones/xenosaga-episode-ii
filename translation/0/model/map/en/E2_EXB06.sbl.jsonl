@@ -1,6 +1,43 @@
+{"key": "0/model/map/en/E2_EXB06.sbl#0000", "es": "$zoom15;$colc0c0c0;¡La gran olaaaaaaaa!"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0001", "es": "$zoom15;$colc0c0c0;Parece de mal humor."}
+{"key": "0/model/map/en/E2_EXB06.sbl#0002", "es": "$zoom13;Puño triturador (Golpe)"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0003", "es": "$zoom13;Surf aéreo (Golpe/Aturdimiento L)"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0004", "es": "$zoom15;$colc0c0c0;¡Deion empieza a olfatear los alrededores!"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0005", "es": "$zoom15;$colc0c0c0;¡Embiste hacia el olor!"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0006", "es": "$zoom13;Tajo de cola (Corte)"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0007", "es": "$zoom13;Lanzamiento (Golpe)"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0008", "es": "$zoom13;Semilla bomba (Aura)"}
 {"key": "0/model/map/en/E2_EXB06.sbl#0009", "es": "$zoom13;Rapidez"}
 {"key": "0/model/map/en/E2_EXB06.sbl#0010", "es": "$zoom13;Baja de fuerza (Pesadez L)"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0011", "es": "$zoom13;Baja de Éter (Éter PD L)"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0012", "es": "$zoom13;Baja de Def. Fís. (Debilidad L)"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0013", "es": "$zoom13;Baja de Def. etérica (Éter DD L)"}
 {"key": "0/model/map/en/E2_EXB06.sbl#0014", "es": "$zoom13;Medica"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0015", "es": "$zoom15;$colc0c0c0;¡Rota la postura sanchin!"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0016", "es": "$zoom13;Patada giratoria baja derecha (Golpe)"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0017", "es": "$zoom13;Rakshasa 27F mejorado (Golpe)"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0018", "es": "$zoom13;Postura sanchin"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0019", "es": "$zoom15;$colc0c0c0;¡Postura sanchin! Se prepara para contraatacar."}
+{"key": "0/model/map/en/E2_EXB06.sbl#0020", "es": "$zoom13;Concentración de combate"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0021", "es": "$zoom13;Lluvia susurrante (Trueno/Ceguera L)"}
 {"key": "0/model/map/en/E2_EXB06.sbl#0022", "es": "$zoom13;Impulso 1"}
 {"key": "0/model/map/en/E2_EXB06.sbl#0023", "es": "$zoom13;Estrella milagrosa"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0024", "es": "$zoom13;Maldición"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0025", "es": "$zoom15;$colc0c0c0;...hu... a... gh... asu"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0026", "es": "$zoom15;$colc0c0c0;...ue... l... e..."}
+{"key": "0/model/map/en/E2_EXB06.sbl#0027", "es": "$zoom15;$colc0c0c0;...Roy... hue... l"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0028", "es": "$zoom15;$colc0c0c0;Huele... a Roy...\n$col7AF9FB;¡El Bloqueo de Ruptura desapareció!"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0029", "es": "$zoom15;$colc0c0c0;Mi... conciencia... se va...\n$col7AF9FB;¡Alma de Dullea se convierte\nen un Gnosis completo!"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0030", "es": "$zoom15;$colc0c0c0;Celeste: 1\nAmarillo: 3●"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0031", "es": "$zoom15;$colc0c0c0;Azul: 5\nRojo: 7●"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0032", "es": "$zoom15;$colc0c0c0;Naranja: -2\nGris: -4●"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0033", "es": "$zoom15;$colc0c0c0;Morado: -6\nVerde: -8●"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0034", "es": "$zoom15;$colc0c0c0;Debo... decirlo... antes de que...$colc0c0c0;"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0035", "es": "$zoom13;Gran punzada (Perforación)"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0036", "es": "$zoom13;Vendaval abrasador de carne (Corte)"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0037", "es": "$zoom13;Prohibido hablar (Corte/Veneno de EP H)"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0038", "es": "$zoom13;Locura"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0039", "es": "$zoom15;$col7AF9FB;¡El gas metano llena la sala!$colc0c0c0;"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0040", "es": "$zoom13;Vendaval triturador de huesos (Corte)"}
+{"key": "0/model/map/en/E2_EXB06.sbl#0041", "es": "$zoom13;Ignición (Fuego)"}
 {"key": "0/model/map/en/E2_EXB06.sbl#0042", "es": "$zoom13;Gas putrefacto (Veneno L)"}

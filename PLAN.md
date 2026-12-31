@@ -43,7 +43,7 @@ Antes de esto no se decide nada más.
 - [x] Volumen por sección (`loc.py progress`).
 - [x] Costo estimado por sección, antes de empezarla.
 
-Medido en `campo-001` (160 líneas, 13.800 caracteres): traductor, 109.000 tokens; revisor, 136.000; corrector, 86.000; editor, 57.000. En total, unos 390.000. La primera estimación, 130.000 por lote y 6,4 M en total, se quedaba corta: con las 18 líneas del set de oro cada agente ya gasta entre 73.000 y 97.000, casi todo en leer las reglas. Por eso conviene un lote más grande. Comprobado en `historia-001`, con 600 líneas y 25.000 caracteres: unos 495.000 tokens (traductor, 140.000; revisor, 172.000; corrector, 121.000; editor, 62.000), un 30 % menos por carácter, con los hallazgos repartidos por igual en todo el lote. El piloto entero, 2.312 líneas, costó unos 2,5 M.
+Medido en `campo-001` (160 líneas, 13.800 caracteres): traductor, 109.000 tokens; revisor, 136.000; corrector, 86.000; editor, 57.000. En total, unos 390.000. La primera estimación, 130.000 por lote y 6,4 M en total, se quedaba corta: con las 18 líneas del set de oro cada agente ya gasta entre 73.000 y 97.000, casi todo en leer las reglas. Por eso conviene un lote más grande. Comprobado en `historia-001`, con 600 líneas y 25.000 caracteres: unos 495.000 tokens (traductor, 140.000; revisor, 172.000; corrector, 121.000; editor, 62.000), un 30 % menos por carácter, con los hallazgos repartidos por igual en todo el lote. El piloto entero, 2.312 líneas, costó unos 2,5 M. Los seis lotes siguientes (`interfaz-002`, `secundarias-002`, `combate-002`, `historia-002`, `historia-003` y `campo-002`; 2.916 líneas, 135.000 caracteres) costaron unos 2,9 M. Faltan unos 390.000 caracteres, casi todos de Campo: unos 15 lotes dobles, entre 7 y 8 M.
 
 | Sección | Líneas | Palabras | Lotes de 13.000 caracteres | Tokens así | Tokens con lotes del doble |
 |---|---:|---:|---:|---:|---:|
@@ -80,14 +80,14 @@ Obligatorio: sin él, `loc.py prepare` no arma lotes.
 - [ ] Ajustar documentos y roles con lo que salga (y volver a pasar el set de oro si cambia un prompt).
 
 ### Fase 6. Traducción
-- [ ] Interfaz
-- [ ] Objetos y equipo
+- [x] Interfaz
+- [x] Objetos y equipo
 - [x] Criaturas
 - [x] Lugares
 - [ ] Historia
-- [ ] Secundarias
+- [x] Secundarias
 - [ ] Campo
-- [ ] Combate
+- [x] Combate
 
 ### Fase 7. Prueba en el juego
 

@@ -1,1 +1,26 @@
+{"key": "0/model/map/en/E2_KML04.sbl#0000", "es": "$zoom13;Proyectil U-TIC de 5,66mm (Perforación)"}
+{"key": "0/model/map/en/E2_KML04.sbl#0001", "es": "$zoom13;Hyams M87R (Perforación)"}
+{"key": "0/model/map/en/E2_KML04.sbl#0002", "es": "$zoom13;Proyectil EAP (Láser)"}
+{"key": "0/model/map/en/E2_KML04.sbl#0003", "es": "$zoom13;Toque venenoso (Golpe/Veneno L)"}
+{"key": "0/model/map/en/E2_KML04.sbl#0004", "es": "$zoom13;Polvo Hedro (Golpe/Veneno L)"}
+{"key": "0/model/map/en/E2_KML04.sbl#0005", "es": "$zoom13;Combo de toque venenoso (Golpe/Veneno L)"}
 {"key": "0/model/map/en/E2_KML04.sbl#0006", "es": "$zoom13;Rapidez"}
+{"key": "0/model/map/en/E2_KML04.sbl#0007", "es": "$col808080;Entiendo que es su primera vez en un combate\nde personajes. Le daré una explicación sencilla.●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0008", "es": "$col7AF9FB;<Ataques básicos>\n$col808080;Mire los íconos de abajo a la izquierda de la\npantalla. Los ataques básicos son los ataques\nconsecutivos con &01 y &02, y el ataque\núnico con &03.●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0009", "es": "$col808080;La información junto al ícono indica las\ncaracterísticas del ataque. Hallar las más\neficaces contra cada enemigo es el primer paso\npara obtener ventaja en combate.●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0010", "es": "$col808080;Las características de los ataques también se\npueden consultar en el menú Técnicas.●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0011", "es": "$col808080;Bueno, la mejor forma de entrenar es la\nexperiencia, así que probemos. Al atacar, fíjese\nen las señales B y C a la izquierda de la pantalla.●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0012", "es": "$col808080;Los datos junto al ícono indican las características.\nTipo: &16 (Ataque físico), &17 (Ataque etérico)\nAlcance: &18 (Cerca), &19  (Lejos)●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0013", "es": "$col808080;Atributos de daño físico:\n&20  (Golpe), &21 (Corte), &22 (Perforación)\nAtributos de daño etérico:\n&23 (Fuego), &24 (Hielo), &25 (Trueno), \n&26 (Aura), &27 (Láser)●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0014", "es": "$col808080;Atributos de estado:\n&28  (Aire) y &29 (Suelo)\n*Explicaré estos dos íconos en la siguiente parte.●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0015", "es": "$col808080;Estos datos también se pueden consultar en el\nmenú. Cada personaje tiene sus ataques fijos, así\nque, si los memorizó, puede ocultar la\ninformación con el botón L1.●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0016", "es": "$col7AF9FB;<Zona>\n$col808080;¿Notó las señales B y C a la izquierda de la\npantalla? Se llaman zonas e indican el lugar\n(la altura) donde golpeó cada ataque.●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0017", "es": "$col808080;Zonas y botones de ataque se corresponden así:\nZona A (más de 3 m): &03\nZona B (1-3 m): &01 y &03\nZona C (menos de 1 m): &02 y &03\n*Algunos personajes no pueden atacar la zona A.●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0018", "es": "$col808080;Casi todo enemigo tiene una zona débil. Si la\nseñal de zona aparece en rojo durante un ataque,\nese es su punto débil.\nOjo: algunos enemigos no tienen zonas débiles.●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0019", "es": "$col7AF9FB;<Ruptura>\n$col808080;Si ataca sin parar la zona débil, podrá \"romper\"\nla guardia del enemigo. Por ejemplo, el Soldado\nU-TIC A que tengo enfrente queda vulnerable\ncon un ataque &01&01 (BB).●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0020", "es": "$col808080;El enemigo suele recuperarse de la Ruptura en un\nturno, pero con el Impulso podrá mantener ese\nestado para el siguiente personaje.●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0021", "es": "$col7AF9FB;<Aire y Suelo>\n$col808080;Use &03 contra un enemigo en estado de Ruptura\npara mandarlo al Aire o al Suelo.\n*Esos estados se pueden mantener para el siguiente\npersonaje usando otra vez el Impulso.●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0022", "es": "$col808080;Los ataques que tienen los íconos &28 (Aire) y\n&29 (Suelo) abajo a la izquierda de la pantalla\npueden causar esos estados.●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0023", "es": "$col7AF9FB;<Daño según el estado>\n$col808080;Atacar a un enemigo en estos estados aumenta el\ndaño: Ruptura (x1,5), Aire (x2) y Suelo (x2).●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0024", "es": "$col808080;Descubrir la zona débil del enemigo y aprovecharla\npara causar Ruptura, Aire y Suelo es una\nestrategia vital en combate.●"}
+{"key": "0/model/map/en/E2_KML04.sbl#0025", "es": "$col808080;Aquí termina mi explicación. Llenaré la Barra de\nImpulso al máximo, así que inténtelo.●"}

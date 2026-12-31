@@ -1,24 +1,54 @@
 {"key": "0/iwase/Treasure.txt#001-Item", "es": "Llave secreta 8"}
 {"key": "0/iwase/Treasure.txt#001-Locate", "es": "Zona Restringida"}
+{"key": "0/iwase/Treasure.txt#001-Expl", "es": "Desbloquea Impulso 1,\nhabilidad de nivel 2 de la\nclase H (Impulso +1)."}
+{"key": "0/iwase/Treasure.txt#002-Item", "es": "Llave secreta 22"}
 {"key": "0/iwase/Treasure.txt#002-Locate", "es": "Elsa"}
+{"key": "0/iwase/Treasure.txt#002-Expl", "es": "Desbloquea Impulso en combo,\nhabilidad de nivel 3 de la\nclase H (Impulso en cualquier\nmomento)."}
+{"key": "0/iwase/Treasure.txt#003-Item", "es": "Robot: pierna izq."}
 {"key": "0/iwase/Treasure.txt#003-Locate", "es": "Segunda Miltia"}
+{"key": "0/iwase/Treasure.txt#003-Expl", "es": "La pierna izquierda de un\nrobot gigante. ¡Llévasela al\nprofesor cuando tengas ambas\npiernas!"}
 {"key": "0/iwase/Treasure.txt#004-Item", "es": "Llave secreta 9"}
 {"key": "0/iwase/Treasure.txt#004-Locate", "es": "Fortaleza de Ormus"}
+{"key": "0/iwase/Treasure.txt#004-Expl", "es": "Desbloquea Paquete de\nexpansión, habilidad de nivel\n2 de la clase H (+1 ranura de\nhabilidad)."}
 {"key": "0/iwase/Treasure.txt#005-Item", "es": "Llave secreta 20"}
 {"key": "0/iwase/Treasure.txt#005-Locate", "es": "Labyrinthos"}
+{"key": "0/iwase/Treasure.txt#005-Expl", "es": "Desbloquea Más habilidad 10,\nhabilidad de nivel 3 de la\nclase H (+10% de puntos de\nhabilidad)."}
 {"key": "0/iwase/Treasure.txt#006-Item", "es": "Llave secreta 3"}
 {"key": "0/iwase/Treasure.txt#006-Locate", "es": "Segunda Miltia"}
+{"key": "0/iwase/Treasure.txt#006-Expl", "es": "Desbloquea Concentración 1,\nhabilidad de nivel 1 de la\nclase H (ACOPIO recupera 10%\nde EP)."}
+{"key": "0/iwase/Treasure.txt#007-Item", "es": "Robot: brazo izq."}
 {"key": "0/iwase/Treasure.txt#007-Locate", "es": "Zona Restringida"}
+{"key": "0/iwase/Treasure.txt#007-Expl", "es": "El brazo izquierdo de un robot\ngigante. ¡Llévaselo al\nprofesor cuando tengas ambos\nbrazos!"}
+{"key": "0/iwase/Treasure.txt#008-Item", "es": "Robot: torso"}
 {"key": "0/iwase/Treasure.txt#008-Locate", "es": "Desierto"}
+{"key": "0/iwase/Treasure.txt#008-Expl", "es": "El torso de un robot gigante.\n¡Llévaselo al profesor!"}
 {"key": "0/iwase/Treasure.txt#009-Item", "es": "Llave secreta 4"}
+{"key": "0/iwase/Treasure.txt#009-Locate", "es": "Casa de los Uzuki"}
+{"key": "0/iwase/Treasure.txt#009-Expl", "es": "Desbloquea Regen. de EP,\nhabilidad de nivel 1 de la\nclase H (recupera 2 EP por\nturno)."}
+{"key": "0/iwase/Treasure.txt#010-Item", "es": "Llave secreta 26"}
 {"key": "0/iwase/Treasure.txt#010-Locate", "es": "Ciudad Sumergida"}
+{"key": "0/iwase/Treasure.txt#010-Expl", "es": "Desbloquea Sobrecarga,\nhabilidad de nivel 4 de la\nclase C (50% de probabilidad\nde acumular 2 con ACOPIO)."}
+{"key": "0/iwase/Treasure.txt#011-Item", "es": "Llave secreta 23"}
 {"key": "0/iwase/Treasure.txt#011-Locate", "es": "Fundación Kukai"}
+{"key": "0/iwase/Treasure.txt#011-Expl", "es": "Desbloquea EP a la mitad,\nhabilidad de nivel 3 de la\nclase H (consume 50% menos de\nEP)."}
+{"key": "0/iwase/Treasure.txt#012-Item", "es": "Secuenciador D"}
 {"key": "0/iwase/Treasure.txt#012-Locate", "es": "Ruinas del Cielo"}
+{"key": "0/iwase/Treasure.txt#012-Expl", "es": "Desbloquea el Dispositivo\nProhibido final. ¡Detén los\nmalvados planes del Profesor\nDark!"}
+{"key": "0/iwase/Treasure.txt#013-Item", "es": "Robot: cabeza"}
 {"key": "0/iwase/Treasure.txt#013-Locate", "es": "Fortaleza de Ormus"}
+{"key": "0/iwase/Treasure.txt#013-Expl", "es": "La cabeza de un robot gigante.\n¡Llévasela al profesor!"}
+{"key": "0/iwase/Treasure.txt#014-Item", "es": "Robot: brazo der."}
 {"key": "0/iwase/Treasure.txt#014-Locate", "es": "Antigua Miltia"}
+{"key": "0/iwase/Treasure.txt#014-Expl", "es": "El brazo derecho de un robot\ngigante. ¡Llévaselo al\nprofesor cuando tengas ambos\nbrazos!"}
 {"key": "0/iwase/Treasure.txt#015-Item", "es": "Llave secreta 5"}
 {"key": "0/iwase/Treasure.txt#015-Locate", "es": "Dominio SC (invierno)"}
+{"key": "0/iwase/Treasure.txt#015-Expl", "es": "Desbloquea Acopio 1, habilidad\nde nivel 2 de la clase D (+1\nacopio)."}
+{"key": "0/iwase/Treasure.txt#016-Item", "es": "Robot: pierna der."}
 {"key": "0/iwase/Treasure.txt#016-Locate", "es": "Fundación Kukai"}
+{"key": "0/iwase/Treasure.txt#016-Expl", "es": "La pierna derecha de un robot\ngigante. ¡Llévasela al\nprofesor cuando tengas ambas\npiernas!"}
+{"key": "0/iwase/Treasure.txt#017-Item", "es": "Llave secreta 28"}
 {"key": "0/iwase/Treasure.txt#017-Locate", "es": "Sistema Ω"}
+{"key": "0/iwase/Treasure.txt#017-Expl", "es": "Desbloquea Mejor aliado,\nhabilidad de nivel 4 de la\nclase D (revive automáticamente\na un aliado y recupera su HP)."}
 {"key": "0/iwase/Treasure.txt#018-Item", "es": "Llave secreta 16"}
 {"key": "0/iwase/Treasure.txt#018-Locate", "es": "Ciudad Sumergida"}
+{"key": "0/iwase/Treasure.txt#018-Expl", "es": "Desbloquea Primer combo,\nhabilidad de nivel 3 de la\nclase E (1 acopio extra al\nempezar el combate)."}

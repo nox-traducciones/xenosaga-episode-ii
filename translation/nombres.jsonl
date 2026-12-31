@@ -1,60 +1,371 @@
 {"key": "nombres#0000", "es": "Canaan"}
 {"key": "nombres#0001", "es": "chaos"}
+{"key": "nombres#0002", "es": "Henry"}
 {"key": "nombres#0003", "es": "Ziggy"}
 {"key": "nombres#0004", "es": "Jr."}
+{"key": "nombres#0005", "es": "Freddy"}
+{"key": "nombres#0006", "es": "Yujiro"}
+{"key": "nombres#0007", "es": "Nina"}
+{"key": "nombres#0008", "es": "Samuel"}
+{"key": "nombres#0009", "es": "Monica"}
+{"key": "nombres#0010", "es": "Toto"}
+{"key": "nombres#0011", "es": "Marco"}
+{"key": "nombres#0012", "es": "Toshie"}
 {"key": "nombres#0013", "es": "MOMO"}
+{"key": "nombres#0014", "es": "Sistema de Defensa de Segunda Miltia n.º 6"}
 {"key": "nombres#0015", "es": "Pitt"}
+{"key": "nombres#0016", "es": "Markov"}
+{"key": "nombres#0017", "es": "Ermanno"}
+{"key": "nombres#0018", "es": "Lydia"}
+{"key": "nombres#0019", "es": "Enola"}
+{"key": "nombres#0020", "es": "Carl"}
 {"key": "nombres#0021", "es": "Allen"}
+{"key": "nombres#0022", "es": "Eric"}
+{"key": "nombres#0023", "es": "Erst"}
+{"key": "nombres#0024", "es": "Dritt"}
+{"key": "nombres#0025", "es": "Annette"}
+{"key": "nombres#0026", "es": "Lavinia"}
+{"key": "nombres#0027", "es": "Maximilian"}
+{"key": "nombres#0028", "es": "Woody"}
 {"key": "nombres#0029", "es": "Shion"}
+{"key": "nombres#0030", "es": "Muramatsu"}
+{"key": "nombres#0031", "es": "Martin"}
+{"key": "nombres#0032", "es": "Patricia"}
+{"key": "nombres#0033", "es": "Thelma"}
+{"key": "nombres#0034", "es": "Narcissus"}
+{"key": "nombres#0035", "es": "Oficina de Transporte de Segunda Miltia"}
+{"key": "nombres#0036", "es": "【Segunda Miltia】"}
+{"key": "nombres#0037", "es": "Agente Bunnie"}
 {"key": "nombres#0038", "es": "Jacqueline"}
+{"key": "nombres#0039", "es": "Simmons"}
 {"key": "nombres#0040", "es": "Maple"}
+{"key": "nombres#0041", "es": "Leo"}
+{"key": "nombres#0042", "es": "Ludwig"}
+{"key": "nombres#0043", "es": "Beatrix"}
+{"key": "nombres#0044", "es": "Lodewyck"}
+{"key": "nombres#0045", "es": "Elena"}
+{"key": "nombres#0046", "es": "Nikolai"}
+{"key": "nombres#0047", "es": "Amarante"}
+{"key": "nombres#0048", "es": "Donny"}
+{"key": "nombres#0049", "es": "PRECAUCIÓN"}
 {"key": "nombres#0050", "es": "Otro Profesor"}
 {"key": "nombres#0051", "es": "Janet"}
 {"key": "nombres#0052", "es": "KOS-MOS"}
 {"key": "nombres#0053", "es": "Jin"}
 {"key": "nombres#0054", "es": "Miguel"}
+{"key": "nombres#0055", "es": "Lorraine"}
+{"key": "nombres#0056", "es": "Hammond"}
+{"key": "nombres#0057", "es": "Kiku"}
+{"key": "nombres#0058", "es": "Augusta"}
+{"key": "nombres#0059", "es": "Agnese"}
+{"key": "nombres#0060", "es": "Enrico"}
+{"key": "nombres#0061", "es": "Regnal"}
+{"key": "nombres#0062", "es": "Newt"}
 {"key": "nombres#0063", "es": "Sikes"}
 {"key": "nombres#0064", "es": "Luty"}
 {"key": "nombres#0065", "es": "Hirad"}
+{"key": "nombres#0066", "es": "Padma"}
+{"key": "nombres#0067", "es": "Marnie"}
+{"key": "nombres#0068", "es": "Macetero de crecimiento acelerado"}
 {"key": "nombres#0069", "es": "Bonny"}
+{"key": "nombres#0070", "es": "Angelina"}
 {"key": "nombres#0071", "es": "Ciaran"}
 {"key": "nombres#0072", "es": "Ray"}
+{"key": "nombres#0073", "es": "Rachel"}
 {"key": "nombres#0074", "es": "Emelia"}
 {"key": "nombres#0075", "es": "Carlos"}
 {"key": "nombres#0076", "es": "Lizzy"}
+{"key": "nombres#0077", "es": "Yolanda"}
+{"key": "nombres#0078", "es": "Adel"}
+{"key": "nombres#0079", "es": "Caroline"}
+{"key": "nombres#0080", "es": "Tess"}
+{"key": "nombres#0081", "es": "Anila"}
 {"key": "nombres#0082", "es": "Winona"}
 {"key": "nombres#0083", "es": "Jefe"}
+{"key": "nombres#0084", "es": "Valentino"}
+{"key": "nombres#0085", "es": "Loop"}
 {"key": "nombres#0086", "es": "Chop"}
+{"key": "nombres#0087", "es": "Hayashi"}
 {"key": "nombres#0088", "es": "Stella"}
 {"key": "nombres#0089", "es": "Kate"}
+{"key": "nombres#0090", "es": "Helmer"}
+{"key": "nombres#0091", "es": "Gaignun"}
+{"key": "nombres#0092", "es": "Contenido especial de la U.M.N."}
+{"key": "nombres#0093", "es": "Serie dramática Ep. I"}
+{"key": "nombres#0094", "es": "Serie dramática Ep. I - Capítulo 1"}
+{"key": "nombres#0095", "es": "Serie dramática Ep. I - Capítulo 2"}
+{"key": "nombres#0096", "es": "Serie dramática Ep. I - Capítulo 3"}
+{"key": "nombres#0097", "es": "Serie dramática Ep. I - Capítulo 4"}
+{"key": "nombres#0098", "es": "Serie dramática Ep. I - Capítulo 5"}
+{"key": "nombres#0099", "es": "Serie dramática Ep. I - Capítulo 6"}
+{"key": "nombres#0100", "es": "Serie dramática Ep. I - Capítulo 7"}
+{"key": "nombres#0101", "es": "Revista web de artes marciales"}
+{"key": "nombres#0102", "es": "Especial: tácticas para principiantes 1"}
+{"key": "nombres#0103", "es": "Especial: tácticas para principiantes 2"}
+{"key": "nombres#0104", "es": "Especial: tácticas para principiantes 3"}
+{"key": "nombres#0105", "es": "Especial: tácticas para principiantes 4"}
+{"key": "nombres#0106", "es": "Especial: tácticas para principiantes 5"}
+{"key": "nombres#0107", "es": "Información"}
+{"key": "nombres#0108", "es": "Kenna"}
+{"key": "nombres#0109", "es": "Magnus"}
+{"key": "nombres#0110", "es": "Ulrica"}
+{"key": "nombres#0111", "es": "Marcela"}
+{"key": "nombres#0112", "es": "Rosa"}
+{"key": "nombres#0113", "es": "Anatoly"}
+{"key": "nombres#0114", "es": "Vera"}
+{"key": "nombres#0115", "es": "Atash"}
+{"key": "nombres#0116", "es": "Darren"}
+{"key": "nombres#0117", "es": "Kali"}
+{"key": "nombres#0118", "es": "Da-Mi"}
+{"key": "nombres#0119", "es": "K-2"}
+{"key": "nombres#0120", "es": "Nancy"}
+{"key": "nombres#0121", "es": "Wally"}
+{"key": "nombres#0122", "es": "Taggart"}
+{"key": "nombres#0123", "es": "Ollie"}
 {"key": "nombres#0124", "es": "Glenn"}
+{"key": "nombres#0125", "es": "Servicio de Aguas de Segunda Miltia"}
 {"key": "nombres#0126", "es": "Jun"}
+{"key": "nombres#0127", "es": "Lamothe"}
+{"key": "nombres#0128", "es": "Stepanida"}
+{"key": "nombres#0129", "es": "Ignacy"}
+{"key": "nombres#0130", "es": "Vieira"}
+{"key": "nombres#0131", "es": "Lilly"}
+{"key": "nombres#0132", "es": "Irwin"}
+{"key": "nombres#0133", "es": "Amy"}
+{"key": "nombres#0134", "es": "Jarmil"}
+{"key": "nombres#0135", "es": "Blazena"}
+{"key": "nombres#0136", "es": "Mien"}
+{"key": "nombres#0137", "es": "Robert"}
+{"key": "nombres#0138", "es": "Mauro"}
+{"key": "nombres#0139", "es": "Bertram"}
+{"key": "nombres#0140", "es": "Phyllis"}
+{"key": "nombres#0141", "es": "Enid"}
+{"key": "nombres#0142", "es": "Juli"}
+{"key": "nombres#0143", "es": "Benoit"}
+{"key": "nombres#0144", "es": "Jeri"}
+{"key": "nombres#0145", "es": "Danny"}
+{"key": "nombres#0146", "es": "Fokker"}
+{"key": "nombres#0147", "es": "Varela"}
+{"key": "nombres#0148", "es": "Tina"}
+{"key": "nombres#0149", "es": "Mary"}
+{"key": "nombres#0150", "es": "Shelley"}
+{"key": "nombres#0151", "es": "Unidad de observación serie 100 de producción en masa"}
+{"key": "nombres#0152", "es": "Maxim"}
+{"key": "nombres#0153", "es": "Corrine"}
+{"key": "nombres#0154", "es": "Ninette"}
+{"key": "nombres#0155", "es": "Katarzyna"}
+{"key": "nombres#0156", "es": "Sylvia"}
+{"key": "nombres#0157", "es": "N.º 573"}
+{"key": "nombres#0158", "es": "Elze"}
+{"key": "nombres#0159", "es": "N.º 498"}
+{"key": "nombres#0160", "es": "Eckbert"}
+{"key": "nombres#0161", "es": "Mare"}
+{"key": "nombres#0162", "es": "Cornelia"}
+{"key": "nombres#0163", "es": "Gene"}
+{"key": "nombres#0164", "es": "N.º 297"}
+{"key": "nombres#0165", "es": "N.º 466"}
+{"key": "nombres#0166", "es": "N.º 352"}
+{"key": "nombres#0167", "es": "Arabella"}
+{"key": "nombres#0168", "es": "Alois"}
+{"key": "nombres#0169", "es": "Jochen"}
+{"key": "nombres#0170", "es": "Trine"}
+{"key": "nombres#0171", "es": "N.º 451"}
+{"key": "nombres#0172", "es": "N.º 552"}
+{"key": "nombres#0173", "es": "N.º 360"}
+{"key": "nombres#0174", "es": "Oswald"}
+{"key": "nombres#0175", "es": "Ugo"}
+{"key": "nombres#0176", "es": "Ornella"}
+{"key": "nombres#0177", "es": "Ebert"}
+{"key": "nombres#0178", "es": "Vanya"}
+{"key": "nombres#0179", "es": "Marche"}
+{"key": "nombres#0180", "es": "Sergey"}
+{"key": "nombres#0181", "es": "Liliya"}
+{"key": "nombres#0182", "es": "Rubedo"}
+{"key": "nombres#0183", "es": "Nota de Hugo"}
 {"key": "nombres#0184", "es": "Hugo"}
+{"key": "nombres#0185", "es": "Matthews"}
+{"key": "nombres#0186", "es": "Tony"}
+{"key": "nombres#0187", "es": "Hammer"}
+{"key": "nombres#0188", "es": "DUBONNET"}
+{"key": "nombres#0189", "es": "KINGSTON"}
+{"key": "nombres#0190", "es": "ABDOUGH"}
+{"key": "nombres#0191", "es": "DAIQUIRI"}
+{"key": "nombres#0192", "es": "CINZANO"}
+{"key": "nombres#0193", "es": "MOSCOW MULE"}
 {"key": "nombres#0194", "es": "Profesor"}
 {"key": "nombres#0195", "es": "ADONIS"}
+{"key": "nombres#0196", "es": "GRASSHOPPER"}
+{"key": "nombres#0197", "es": "KIR"}
+{"key": "nombres#0198", "es": "CORONATION"}
+{"key": "nombres#0199", "es": "MOCKINGBIRD"}
+{"key": "nombres#0200", "es": "ROBOT MATTHEWS"}
 {"key": "nombres#0201", "es": "Ayudante Scott"}
+{"key": "nombres#0202", "es": "CAMPARI"}
+{"key": "nombres#0203", "es": "Narración"}
 {"key": "nombres#0204", "es": "KAMIKAZE"}
 {"key": "nombres#0205", "es": "SPUMONI"}
 {"key": "nombres#0206", "es": "PANACHE"}
+{"key": "nombres#0207", "es": "GIMLET"}
+{"key": "nombres#0208", "es": "ZAZA"}
+{"key": "nombres#0209", "es": "CABRILLO"}
+{"key": "nombres#0210", "es": "【Tanque de agua】"}
+{"key": "nombres#0211", "es": "【Zona de Almacenamiento】"}
+{"key": "nombres#0212", "es": "【Zona Restringida: Guía de instalaciones】"}
+{"key": "nombres#0213", "es": "Widder"}
+{"key": "nombres#0214", "es": "Chad"}
+{"key": "nombres#0215", "es": "Wilfred"}
+{"key": "nombres#0216", "es": "Stiea"}
+{"key": "nombres#0217", "es": "Bertha"}
+{"key": "nombres#0218", "es": "Schutze"}
+{"key": "nombres#0219", "es": "Waage"}
+{"key": "nombres#0220", "es": "Margery"}
+{"key": "nombres#0221", "es": "Russel"}
+{"key": "nombres#0222", "es": "Harvey"}
+{"key": "nombres#0223", "es": "Bernard"}
+{"key": "nombres#0224", "es": "Marguerite"}
+{"key": "nombres#0225", "es": "Miluse"}
+{"key": "nombres#0226", "es": "Clair"}
+{"key": "nombres#0227", "es": "Steinbock"}
+{"key": "nombres#0228", "es": "Krzysztof"}
+{"key": "nombres#0229", "es": "Petr"}
+{"key": "nombres#0230", "es": "Wanda"}
+{"key": "nombres#0231", "es": "Miyuki"}
+{"key": "nombres#0232", "es": "Godfrey"}
+{"key": "nombres#0233", "es": "Kornei"}
+{"key": "nombres#0234", "es": "Moritz"}
+{"key": "nombres#0235", "es": "AWAMORI"}
+{"key": "nombres#0236", "es": "Harvel"}
+{"key": "nombres#0237", "es": "Serie 100 errante de producción en masa"}
+{"key": "nombres#0238", "es": "Pamela"}
 {"key": "nombres#0239", "es": "Desplegar"}
+{"key": "nombres#0240", "es": "Luciano"}
+{"key": "nombres#0241", "es": "Rodrigo"}
+{"key": "nombres#0242", "es": "Guttorm"}
+{"key": "nombres#0243", "es": "Eileen"}
+{"key": "nombres#0244", "es": "Ozias"}
+{"key": "nombres#0245", "es": "Viano"}
+{"key": "nombres#0246", "es": "Sean"}
+{"key": "nombres#0247", "es": "Eugene"}
+{"key": "nombres#0248", "es": "Ralph"}
+{"key": "nombres#0249", "es": "Luther"}
+{"key": "nombres#0250", "es": "Roty"}
+{"key": "nombres#0251", "es": "Ginevra"}
+{"key": "nombres#0252", "es": "Serie 100 ingenua de producción en masa"}
+{"key": "nombres#0253", "es": "【Fundación Kukai】"}
+{"key": "nombres#0254", "es": "Gauri"}
 {"key": "nombres#0255", "es": "Camille"}
+{"key": "nombres#0256", "es": "Linus"}
+{"key": "nombres#0257", "es": "Ozzy"}
+{"key": "nombres#0258", "es": "Bonanza"}
+{"key": "nombres#0259", "es": "Marina"}
+{"key": "nombres#0260", "es": "Morris"}
+{"key": "nombres#0261", "es": "Eina"}
+{"key": "nombres#0262", "es": "Franklin"}
+{"key": "nombres#0263", "es": "Stephanie"}
+{"key": "nombres#0264", "es": "Kurt"}
+{"key": "nombres#0265", "es": "Yang"}
+{"key": "nombres#0266", "es": "Emily"}
+{"key": "nombres#0267", "es": "Voz de Kramer"}
 {"key": "nombres#0268", "es": "Layla"}
 {"key": "nombres#0269", "es": "Mickey"}
+{"key": "nombres#0270", "es": "Jost"}
+{"key": "nombres#0271", "es": "Randal"}
 {"key": "nombres#0272", "es": "Pickett"}
+{"key": "nombres#0273", "es": "Destroy Runner: Revenge"}
+{"key": "nombres#0274", "es": "Pregunta 1"}
+{"key": "nombres#0275", "es": "Pregunta 2"}
+{"key": "nombres#0276", "es": "Pregunta 3"}
+{"key": "nombres#0277", "es": "Pregunta 4"}
+{"key": "nombres#0278", "es": "Pregunta 5"}
+{"key": "nombres#0279", "es": "Pregunta 6"}
+{"key": "nombres#0280", "es": "Pregunta 7"}
+{"key": "nombres#0281", "es": "Pregunta 8"}
+{"key": "nombres#0282", "es": "Pregunta 9"}
+{"key": "nombres#0283", "es": "Pregunta 10"}
+{"key": "nombres#0284", "es": "Pregunta 11"}
+{"key": "nombres#0285", "es": "Pregunta 12"}
+{"key": "nombres#0286", "es": "Pregunta 13"}
+{"key": "nombres#0287", "es": "Pregunta 14"}
+{"key": "nombres#0288", "es": "Pregunta 15"}
+{"key": "nombres#0289", "es": "Pregunta 16"}
+{"key": "nombres#0290", "es": "Pregunta 17"}
+{"key": "nombres#0291", "es": "Pregunta 18"}
+{"key": "nombres#0292", "es": "Pregunta 19"}
+{"key": "nombres#0293", "es": "Pregunta 20"}
 {"key": "nombres#0294", "es": "Mallory"}
 {"key": "nombres#0295", "es": "Margoyles"}
 {"key": "nombres#0296", "es": "Kramer"}
+{"key": "nombres#0297", "es": "Monique"}
+{"key": "nombres#0298", "es": "Kino"}
+{"key": "nombres#0299", "es": "Advertencia"}
 {"key": "nombres#0300", "es": "Sidney"}
 {"key": "nombres#0301", "es": "Punch"}
+{"key": "nombres#0302", "es": "Alexey"}
+{"key": "nombres#0303", "es": "Nastya"}
+{"key": "nombres#0304", "es": "Althea"}
+{"key": "nombres#0305", "es": "Vimala"}
+{"key": "nombres#0306", "es": "Adelaide"}
+{"key": "nombres#0307", "es": "Cody"}
+{"key": "nombres#0308", "es": "Grisham"}
+{"key": "nombres#0309", "es": "Walker"}
 {"key": "nombres#0310", "es": "Caito"}
+{"key": "nombres#0311", "es": "Reina"}
 {"key": "nombres#0312", "es": "Roy"}
+{"key": "nombres#0313", "es": "Ed"}
 {"key": "nombres#0314", "es": "Johnny"}
+{"key": "nombres#0315", "es": "Jaimie"}
+{"key": "nombres#0316", "es": "Jessica"}
+{"key": "nombres#0317", "es": "Shawna"}
+{"key": "nombres#0318", "es": "Lee"}
+{"key": "nombres#0319", "es": "Chris"}
+{"key": "nombres#0320", "es": "Claudia"}
+{"key": "nombres#0321", "es": "Buzz"}
+{"key": "nombres#0322", "es": "Harold"}
+{"key": "nombres#0323", "es": "Darrel"}
+{"key": "nombres#0324", "es": "¡Anuncio importante de Johnny!"}
+{"key": "nombres#0325", "es": "¡Anuncio de Johnny!"}
+{"key": "nombres#0326", "es": "Agradecimiento de Johnny"}
+{"key": "nombres#0327", "es": "¡Buenas noticias de Lavare!"}
 {"key": "nombres#0328", "es": "King"}
+{"key": "nombres#0329", "es": "Riggs"}
 {"key": "nombres#0330", "es": "Clive"}
+{"key": "nombres#0331", "es": "Josephine"}
+{"key": "nombres#0332", "es": "Rockwell"}
+{"key": "nombres#0333", "es": "Rebour"}
 {"key": "nombres#0334", "es": "Sheila"}
 {"key": "nombres#0335", "es": "Dominic"}
+{"key": "nombres#0336", "es": "Kagari"}
+{"key": "nombres#0337", "es": "Nikita"}
+{"key": "nombres#0338", "es": "Amber"}
 {"key": "nombres#0339", "es": "Simon"}
+{"key": "nombres#0340", "es": "Theodore"}
+{"key": "nombres#0341", "es": "Natalie"}
 {"key": "nombres#0342", "es": "Butch"}
+{"key": "nombres#0343", "es": "Hoshino"}
+{"key": "nombres#0344", "es": "Mika"}
+{"key": "nombres#0345", "es": "Voz de Butch"}
 {"key": "nombres#0346", "es": "Etsuko"}
 {"key": "nombres#0347", "es": "Farouk"}
 {"key": "nombres#0348", "es": "Mina"}
+{"key": "nombres#0349", "es": "Gizem"}
+{"key": "nombres#0350", "es": "Axel"}
+{"key": "nombres#0351", "es": "Vilmos"}
+{"key": "nombres#0352", "es": "Diego"}
+{"key": "nombres#0353", "es": "【Sala de ajuste del nivel del agua】"}
+{"key": "nombres#0354", "es": "【Tren lineal de Labyrinthos】"}
+{"key": "nombres#0355", "es": "【Ascensor de la Zona de Aislamiento】"}
+{"key": "nombres#0356", "es": "【Interruptor de desbloqueo del ascensor de A.M.W.S.】"}
+{"key": "nombres#0357", "es": "【Interruptor de operación del ascensor de A.M.W.S.】"}
+{"key": "nombres#0358", "es": "【Interruptor de energía del ascensor de A.M.W.S.】"}
+{"key": "nombres#0359", "es": "Consola de recuerdos de Roy"}
+{"key": "nombres#0360", "es": "Contenedor celeste"}
+{"key": "nombres#0361", "es": "Contenedor amarillo"}
+{"key": "nombres#0362", "es": "Contenedor azul"}
+{"key": "nombres#0363", "es": "Contenedor rojo"}
+{"key": "nombres#0364", "es": "Contenedor naranja"}
+{"key": "nombres#0365", "es": "Contenedor gris"}
+{"key": "nombres#0366", "es": "Contenedor morado"}
+{"key": "nombres#0367", "es": "Contenedor verde"}
+{"key": "nombres#0368", "es": "Profesor Dark"}
+{"key": "nombres#0369", "es": "Hombre de la capa roja"}
+{"key": "nombres#0370", "es": "Wilhelm"}

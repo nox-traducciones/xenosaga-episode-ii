@@ -1,1 +1,37 @@
+{"key": "0/model/map/en/E2_KML03.sbl#0000", "es": "$zoom13;Embate de asalto 20Y (Perforación)"}
+{"key": "0/model/map/en/E2_KML03.sbl#0001", "es": "$zoom13;Ánima lisa E1 (Láser)"}
 {"key": "0/model/map/en/E2_KML03.sbl#0002", "es": "$zoom13;Láser autoguiado (Láser)"}
+{"key": "0/model/map/en/E2_KML03.sbl#0003", "es": "$col808080;Bien, voy a explicar los controles en combate.\nNo lo voy a repetir, así que presta atención.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0004", "es": "$col7AF9FB;<Orden de turnos>\n$col808080;La nave más rápida actúa primero. El orden\nse muestra con íconos en la esquina\ninferior derecha de la pantalla.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0005", "es": "$col808080;Hay tres íconos de enemigos:\n&07 Mecánico\n&06 Biológico\n&08 Gnosis●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0006", "es": "$col7AF9FB;<Ataque básico>\n$col808080;Presiona &01 o &02 para atacar de inmediato. Los\níconos de abajo a la izquierda muestran los datos\ndel ataque. Si no puedes usar un ataque, la\nopción se verá en gris.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0007", "es": "$col7AF9FB;<Cursor>\n$col808080;Elige el objetivo con los botones de dirección.\nEl enemigo puede estar de frente o de espaldas. Si\nlo atacas por la espalda, la puntería será del 100% y\nel índice de críticos subirá un 50%.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0008", "es": "$col808080;Claro, si el enemigo está de espaldas, tienes\nventaja, pero ocurre lo contrario si eres tú\nquien le da la espalda.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0009", "es": "$col808080;¿Entendiste hasta aquí? Entonces encárgate\nde los enemigos que tenemos enfrente.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0010", "es": "$col808080;Los datos de los íconos te los explicaré en otro\nmomento. De todos modos, no podrías asimilarlo\nsi te enseñara todo de una vez.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0011", "es": "$col7AF9FB;<Impulso>\n$col808080;Colarse en el orden de turnos se llama usar el\nImpulso. Presiona el botón R1 para ver quiénes\npueden usarlo.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0012", "es": "$col808080;Si presionas el botón R1 y el &01, &02 o &03\ncorrespondiente, usarás el Impulso. Prueba\nahora.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0013", "es": "$col808080;¡Presiona el botón R1 y &01!"}
+{"key": "0/model/map/en/E2_KML03.sbl#0014", "es": "$col7AF9FB;<Menú de comandos>\n$col808080;Puedes presionar &04 para abrir el menú de\ncomandos. Ahora lo abro.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0015", "es": "$col7AF9FB;【ACOPIO】\n$col808080;Carga 100 de energía en la nave. Puedes ver la\ncarga actual en el medidor de EC. Los ataques\nbásicos cargan 25 en el medidor de EC.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0016", "es": "$col7AF9FB;【ÉTER】\n$col808080;Usa habilidades etéricas. Por desgracia, esta nave\nno puede usarlas. Es un comando especial de una\nnave en particular.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0017", "es": "$col7AF9FB;【ESPECIAL】\n$col808080;Abre el menú de ataques especiales, que\nrequieren EC (energía). Al cambiar de copiloto\ncambian los ataques especiales disponibles.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0018", "es": "$col808080;Voy a cargar la EC hasta 200.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0019", "es": "Disparo destructor                                         100\nTormenta de hielo                                          200●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0020", "es": "$col808080;Los valores 100 y 200 junto a los ataques\nespeciales indican la energía necesaria para\nejecutarlos.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0021", "es": "$col7AF9FB;【MOVER】\n$col808080;En algunos lugares es posible moverse durante\nel combate. Si no, no podrás elegir este\ncomando.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0022", "es": "$col808080;Ahora, si inclinas la palanca analógica\nizquierda, se abrirá otro menú.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0023", "es": "$col7AF9FB;【CAMBIAR】\n$col808080;Cambia la nave que está combatiendo\npor una de la reserva.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0024", "es": "$col808080;Ahora no hay nadie en reserva, así que no se puede\nusar. Algunas alteraciones de estado también\npueden dejarlo en gris, así que presta atención.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0025", "es": "$col7AF9FB;【HUIR】\n$col808080;Este comando solo se puede usar con cierta\nnave. Con esta no se puede.\nAunque tampoco es que fuéramos a huir.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0026", "es": "$col7AF9FB;<Ataque de intercepción>\n$col808080;Es un sistema propio de los combates de E.S.\nAl usar el comando Acopio, hasta el siguiente\nturno existe la posibilidad de que la nave\nintercepte un ataque enemigo.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0027", "es": "$col808080;La probabilidad de interceptar el ataque\ndel enemigo la indica el valor IA.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0028", "es": "$col808080;Para subir la probabilidad, debes usar ataques\nbásicos. Pero si recibes un golpe crítico,\nel valor IA se reduce a la mitad.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0029", "es": "$col808080;Eso es todo por ahora. El resto tendrás que\naveriguarlo por tu cuenta.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0030", "es": "$col7AF9FB;<Casilla de evento>\n$col808080;Muestra la casilla de evento del turno actual.\nHay varios tipos de casillas, que cambian\ncon cada turno:\n&09 > &10 > &11 > al azar > &09●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0031", "es": "$col808080;Las casillas de evento tienen estos efectos:\n&09 La probabilidad de golpe crítico sube un 50%.\n&10 La Barra de Impulso sube más rápido.\n&11 Ganas más puntos de habilidad de los enemigos.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0032", "es": "$col808080;Hay 3 casillas al azar y 1 sin evento:\n&12 El daño y la curación con Éter suben un 50%.\n&13 El objetivo pierde el turno si recibe daño.\n&15 Sube la Barra de Impulso del atacado.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0033", "es": "Solo los enemigos de los combates de personajes\ndan puntos de habilidad, así que no te preocupes\npor &11 en este combate.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0034", "es": "$col7AF9FB;<Datos del objetivo>\n$col808080;Al poner el cursor sobre el objetivo, la\nposición del enemigo aparece sobre el cursor,\ny sus HP e IA, abajo a la derecha.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0035", "es": "$col808080;El enemigo puede estar de frente o de espaldas.\nAtacarlo por la espalda sube la puntería al 100%\ny el índice de críticos un 50%.●"}
+{"key": "0/model/map/en/E2_KML03.sbl#0036", "es": "$col808080;Claro, si el enemigo está de espaldas, tienes\nventaja, pero ocurre lo contrario si eres tú\nquien le da la espalda. Además, no puedes cambiar\nhacia dónde miras: quedas mirando al último\nenemigo que atacaste.●"}
